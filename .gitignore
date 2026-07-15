@@ -1,0 +1,25 @@
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code local settings
+.vscode/
+
+# Generated working files
+98_Working/*
+!98_Working/.gitkeep
+
+# Archive contents are not actively versioned
+99_Archive/*
+!99_Archive/.gitkeep
