@@ -2,51 +2,25 @@
 
 ## Enterprise Engineering Operating System (EEOS)
 
-### Project Overview
+Project Falcon is an enterprise programme established to support the creation and growth of an engineering business in the United Arab Emirates and the Kingdom of Saudi Arabia.
 
-Project Falcon is an enterprise programme established to design, develop and implement an Enterprise Engineering Operating System (EEOS) to support the establishment, operation and long-term growth of a world-class engineering consultancy and design & construct organisation.
+The initial market focus includes:
 
-The initial implementation focuses on expansion into:
-
-- United Arab Emirates
-- Kingdom of Saudi Arabia
-
-with a primary focus on:
-
-- Mission Critical Facilities
-- Data Centres
+- Data centres and mission-critical facilities
 - Healthcare
 - Airports
-- Metro Systems
-- District Cooling
-- Major Commercial Developments
+- Metro and rail
+- District cooling
+- Major commercial and infrastructure projects
 
----
+## Foundation Manuals
 
-## Vision
-
-To build one of the leading engineering organisations in the Middle East through engineering excellence, structured knowledge, disciplined governance and responsible artificial intelligence.
-
----
+1. PF-GLB-GOV-MDR-0001 — Master Document Register and Programme Governance Manual
+2. PF-GLB-EA-EOM-0001 — Enterprise Ontology Manual
+3. PF-GLB-EA-EKAM-0001 — Enterprise Knowledge Architecture Manual
+4. PF-GLB-EA-EDSM-0001 — Enterprise Data Schema Manual
+5. PF-GLB-EA-PWBS-0001 — Programme Work Breakdown Structure
 
 ## Current Status
 
-Development Phase
-
-Enterprise Architecture
-
----
-
-## Repository Structure
-
-(To be developed)
-
----
-
-## Current Foundation Manuals
-
-- PF-GLB-GOV-MDR-0001
-- PF-GLB-EA-EOM-0001
-- PF-GLB-EA-EKAM-0001
-- PF-GLB-EA-EDSM-0001
-- PF-GLB-EA-PWBS-0001
+Repository established. Foundation-document development in progress.
