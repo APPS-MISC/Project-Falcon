@@ -1,0 +1,186 @@
+**PROJECT FALCON**
+
+**Enterprise Engineering Operating System (EEOS)**
+# PF-GLB-EA-EDSM-0001
+
+## Enterprise Data Schema Manual
+
+**Issue 0.2 - Detailed Record Profiles, Relationships and Pilot Exchange Schemas**
+
+**Status:** Authored Issue - For Stakeholder Review
+
+**Issue Date:** 16 July 2026
+
+**Parent Documents:** PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0
+
+---
+## Repository note
+
+The DOCX is the editable controlled publication, the PDF is the issued publication, and this Markdown file is the repository source reference. Figures are stored in the accompanying `figures` folder.
+## Document structure
+- 1. Executive Summary
+- 2. Purpose, Scope and Boundaries
+- 3. Governing Data Architecture Principles
+- 4. Foundation Manual Interfaces
+- 5. Enterprise Data Architecture Model
+- 6. Logical Record and Dataset Taxonomy
+- 7. Identifier and Key Architecture
+- 8. Controlled Record Standard
+- 9. Common Data Types, Formats and Units
+- 10. Temporal, Geographic and Jurisdictional Dimensions
+- 11. Data Quality and Validation Framework
+- 12. Provenance and Evidence Traceability
+- 13. Status, Versioning and Change Control
+- 14. Relationship and Reference Integrity
+- 15. Exchange, Import and Export Architecture
+- 16. Security, Classification and Access
+- 17. Ownership, Stewardship and Accountability
+- 18. Initial Logical Record Catalogue
+- 19. Downstream Manual Interfaces
+- 20. Issue 0.1 Implementation Priorities
+- 21. Detailed Record-Class Profiles
+- 22. Relationship Patterns and Association Records
+- 23. Code-List and Reference-Data Governance
+- 24. Pilot Exchange Schemas
+- 25. Expanded Validation and Release Controls
+- 26. Issue 0.2 Implementation and Validation
+- Appendix A. Initial Record Class Register
+- Appendix B. Common Data Element Register
+- Appendix C. Validation Rule Register
+- Appendix D. Initial Code List Register
+- Appendix E. Issue 0.1 Acceptance Checklist
+- Appendix F. Detailed Record Profile Register
+- Appendix G. Relationship Pattern Register
+- Appendix H. Code-List Governance Register
+- Appendix I. Pilot Exchange Schema Register
+- Appendix J. Issue 0.2 Acceptance Checklist
+
+## Foundation decision
+
+The EDSM defines technology-neutral logical records, fields, identifiers, relationships, validation and exchange controls. It does not select a database product or create detailed operating procedures.
+
+## Core principles
+- **Meaning before structure:** Every record class and field must trace to an approved EOM concept or an explicitly governed EDSM extension.
+- **Business use before data accumulation:** A dataset must support a named decision, publication, model, control or work package.
+- **Stable identity:** Persistent identifiers must remain stable when labels, locations or classifications change.
+- **Explicit context:** Country, jurisdiction, sector, project, time and source context must be represented rather than assumed.
+- **Traceable provenance:** Material values and assertions must retain their source, evidence and verification state.
+- **Controlled vocabulary:** Enumerated values must use approved code lists where comparability matters.
+- **Validation by intended use:** Quality thresholds must reflect the decision risk and use class.
+- **Human accountability:** Automated checks may identify errors, but accountable owners approve material data and waivers.
+- **Technology neutrality:** Logical requirements shall not be distorted to suit a preferred product.
+- **Minimum sufficient complexity:** The schema shall be no more complex than required to maintain reliable meaning, control and reuse.
+
+## Initial record classes
+
+| ID | Class | Family | Parent mapping | Purpose |
+|---|---|---|---|---|
+| RC-001 | Organisation | Identity and organisation | EOM Organisation | Legal and operating entity. |
+| RC-002 | Person | Identity and organisation | EOM Person | Named individual where operationally required. |
+| RC-003 | Geographic Area | Geography | EOM Location | Country, region, city, zone or site. |
+| RC-004 | Jurisdiction | Geography/regulatory | EOM Jurisdiction | Area or regime of legal or professional applicability. |
+| RC-005 | Project / Programme | Market/project | EOM Project / Programme | Target, active or reference delivery initiative. |
+| RC-006 | Opportunity | Market/commercial | EKAM Opportunity module | Potential engagement or revenue opportunity. |
+| RC-007 | Authority | Regulatory | EOM Authority role | Regulator, municipality, utility or approval body. |
+| RC-008 | Standard / Regulation | Regulatory | EOM Standard | Controlled source of normative requirements. |
+| RC-009 | Requirement | Regulatory/technical | EOM Requirement | Specific obligation, threshold or approval condition. |
+| RC-010 | Source Record | Evidence | EKAM Source Record | Identity and authority of a source. |
+| RC-011 | Evidence Item | Evidence | EKAM Evidence Item | Precise supporting extract or observation. |
+| RC-012 | Knowledge Assertion | Knowledge | EKAM Assertion | Supported statement, relationship or value. |
+| RC-013 | Knowledge Module | Knowledge | EKAM EKM | Reusable curated knowledge unit. |
+| RC-014 | Dataset | Quantitative | EKAM Dataset | Controlled collection with schema and snapshot. |
+| RC-015 | Analytical Model | Quantitative | EKAM Model | Method and controlled calculation logic. |
+| RC-016 | Model Output | Quantitative | EKAM Model Output | Result tied to model, scenario and inputs. |
+| RC-017 | Decision | Decision | EOM Decision | Controlled choice, rationale and owner. |
+| RC-018 | Risk / Opportunity | Commercial/control | EOM Risk / Opportunity | Uncertainty requiring ownership and response. |
+| RC-019 | Controlled Document | Programme control | MDR Document | Controlled publication or manual metadata. |
+| RC-020 | Relationship | Semantic/control | EOM Relationship | Typed, contextual and evidenced link. |
+
+## Common data elements
+
+| ID | Element | Type | Cardinality | Definition |
+|---|---|---|---|---|
+| CDE-001 | record_id | Identifier | 1 | Persistent Falcon Identifier. |
+| CDE-002 | record_class | Code | 1 | Approved record-class code. |
+| CDE-003 | preferred_label | Text | 1 | Primary human-readable name. |
+| CDE-004 | aliases | Text | 0..n | Alternative names, spellings or identifiers. |
+| CDE-005 | country_scope | Code | 0..n | GLB, UAE, KSA or approved country code. |
+| CDE-006 | jurisdiction_id | Identifier | 0..n | Applicable jurisdiction record. |
+| CDE-007 | sector_code | Code | 0..n | Controlled sector classification. |
+| CDE-008 | project_id | Identifier | 0..n | Related project/programme. |
+| CDE-009 | status_code | Code | 1 | Controlled lifecycle status. |
+| CDE-010 | effective_from | Date/time | 0..1 | Start of applicability. |
+| CDE-011 | effective_to | Date/time | 0..1 | End of applicability. |
+| CDE-012 | observed_at | Date/time | 0..1 | When the fact or measurement occurred. |
+| CDE-013 | source_id | Identifier | 0..n | Supporting source record. |
+| CDE-014 | evidence_id | Identifier | 0..n | Supporting evidence item. |
+| CDE-015 | owner_id | Identifier | 1 | Accountable owner. |
+| CDE-016 | created_at | Date/time | 1 | Record creation timestamp. |
+| CDE-017 | created_by | Identifier | 1 | Creating person or process. |
+| CDE-018 | verified_at | Date/time | 0..1 | Latest verification timestamp. |
+| CDE-019 | verified_by | Identifier | 0..1 | Verifier. |
+| CDE-020 | review_due | Date | 0..1 | Next scheduled review. |
+| CDE-021 | access_class | Code | 1 | Information classification. |
+| CDE-022 | schema_version | Text | 1 | Logical schema version. |
+| CDE-023 | record_version | Integer | 1 | Record version sequence. |
+| CDE-024 | supersedes_id | Identifier | 0..1 | Prior authoritative record/version. |
+| CDE-025 | notes | Text | 0..1 | Controlled explanatory note. |
+
+## Validation rules
+
+| ID | Rule | Layer | Severity |
+|---|---|---|---|
+| VR-001 | All controlled records have a valid PFID. | Structural | Error |
+| VR-002 | Record class exists in the approved class register. | Semantic | Error |
+| VR-003 | Required common and class-specific fields are populated. | Completeness | Error |
+| VR-004 | Code values exist in the referenced code-list version. | Semantic | Error |
+| VR-005 | Referenced PFIDs exist or are explicitly unresolved. | Referential | Error |
+| VR-006 | Effective-to is not earlier than effective-from. | Temporal | Error |
+| VR-007 | Date-time values include a time zone where required. | Temporal | Warning |
+| VR-008 | Numeric values include required unit and basis. | Contextual | Error |
+| VR-009 | Financial values include currency and price date. | Contextual | Error |
+| VR-010 | Material assertions link to source or evidence. | Evidence | Error |
+| VR-011 | Approved records identify owner and verifier. | Control | Error |
+| VR-012 | Review-due date satisfies the class profile. | Freshness | Warning |
+| VR-013 | Duplicate candidate score exceeds review threshold. | Uniqueness | Warning |
+| VR-014 | Restricted records have valid access attributes. | Security | Critical |
+| VR-015 | Schema-breaking imports are quarantined. | Exchange | Critical |
+| VR-016 | Waivers identify owner, rationale, expiry and affected use. | Control | Error |
+| VR-017 | Superseded records link to successor where known. | Lifecycle | Warning |
+| VR-018 | Relationship validity overlaps linked record validity. | Semantic | Warning |
+| VR-019 | Released datasets include schema and snapshot versions. | Release | Error |
+| VR-020 | Export contains no prohibited fields for recipient/use. | Security | Critical |
+
+## Issue 0.2 detailed profiles
+
+The cumulative issue adds detailed priority record profiles, reusable association records, code-list governance, pilot exchange schemas and expanded validation rules.
+
+## Relationship patterns
+
+| ID | Pattern | Source | Target | Control |
+|---|---|---|---|---|
+| RP-001 | Organisation acts in role on Project | Organisation | Project/Programme | Role assignment with validity. |
+| RP-002 | Authority regulates Jurisdiction | Authority | Jurisdiction | Regulatory remit. |
+| RP-003 | Requirement derives from Standard | Requirement | Standard/Regulation | Normative traceability. |
+| RP-004 | Requirement applies to Sector/Project | Requirement | Project/Programme or sector context | Applicability and conditions. |
+| RP-005 | Opportunity concerns Project/Client | Opportunity | Project/Programme or Organisation | Pursuit context. |
+| RP-006 | Evidence supports Assertion | Evidence Item | Knowledge Assertion | Evidence traceability. |
+| RP-007 | Module depends on Module/Dataset | Knowledge Module | Knowledge Module or Dataset | Reuse and change impact. |
+| RP-008 | Model consumes Dataset | Analytical Model | Dataset | Input dependency and version compatibility. |
+| RP-009 | Decision uses Module/Output | Decision | Knowledge Module or Model Output | Decision-basis traceability. |
+| RP-010 | Record supersedes Record | Any compatible class | Same class | Lifecycle succession. |
+
+## Pilot exchange schemas
+
+| ID | Schema | Format | Purpose | Status |
+|---|---|---|---|---|
+| XS-001 | Package manifest | CSV/JSON | Package control and checksums. | Required |
+| XS-002 | Organisation register | CSV/JSON | Clients, partners, authorities and external identifiers. | Required |
+| XS-003 | Project and opportunity register | CSV/JSON | Pipeline and project intelligence. | Required |
+| XS-004 | Authority and jurisdiction register | CSV/JSON | Regulatory remit and geography. | Required |
+| XS-005 | Standard and requirement register | CSV/JSON | Normative source and obligation traceability. | Required |
+| XS-006 | Source and evidence index | CSV/JSON | Provenance and controlled source locations. | Required |
+| XS-007 | Relationship register | CSV/JSON | Typed PFID associations. | Required |
+| XS-008 | Reference-data package | CSV/JSON | Code-list versions and mappings. | Required |
+| XS-009 | Validation report | CSV/PDF/JSON | Failures, waivers and approval. | Required |
+| XS-010 | Attachment manifest | CSV/JSON | Referenced files and checksums. | Conditional |
