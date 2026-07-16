@@ -6,11 +6,11 @@
 
 ## Programme Work Breakdown Structure
 
-**Issue 0.2 - Detailed Country and Sector Work Packages, Dependencies, Milestones and Pilot Integrated Schedule**
+**Issue 0.3 - Resource Capacity, Estimate Profiles, Schedule Risk, Review Cadence and Programme Dashboards**
 
 **Status:** Authored Issue - For Stakeholder Review
 
-**Issue Date:** 16 July 2026
+**Issue Date:** 17 July 2026
 
 **Parent Baselines:** PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0; PF-GLB-EA-EDSM-0001 Rev 0
 
@@ -24,7 +24,7 @@ PF-GLB-EA-PWBS-0001
 
 Programme Work Breakdown Structure
 
-Issue 0.2 - Detailed Country and Sector Work Packages, Dependencies, Milestones and Pilot Integrated Schedule
+Issue 0.3 - Resource Capacity, Estimate Profiles, Schedule Risk, Review Cadence and Programme Dashboards
 
 Status: Authored Issue - For Stakeholder Review
 
@@ -41,7 +41,7 @@ Classification: Internal Strategic
 | --- | --- |
 | Document Number | PF-GLB-EA-PWBS-0001 |
 | Title | Programme Work Breakdown Structure |
-| Issue | Issue 0.2 |
+| Issue | Issue 0.3 |
 | Status | Authored Issue - For Stakeholder Review |
 | Classification | Internal Strategic |
 | Document Owner | Project Falcon Programme Director |
@@ -56,6 +56,7 @@ Classification: Internal Strategic
 | --- | --- | --- | --- |
 | Issue 0.1 | 16 July 2026 | Initial authored issue defining the programme execution architecture, WBS hierarchy, work package standard, lifecycle, dependencies, gates, accountability, progress controls and initial work package register. | For stakeholder review |
 | Issue 0.2 | 17 July 2026 | Cumulative issue adding detailed country and sector work package architectures, dependency and interface controls, milestone and gate evidence, and a pilot integrated schedule. | For stakeholder review |
+| Issue 0.3 | 17 July 2026 | Cumulative issue adding resource-capacity and allocation controls, work package estimate profiles, schedule-risk scenarios, recurring review cadence and evidence-based programme dashboards. | For stakeholder review |
 
 
 ## Approval Matrix
@@ -78,37 +79,48 @@ This document converts the approved Project Falcon governance, ontology, knowled
 | Section | Title | Page |
 | --- | --- | --- |
 | 1 | Executive Summary | 5 |
-| 2 | Purpose, Scope and Boundaries | 7 |
-| 3 | Governing Programme-Execution Principles | 8 |
-| 4 | Foundation Manual Interfaces | 9 |
-| 5 | Programme Execution Architecture | 10 |
-| 6 | Work Breakdown Hierarchy and Coding | 11 |
-| 7 | Controlled Work Package Standard | 13 |
-| 8 | Deliverables and Acceptance Architecture | 15 |
-| 9 | Dependency and Sequence Management | 16 |
-| 10 | Milestones and Decision Gates | 18 |
-| 11 | Roles, Accountability and Handover | 19 |
-| 12 | Effort, Duration and Resource Planning | 20 |
-| 13 | Progress, Status and Reporting | 21 |
-| 14 | Quality, Risk, Assumption and Change Control | 23 |
-| 15 | Country and Sector Delivery Model | 24 |
-| 16 | Foundation-to-Implementation Transition | 25 |
-| 17 | Issue 0.1 Implementation Priorities | 26 |
-| 18 | Country Delivery Work Package Architecture | 27 |
-| 19 | Sector Work Package Architecture | 29 |
-| 20 | Detailed Dependencies and Interfaces | 31 |
-| 21 | Milestones, Gates and Integrated Baseline | 33 |
-| 22 | Pilot Integrated Schedule | 35 |
-| 23 | Issue 0.2 Implementation and Validation | 37 |
-| Appendix A | Initial WBS Dictionary | 38 |
-| Appendix B | Initial Work Package Register | 39 |
-| Appendix C | Work Package Data Template | 41 |
-| Appendix D | Issue 0.1 Acceptance Checklist | 42 |
-| Appendix E | Detailed Country Work Package Register | 43 |
-| Appendix F | Detailed Sector Work Package Register | 44 |
-| Appendix G | Dependency and Milestone Register | 45 |
-| Appendix H | Pilot Integrated Schedule Baseline | 46 |
-| Appendix I | Issue 0.2 Acceptance Checklist | 47 |
+| 2 | Purpose, Scope and Boundaries | 8 |
+| 3 | Governing Programme-Execution Principles | 9 |
+| 4 | Foundation Manual Interfaces | 10 |
+| 5 | Programme Execution Architecture | 11 |
+| 6 | Work Breakdown Hierarchy and Coding | 12 |
+| 7 | Controlled Work Package Standard | 14 |
+| 8 | Deliverables and Acceptance Architecture | 16 |
+| 9 | Dependency and Sequence Management | 17 |
+| 10 | Milestones and Decision Gates | 19 |
+| 11 | Roles, Accountability and Handover | 20 |
+| 12 | Effort, Duration and Resource Planning | 21 |
+| 13 | Progress, Status and Reporting | 22 |
+| 14 | Quality, Risk, Assumption and Change Control | 24 |
+| 15 | Country and Sector Delivery Model | 25 |
+| 16 | Foundation-to-Implementation Transition | 26 |
+| 17 | Issue 0.1 Implementation Priorities | 27 |
+| 18 | Country Delivery Work Package Architecture | 28 |
+| 19 | Sector Work Package Architecture | 30 |
+| 20 | Detailed Dependencies and Interfaces | 32 |
+| 21 | Milestones, Gates and Integrated Baseline | 34 |
+| 22 | Pilot Integrated Schedule | 36 |
+| 23 | Issue 0.2 Implementation and Validation | 38 |
+| 24 | Resource Capacity and Role Loading | 39 |
+| 25 | Work Package Estimating and Basis of Estimate | 41 |
+| 26 | Schedule Risk, Scenarios and Forecast Confidence | 43 |
+| 27 | Programme Review Cadence and Control Cycle | 45 |
+| 28 | Programme Dashboards and Decision Views | 47 |
+| 29 | Issue 0.3 Implementation and Validation | 49 |
+| Appendix A | Initial WBS Dictionary | 50 |
+| Appendix B | Initial Work Package Register | 51 |
+| Appendix C | Work Package Data Template | 53 |
+| Appendix D | Issue 0.1 Acceptance Checklist | 54 |
+| Appendix E | Detailed Country Work Package Register | 55 |
+| Appendix F | Detailed Sector Work Package Register | 56 |
+| Appendix G | Dependency and Milestone Register | 57 |
+| Appendix H | Pilot Integrated Schedule Baseline | 58 |
+| Appendix I | Issue 0.2 Acceptance Checklist | 59 |
+| Appendix J | Resource Capacity and Allocation Register | 60 |
+| Appendix K | Work Package Estimate Profile Register | 61 |
+| Appendix L | Schedule Risk and Scenario Register | 62 |
+| Appendix M | Review Cadence and Dashboard Register | 63 |
+| Appendix N | Issue 0.3 Acceptance Checklist | 64 |
 
 ## Abbreviations
 
@@ -161,6 +173,16 @@ Issue 0.2 converts the foundation execution architecture into a practical mobili
 - A dependency architecture that distinguishes mandatory, supporting, interface, downstream and external dependencies.
 - A milestone and gate baseline linking accepted work packages to decision readiness.
 - A pilot integrated schedule that can be transferred to the selected programme-control tool without changing work package meaning.
+
+## 1.5 Issue 0.3 extensions
+
+Issue 0.3 adds the controls needed to forecast and steer the programme after mobilisation. It defines resource-capacity and allocation rules, work package estimate profiles, schedule-risk and scenario controls, recurring review cadence, and evidence-based dashboards.
+
+- Role- and capability-based capacity planning.
+- Controlled screening, planning, control and reforecast estimate profiles.
+- Schedule-risk scenarios and forecast confidence.
+- Review cadence from work package control to architecture review.
+- Decision views based on authoritative controlled records.
 
 # 2. Purpose, Scope and Boundaries
 
@@ -922,6 +944,199 @@ Issue 0.3 should add resource-capacity and estimate profiles, quantitative sched
 Issue 0.2 is suitable for stakeholder review when the country and sector structures, dependency controls, milestone register and pilot schedule can be applied without inventing missing control intent.
 
 
+# 24. Resource Capacity and Role Loading
+
+## 24.1 Purpose and control position
+
+Resource planning tests whether suitable role, discipline, country, sector and assurance capability is available for approved work packages. Capacity data is not a stand-alone measure of individual productivity.
+
+![Figure 13 - Resource capacity and allocation architecture](figures/figure_13_resource_capacity_architecture.png)
+
+## 24.2 Capacity definitions
+
+| Term | Controlled Meaning |
+| --- | --- |
+| Available capacity | Time that may be committed after leave, mandatory duties and approved non-programme obligations are considered. |
+| Committed capacity | Capacity already assigned to approved work packages or protected programme duties. |
+| Unallocated capacity | Available capacity not yet committed; it is not automatically free if capability or timing does not match demand. |
+| Demand | Effort and capability required by ready or approved work packages within the forecast period. |
+| Protected allowance | Time reserved for governance, quality assurance, rework, urgent decisions or known operational obligations. |
+| Capacity gap | Demand that cannot be met by available and suitable internal or approved external capacity. |
+| Over-allocation | Committed demand exceeding suitable capacity in the same forecast period. |
+| Specialist bottleneck | A scarce role, skill, authority or review function that governs achievable sequence or duration. |
+
+## 24.3 Minimum capacity profile
+
+| Field | Requirement |
+| --- | --- |
+| Role / capability | Required function, discipline, country knowledge, sector expertise or assurance authority. |
+| Resource source | Internal, approved external adviser, partner, supplier or shared corporate support. |
+| Availability window | Period during which capacity is expected to be available. |
+| Gross availability | Nominal available hours or days before committed work and protected allowances. |
+| Committed load | Approved work package effort within the same period. |
+| Protected allowance | Governance, review, leave, operational duties and contingency allowances. |
+| Forecast balance | Suitable available capacity less committed load and protected allowance. |
+| Confidence | High, medium or low with the evidence basis and review date. |
+| Constraint / action | Bottleneck, dependency, mitigation, decision owner and required date. |
+
+## 24.4 Allocation and priority rules
+
+- Only ready or conditionally ready work packages receive committed allocations.
+- Named accountable owners remain required.
+- Gate-critical and externally constrained work is visible when priorities conflict.
+- Persistent over-allocation requires scope, sequence, capacity or gate-date intervention.
+
+## 24.5 Capacity review outputs
+
+| Status | Meaning |
+| --- | --- |
+| Balanced | Suitable capacity is available and allocations are within approved tolerances. |
+| Watch | A near-term constraint exists but mitigation is credible and owned. |
+| Constrained | A capacity gap affects forecast dates, acceptance quality or gate readiness. |
+| Escalated | No approved mitigation exists or the constraint requires programme-level reprioritisation. |
+
+# 25. Work Package Estimating and Basis of Estimate
+
+![Figure 14 - Work package estimate maturity](figures/figure_14_estimate_maturity.png)
+
+## 25.2 Estimate maturity profiles
+
+| Code | Profile | Primary Use | Minimum Basis | Uncertainty |
+| --- | --- | --- | --- | --- |
+| E0 | Screening | Early prioritisation and programme sizing. | Scope outline, analogues, major assumptions and broad range. | High |
+| E1 | Planning | Readiness assessment and initial sequencing. | Defined deliverables, effort by role, dependencies, source access and range. | Medium-high |
+| E2 | Control | Approved baseline and resource commitment. | Ready work package, named resources, acceptance evidence, schedule logic and contingency treatment. | Medium |
+| E3 | Reforecast | Current expected outcome after actual progress or material change. | Actuals, remaining work, approved changes, risks, constraints and updated confidence. | Current estimate |
+
+## 25.3 Minimum basis-of-estimate record
+
+| Field | Requirement |
+| --- | --- |
+| Scope basis | Included deliverables, exclusions, acceptance criteria and work package revision. |
+| Method | Bottom-up, analogous, parametric, expert judgement or a controlled combination. |
+| Effort by role | Expected effort for owner, contributors, reviewers and acceptance authority. |
+| Duration logic | Elapsed duration, working calendar, sequence, dependencies and resource assumptions. |
+| Cost basis | Applicable rates, currency, tax treatment, external scope and date basis where cost is used. |
+| Assumptions | Material assumptions with owner, validity period and review trigger. |
+| Constraints | Source access, approvals, specialist availability, client decisions or external events. |
+| Uncertainty range | Credible lower, expected and upper outcomes or another approved range method. |
+| Contingency treatment | Explicit allowance or risk response; no hidden blanket uplift. |
+| Confidence | Current confidence and evidence supporting that assessment. |
+
+## 25.4 Estimate change and approval
+
+The current forecast and approved baseline shall remain distinguishable.
+
+# 26. Schedule Risk, Scenarios and Forecast Confidence
+
+![Figure 15 - Schedule risk and scenario architecture](figures/figure_15_schedule_risk_scenarios.png)
+
+## 26.2 Required scenario set
+
+| Code | Scenario | Basis | Decision Use |
+| --- | --- | --- | --- |
+| SC-ACC | Accelerated | Additional suitable capacity, faster source access or earlier decisions. | Tests achievable improvement and incremental cost or risk. |
+| SC-BASE | Base | Approved assumptions, expected capacity and current dependency dates. | Primary programme forecast. |
+| SC-CON | Constrained | Known bottleneck, slower source access or delayed review. | Tests likely adverse pressure and mitigation need. |
+| SC-DIS | Disruption | Material external event, regulatory change, rework or loss of critical capacity. | Tests resilience, deferment and decision thresholds. |
+
+## 26.3 Schedule-risk record
+
+| Field | Requirement |
+| --- | --- |
+| Risk or uncertainty | Specific event or range, not a generic concern. |
+| Affected work packages | Provider, consumer and interface path. |
+| Probability / confidence | Approved qualitative or quantitative treatment appropriate to evidence maturity. |
+| Timing effect | Potential delay, acceleration limit or range on milestones and gates. |
+| Correlation | Shared cause or common resource that could affect several work packages together. |
+| Response | Avoid, reduce, transfer, accept, resequence or obtain capacity / decision. |
+| Owner and trigger | Accountable owner, action date and event requiring reassessment. |
+| Residual exposure | Remaining effect after approved response. |
+| Scenario inclusion | Scenarios in which the exposure is represented. |
+
+## 26.4 Forecast confidence
+
+| Confidence | Minimum Interpretation |
+| --- | --- |
+| High | Accepted scope, stable dependencies, suitable capacity and no material unresolved schedule exposure. |
+| Medium | Manageable uncertainty exists with evidence-based mitigation and decision dates. |
+| Low | Material uncertainty, unresolved dependency or capacity constraint affects the forecast. |
+| Not assessable | Essential data, ownership or schedule logic is absent; a date shall not be presented as reliable. |
+
+# 27. Programme Review Cadence and Control Cycle
+
+![Figure 16 - Programme review cadence](figures/figure_16_review_cadence.png)
+
+## 27.2 Standard review cadence
+
+| Cadence | Review | Participants | Minimum Inputs | Controlled Outputs |
+| --- | --- | --- | --- | --- |
+| Weekly | Work Package Control | Owners and contributors | Readiness, actual effort, remaining work, dependencies, issues, changes and next actions. | Updated work package records and escalations. |
+| Fortnightly | Integrated Delivery Review | Workstream leads, country/sector leads, controls | Interfaces, resource conflicts, shared sources, milestone forecast and cross-domain quality. | Integrated forecast, dependency actions and reallocation proposals. |
+| Monthly | Programme Steering Review | Programme Director, business and architecture leads | Gate readiness, strategic risks, decisions, priorities, budget/capacity and material changes. | Decisions, conditions, approved changes and priority direction. |
+| Quarterly or event-driven | Architecture and Baseline Review | Foundation document owners and nominated reviewers | Baseline coherence, material lessons, terminology/schema changes and programme fit. | Approved baseline action, revision need or no-change decision. |
+
+# 28. Programme Dashboards and Decision Views
+
+![Figure 17 - Programme dashboard and decision-view architecture](figures/figure_17_dashboard_architecture.png)
+
+## 28.2 Required dashboard views
+
+| ID | View | Minimum Content |
+| --- | --- | --- |
+| DV-EXEC | Executive and Gate | Current gate, decision required, readiness by evidence group, strategic risks, confidence and conditions. |
+| DV-DEL | Delivery Control | Work package readiness, forecast, accepted outputs, overdue actions and dependency exceptions. |
+| DV-CAP | Resource Capacity | Role and capability loading, bottlenecks, external support, protected allowances and priority conflicts. |
+| DV-RSK | Risk, Issue and Change | Material exposures, trends, responses, decisions, approved changes and milestone impact. |
+| DV-QLT | Quality and Evidence | Validation status, review findings, confidence, source gaps, release readiness and rework. |
+| DV-CNT | Country and Sector | UAE/KSA and sector package progress, evidence maturity, comparison readiness and recommendations. |
+
+## 28.3 Status and aggregation rules
+
+![Figure 18 - Evidence-based progress and forecast flow](figures/figure_18_evidence_progress_flow.png)
+
+| Measure | Control Rule |
+| --- | --- |
+| Readiness | Report ready, conditionally ready or not ready from defined entry criteria. |
+| Progress | May include actual and remaining effort, but percentage complete shall not determine acceptance. |
+| Assurance | Report review and validation status separately from authoring progress. |
+| Acceptance | Only named acceptance evidence changes a deliverable to accepted status. |
+| Gate readiness | Roll up required accepted deliverables, conditions, gaps and decision package status. |
+| RAG status | Use explicit thresholds and explanations; do not average unrelated red, amber and green conditions. |
+| Confidence | Display forecast or evidence confidence separately from status. |
+| Trend | Show whether the position is improving, stable or deteriorating and why. |
+
+# 29. Issue 0.3 Implementation and Validation
+
+## 29.1 Pilot implementation sequence
+
+| Step | Action |
+| --- | --- |
+| 1 | Define the role and capability dictionary needed for the first country and sector work packages. |
+| 2 | Create capacity profiles for programme-critical owners, reviewers and specialist contributors. |
+| 3 | Assign E0 or E1 estimates to the remaining pilot work packages and mature ready packages to E2. |
+| 4 | Build base, constrained and disruption schedule scenarios around the current milestone baseline. |
+| 5 | Run two weekly controls, one integrated delivery review and one steering review using controlled records. |
+| 6 | Produce the minimum executive, delivery, capacity, risk and quality views without duplicate data entry. |
+| 7 | Record defects, excessive burden, missing fields and justified changes before Issue 0.4. |
+
+## 29.2 Validation tests
+
+| Validation Area | Test |
+| --- | --- |
+| Capacity | A work package allocation exposes role fit, availability, committed load, protected allowance and bottleneck action. |
+| Estimate | An E2 control estimate is traceable to scope, effort, duration logic, assumptions, dependencies and confidence. |
+| Forecast | The current forecast remains distinguishable from the approved baseline and reflects actuals and approved changes. |
+| Schedule risk | At least three scenarios show decision-relevant range and owned responses without false precision. |
+| Review cadence | Inputs, decisions and actions are updated once and reused across review levels. |
+| Dashboard | Each measure is traceable to controlled records and clearly treats stale or non-assessable information. |
+| Progress integrity | No gate or deliverable acceptance is inferred solely from elapsed time or averaged percentage complete. |
+| Scope discipline | The controls remain tool-neutral and do not create a staff-performance system or new foundation manual. |
+
+## 29.3 Issue 0.4 direction
+
+Issue 0.4 should finalise implementation profiles, governance integration, release and stewardship controls, and Revision 0 closure requirements without adding unjustified control layers.
+
 # Appendix A - Initial WBS Dictionary
 
 | WBS Code | Element | Boundary |
@@ -1130,3 +1345,72 @@ Issue 0.1 establishes the minimum programme execution architecture required to m
 | Interfaces | No conflict exists with MDR, EOM, EKAM or EDSM baselines. | Pending |
 | Scope discipline | Issue 0.2 does not create new foundation manuals or software dependencies. | Pending |
 | Pilot readiness | At least one country and two sector packages can be mobilised without inventing missing controls. | Pending |
+
+# Appendix J - Resource Capacity and Allocation Register
+
+| ID | Role | Capability | Source | Window | Primary Demand | Confidence | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAP-001 | Programme Director | Governance / decision | Internal | W1-W40 | Gate decisions and programme integration | High | Open |
+| CAP-002 | Enterprise Architecture Lead | Architecture / assurance | Internal | W1-W28 | Foundation coherence and change review | High | Open |
+| CAP-003 | UAE Country Lead | Country intelligence | Internal / local adviser | W2-W16 | UAE baseline and sector interfaces | Medium | Open |
+| CAP-004 | KSA Country Lead | Country intelligence | Internal / local adviser | W2-W16 | KSA baseline and sector interfaces | Medium | Open |
+| CAP-005 | Mission-Critical Technical Lead | Data centre / commissioning | Internal / partner | W4-W14 | SEC-DC package and capability position | Medium | Open |
+| CAP-006 | Commercial and Financial Lead | Commercial / modelling | Internal | W6-W28 | Benchmarks, models and decision packages | High | Open |
+| CAP-007 | Knowledge and Data Steward | Evidence / schema / publication | Internal | W1-W40 | Validation, records and controlled release | High | Open |
+| CAP-008 | Independent Reviewer Pool | Quality / specialist review | Internal / external | As required | Sector, model and gate assurance | Low-medium | Open |
+
+# Appendix K - Work Package Estimate Profile Register
+
+| ID | Work Package / Cluster | Title | Profile | Class | Uncertainty | Basis Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| EST-001 | WP-P1-WS03-001 | UAE market baseline | E1 | Country package | Medium-high | Source access and client/project coverage to be confirmed. |
+| EST-002 | WP-P1-WS03-002 | KSA market baseline | E1 | Country package | Medium-high | Giga-project and government source timing may affect duration. |
+| EST-003 | WP-P1-WS05-003 | Data-centre sector intelligence | E1 | Sector package | Medium | Specialist review and current project evidence required. |
+| EST-004 | WP-P1-WS06-003 | Contract, bonding and payment environment | E1 | Commercial package | Medium | Local legal/commercial advice may be required. |
+| EST-005 | WP-P1-WS02-001 | Country evidence and data validation pilot | E2 | Validation | Medium | Depends on EDSM-compatible source and evidence records. |
+| EST-006 | Business-model analysis cluster | P2 cluster | E0 | Decision package | High | M1 evidence and operating assumptions not yet accepted. |
+| EST-007 | Establishment readiness cluster | P4 cluster | E0 | Readiness | High | Depends on F1 decision and selected legal/delivery model. |
+
+# Appendix L - Schedule Risk and Scenario Register
+
+| ID | Risk / Uncertainty | Affected Work | Gate | Scenario | Response | Owner |
+| --- | --- | --- | --- | --- | --- | --- |
+| SR-001 | Delayed official or market source access | Country baselines | M1 | Constrained / Disruption | Secure alternative authoritative sources; escalate access decision. | Country leads |
+| SR-002 | Local licensing or establishment advice unavailable | Establishment pathway | M1 / R1 | Constrained | Prequalify local adviser and define evidence handover. | Business lead |
+| SR-003 | Mission-critical reviewer bottleneck | SEC-DC | M1 | Constrained | Reserve review window or approved external specialist. | Technical lead |
+| SR-004 | Commercial benchmark evidence insufficient | Business-model analysis | B1 | Constrained | Use ranges, confidence and sensitivity; do not present single-point certainty. | Commercial lead |
+| SR-005 | Material regulatory or market change | Affected country/sector | Any gate | Disruption | Trigger evidence refresh and change-impact review. | Country lead |
+| SR-006 | Programme priority conflict | Multiple work packages | M1 / B1 | Constrained | Steering decision on scope, sequence, capacity or gate date. | Programme Director |
+| SR-007 | Rework from schema or terminology conflict | Publications / datasets | M1 | Constrained | Resolve against EOM/EKAM/EDSM baselines before release. | Architecture lead |
+
+# Appendix M - Review Cadence and Dashboard Register
+
+| ID | Cadence | Review / View | Authoritative Inputs | Controlled Output |
+| --- | --- | --- | --- | --- |
+| REV-WP | Weekly | Work Package Control | Work package records, capacity, dependency, issue and change data. | Updated status, remaining work, actions and escalation. |
+| REV-INT | Fortnightly | Integrated Delivery Review | Cross-workstream forecast, constraints, quality and milestone information. | Integrated actions, reallocation proposal and forecast changes. |
+| REV-STR | Monthly | Programme Steering | Gate readiness, decisions, strategic risks, capacity and approved change proposals. | Decisions, conditions, priority and change approvals. |
+| REV-ARC | Quarterly / event | Architecture and Baseline Review | Foundation coherence, material lessons, proposed ontology/schema/control changes. | Revision decision or confirmed no-change position. |
+| DV-EXEC | Monthly / gate | Executive and Gate View | Accepted evidence, decision package, gate conditions and strategic risk. | Current decision and readiness position. |
+| DV-DEL | Weekly | Delivery Control View | Work package readiness, forecast, acceptance and dependencies. | Exception and action view. |
+| DV-CAP | Fortnightly | Capacity View | Role/capability demand, allocation and constraints. | Bottleneck and priority decision view. |
+| DV-RSK | Fortnightly / monthly | Risk, Issue and Change View | Exposure, response, decision and milestone impact. | Material exposure and trend view. |
+| DV-QLT | Weekly / release | Quality and Evidence View | Validation, findings, confidence, source gaps and release status. | Assurance and release decision view. |
+
+# Appendix N - Issue 0.3 Acceptance Checklist
+
+| Acceptance Area | Test | Status |
+| --- | --- | --- |
+| Document control | Issue, date, history, approval roles, header and dynamic page number are correct. | Pending |
+| Capacity architecture | Capability, availability, commitment, protected allowance, allocation and forecast are distinct. | Pending |
+| Estimate profiles | E0-E3 profiles are defined and the approved baseline remains distinguishable from reforecast. | Pending |
+| Schedule risk | Scenario, confidence, correlation and response controls are decision-relevant and proportionate. | Pending |
+| Review cadence | Each review has defined inputs, decisions, outputs and escalation path. | Pending |
+| Dashboard integrity | Views use controlled records and do not permit untraceable status override. | Pending |
+| Progress integrity | Assurance, acceptance and gate readiness are separate from elapsed time or percentage complete. | Pending |
+| Figures | All figures are legible at publication size with contained text and clear connectors. | Pending |
+| Tables | Tables fit page margins, repeat headers and prevent inappropriate row splitting. | Pending |
+| Page numbering | Word and PDF use sequential dynamic page numbering. | Pending |
+| Interfaces | No conflict exists with MDR, EOM, EKAM or EDSM baselines. | Pending |
+| Scope discipline | Issue 0.3 remains tool-neutral and does not create a staff-performance system. | Pending |
+| Pilot readiness | The controls can be applied to current country and sector work packages without duplicate data entry. | Pending |
