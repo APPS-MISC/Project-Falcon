@@ -1,0 +1,818 @@
+**PROJECT FALCON**
+
+**Enterprise Engineering Operating System (EEOS)**
+
+# PF-GLB-EA-PWBS-0001
+
+## Programme Work Breakdown Structure
+
+**Issue 0.1 - Foundation Programme Execution Architecture**
+
+**Status:** Authored Issue - For Stakeholder Review
+
+**Issue Date:** 16 July 2026
+
+**Parent Baselines:** PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0; PF-GLB-EA-EDSM-0001 Rev 0
+
+---
+
+PROJECT FALCON
+
+Enterprise Engineering Operating System (EEOS)
+
+PF-GLB-EA-PWBS-0001
+
+Programme Work Breakdown Structure
+
+Issue 0.1 - Foundation Programme Execution Architecture
+
+Status: Authored Issue - For Stakeholder Review
+
+Issue Date: 16 July 2026
+
+Parent Baselines: MDR Rev 0 | EOM Rev 0 | EKAM Rev 0 | EDSM Rev 0
+
+Classification: Internal Strategic
+
+
+# Document Control
+
+| Field | Controlled Value |
+| --- | --- |
+| Document Number | PF-GLB-EA-PWBS-0001 |
+| Title | Programme Work Breakdown Structure |
+| Issue | Issue 0.1 |
+| Status | Authored Issue - For Stakeholder Review |
+| Classification | Internal Strategic |
+| Document Owner | Project Falcon Programme Director |
+| Custodian | Programme Management / Enterprise Architecture Lead |
+| Parent Documents | PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0; PF-GLB-EA-EDSM-0001 Rev 0 |
+| Downstream Interfaces | UAE and KSA country libraries; sector studies; business-model analysis; comparative decisions; establishment readiness and implementation plans |
+
+
+## Revision and Issue History
+
+| Issue | Date | Description | Status |
+| --- | --- | --- | --- |
+| Issue 0.1 | 16 July 2026 | Initial authored issue defining the programme execution architecture, WBS hierarchy, work package standard, lifecycle, dependencies, gates, accountability, progress controls and initial work package register. | For stakeholder review |
+
+
+## Approval Matrix
+
+| Role | Name | Action | Status |
+| --- | --- | --- | --- |
+| Prepared by | Project Falcon Authoring Team | Prepare and self-check | Complete |
+| Programme governance review | To be nominated | Confirm alignment with MDR workstreams, phases and decision gates | Pending |
+| Enterprise architecture review | To be nominated | Confirm interfaces with EOM, EKAM and EDSM | Pending |
+| Business review | To be nominated | Confirm practicality for UAE/KSA execution | Pending |
+
+
+## Document Purpose
+
+This document converts the approved Project Falcon governance, ontology, knowledge architecture and data architecture into an executable programme structure. It defines how work is decomposed, identified, sequenced, owned, accepted and reported without creating a detailed software schedule or a permanent operating procedure.
+
+
+# Table of Contents
+
+| Section | Title | Page |
+| --- | --- | --- |
+| 1 | Executive Summary | 4 |
+| 2 | Purpose, Scope and Boundaries | 6 |
+| 3 | Governing Programme-Execution Principles | 7 |
+| 4 | Foundation Manual Interfaces | 8 |
+| 5 | Programme Execution Architecture | 9 |
+| 6 | Work Breakdown Hierarchy and Coding | 10 |
+| 7 | Controlled Work Package Standard | 12 |
+| 8 | Deliverables and Acceptance Architecture | 14 |
+| 9 | Dependency and Sequence Management | 15 |
+| 10 | Milestones and Decision Gates | 17 |
+| 11 | Roles, Accountability and Handover | 18 |
+| 12 | Effort, Duration and Resource Planning | 19 |
+| 13 | Progress, Status and Reporting | 20 |
+| 14 | Quality, Risk, Assumption and Change Control | 22 |
+| 15 | Country and Sector Delivery Model | 23 |
+| 16 | Foundation-to-Implementation Transition | 24 |
+| 17 | Issue 0.1 Implementation Priorities | 25 |
+| Appendix A | Initial WBS Dictionary | 26 |
+| Appendix B | Initial Work Package Register | 27 |
+| Appendix C | Work Package Data Template | 29 |
+| Appendix D | Issue 0.1 Acceptance Checklist | 30 |
+
+
+## Abbreviations
+
+| Code | Meaning |
+| --- | --- |
+| EEOS | Enterprise Engineering Operating System |
+| MDR | Master Document Register and Programme Governance Manual |
+| EOM | Enterprise Ontology Manual |
+| EKAM | Enterprise Knowledge Architecture Manual |
+| EDSM | Enterprise Data Schema Manual |
+| PWBS | Programme Work Breakdown Structure |
+| WBS | Work Breakdown Structure |
+| WP | Work Package |
+| RACI | Responsible, Accountable, Consulted and Informed |
+| CI | Continuous Improvement |
+
+
+# 1. Executive Summary
+
+
+## 1.1 Purpose and business relevance
+
+Project Falcon now has four approved foundation baselines that define programme governance, shared meaning, knowledge organisation and data structure. The PWBS is the fifth and final foundation document. Its purpose is to convert those controls into work that can be assigned, sequenced, estimated, reviewed and accepted.
+
+The PWBS is deliberately not a software implementation plan and is not a detailed operating procedure. It provides a stable execution architecture that can be used in Git, a spreadsheet, a project-management platform or another approved tool without changing the meaning of the work packages.
+
+
+## 1.2 Issue 0.1 outcomes
+
+- A programme hierarchy linking phases, workstreams, deliverable groups, work packages and optional tasks.
+- A controlled work package standard with required scope, deliverables, dependencies, ownership, acceptance and control information.
+- A lifecycle for taking work from planned status through readiness, execution, assurance, acceptance and closure.
+- A phase and decision-gate sequence aligned with the MDR roadmap.
+- Accountability, progress, dependency, risk and change controls suitable for country and sector intelligence work.
+- An initial WBS dictionary and work package register for completing the foundation and starting UAE/KSA implementation.
+
+## 1.3 Control position
+
+The authoritative programme scope remains in the MDR. The EOM governs meaning, the EKAM governs knowledge, and the EDSM governs structured data. The PWBS governs the work required to create and maintain those assets and to produce the approved country, sector, commercial and implementation outputs.
+
+*Figure 1 - Programme execution architecture*
+
+
+# 2. Purpose, Scope and Boundaries
+
+
+## 2.1 Purpose
+
+The PWBS defines the minimum architecture required to plan and control Project Falcon execution. It establishes the hierarchy, coding, work package content, dependencies, decision gates, accountability and completion evidence required for reliable delivery.
+
+
+## 2.2 In scope
+
+- Programme phases and their relationship to MDR decision gates.
+- Workstream and deliverable-group decomposition.
+- Work package identification, definition, lifecycle and closure.
+- Deliverable, dependency, resource, progress, quality, risk and change controls.
+- Initial work packages for foundation closure and UAE/KSA intelligence mobilisation.
+- Interfaces with controlled documents, datasets, models, registers and decisions.
+
+## 2.3 Out of scope
+
+- Detailed day-by-day scheduling, timesheets or personal task management.
+- Selection or configuration of project-management software.
+- Detailed SOPs for research, engineering design, commercial estimating or document production.
+- Permanent organisational design beyond the accountability needed for the programme.
+- Country-specific factual conclusions, which belong in the UAE and KSA controlled libraries.
+
+## 2.4 Application rule
+
+A work item shall be controlled as a work package when it has a distinct output, accountable owner, material dependency, acceptance requirement or decision consequence. Minor actions may remain tasks within a work package and do not require separate governance unless their consequence justifies it.
+
+
+# 3. Governing Programme-Execution Principles
+
+| ID | Principle | Requirement |
+| --- | --- | --- |
+| P1 | Outcome before activity | Work shall be defined by the output or decision it supports, not by a list of actions alone. |
+| P2 | One accountable owner | Each work package and controlled deliverable shall have one accountable owner. |
+| P3 | Evidence-based completion | Work is complete only when acceptance evidence exists; elapsed time or effort is not completion. |
+| P4 | Dependencies are explicit | Required inputs, interfaces and downstream consumers shall be visible before execution. |
+| P5 | Progress is not approval | Reported progress shall not be confused with technical review, acceptance or gate approval. |
+| P6 | Minimum sufficient detail | The PWBS shall provide enough detail for control without turning the programme into a task-administration system. |
+| P7 | Country separation with controlled reuse | UAE and KSA work shall remain separately identifiable while reusing common structures and authoritative knowledge. |
+| P8 | Architecture before automation | No software workflow shall redefine an approved work package, status, identifier or decision right. |
+| P9 | Human accountability | AI and automation may assist execution but may not own, approve or accept work. |
+| P10 | Change follows consequence | The level of change control shall be proportional to the effect on decisions, dependencies, cost, schedule and controlled assets. |
+
+
+## 3.1 North Star test
+
+Every work package shall be testable against the programme North Star: establishing and growing a technically credible UAE/KSA engineering business, supported by a durable operating system and responsible use of knowledge, engineering and AI. Work that does not support this outcome, a mandatory control or an approved decision shall be deferred or removed.
+
+
+# 4. Foundation Manual Interfaces
+
+The PWBS depends on the four earlier foundation baselines. It does not replace their authority; it translates their requirements into executable work.
+
+| Foundation | Question answered | PWBS use |
+| --- | --- | --- |
+| MDR | What is governed, why, and through which workstreams and gates? | Defines programme scope, phases, workstreams, controlled deliverables and decision authorities. |
+| EOM | What exists and what does it mean? | Supplies entity, role, relationship and terminology controls used in work package inputs and outputs. |
+| EKAM | How is enterprise knowledge organised and governed? | Defines knowledge assets, lifecycle, validation and publication activities that require work packages. |
+| EDSM | How is information represented, validated and exchanged? | Defines record, dataset, model and release controls implemented through work packages. |
+| PWBS | What work creates, validates and maintains the programme outputs? | Assigns execution, sequence, ownership, effort, acceptance and closure. |
+
+
+## 4.1 Interface rule
+
+Where an upstream manual changes materially, the affected work package owner shall assess whether scope, sequence, deliverables, estimates, acceptance criteria or downstream work packages require revision. A dependency does not automatically require reissue, but the materiality assessment shall be recorded.
+
+
+## 4.2 Downstream users
+
+- UAE and KSA market, regulatory, establishment, technical and commercial work.
+- Sector intelligence for data centres, healthcare, airports, metro/rail, district cooling, commercial, infrastructure and other priority sectors.
+- Business-model and financial analysis for consultancy/supervision and turnkey MEP delivery.
+- Comparative decision packages, establishment readiness and staged implementation.
+- Future recurring knowledge maintenance and continuous improvement.
+
+# 5. Programme Execution Architecture
+
+*Figure 2 - Programme work breakdown hierarchy*
+
+
+## 5.1 Hierarchical control
+
+The PWBS uses six levels. Levels 0 to 4 are controlled programme levels. Level 5 tasks are optional and may be managed in the delivery tool selected for the work package.
+
+| Level | Object | Purpose | Control requirement |
+| --- | --- | --- | --- |
+| 0 | Programme | Project Falcon as the single governed programme. | One programme authority and North Star. |
+| 1 | Phase | Major decision-oriented stage P0 to P5. | Defined entry, outputs and exit gate. |
+| 2 | Workstream | Stable accountability domain WS-01 to WS-09. | One lead workstream per work package. |
+| 3 | Deliverable Group | Coordinated family of outputs. | Named owner and dependency boundary. |
+| 4 | Work Package | Owned and acceptance-based unit of work. | Full work package record required. |
+| 5 | Task / Activity | Optional execution step within a work package. | Managed locally; shall not replace WP acceptance. |
+
+
+## 5.2 Dual classification
+
+A work package is classified by both phase and accountable workstream. This avoids forcing execution into a single hierarchy. For example, a UAE regulatory pathway work package may belong to Phase P1 Country and Sector Evidence and be accountable to WS-04 Business Establishment, with support from WS-05 Technical Excellence and WS-02 Enterprise Knowledge.
+
+
+## 5.3 Deliverable groups
+
+Deliverable groups are used where several work packages combine into a controlled output or decision package. They do not need a separate document number unless the group itself produces a controlled asset listed in the MDR.
+
+
+# 6. Work Breakdown Hierarchy and Coding
+
+
+## 6.1 Phase codes
+
+| Code | Phase | Purpose | Exit Gate |
+| --- | --- | --- | --- |
+| P0 | Foundation | Complete and baseline the five foundation manuals. | F0 |
+| P1 | Country and Sector Evidence | Build UAE/KSA and priority-sector evidence. | M1 |
+| P2 | Business Model and Finance | Test delivery models, establishment structures and financial viability. | B1 |
+| P3 | Comparative Decision | Compare options and select country, model and sequence. | F1 |
+| P4 | Establishment Readiness | Prepare licensing, people, partners, systems, capital and mobilisation. | R1 |
+| P5 | Implementation and Continuous Improvement | Execute approved entry plan and maintain the operating system. | L1 |
+
+
+## 6.2 Workstream codes
+
+| Code | Workstream |
+| --- | --- |
+| WS-01 | Governance |
+| WS-02 | Enterprise Knowledge |
+| WS-03 | Market Intelligence |
+| WS-04 | Business Establishment |
+| WS-05 | Technical Excellence |
+| WS-06 | Commercial & Financial |
+| WS-07 | Operations & Delivery |
+| WS-08 | AI & Automation |
+| WS-09 | Templates & Knowledge Assets |
+
+
+## 6.3 Work package identifier
+
+The controlled identifier format is: WP-[Phase]-[Workstream]-[Sequence]. Example: WP-P1-WS03-004. Country, sector and deliverable-group metadata are stored as attributes rather than embedded in the identifier, avoiding unnecessary renumbering when scope evolves.
+
+| Element | Rule | Example |
+| --- | --- | --- |
+| Prefix | Always WP. | WP |
+| Phase | P0 to P5. | P1 |
+| Workstream | WS01 to WS09 without hyphen inside the element. | WS03 |
+| Sequence | Three-digit sequence within the phase/workstream combination. | 004 |
+| Full ID | Persistent and never reused. | WP-P1-WS03-004 |
+
+
+## 6.4 WBS path
+
+A WBS path may be displayed as P1.WS03.UAE-MKT.WP004 for navigation and reporting. The path is descriptive and may change if a work package moves between deliverable groups; the persistent work package identifier shall not be changed solely for reporting convenience.
+
+
+# 7. Controlled Work Package Standard
+
+*Figure 3 - Controlled work package pattern*
+
+
+## 7.1 Minimum work package record
+
+| Field Group | Minimum Requirement |
+| --- | --- |
+| Identity | Work package ID, title, phase, lead workstream and deliverable group. |
+| Purpose | Decision or controlled outcome supported. |
+| Scope | Inclusions, exclusions and boundaries. |
+| Deliverables | Outputs, formats and controlled-document references. |
+| Dependencies | Mandatory inputs, supporting inputs and downstream consumers. |
+| Ownership | Accountable owner, responsible contributors, reviewers and approver. |
+| Plan | Effort range, duration range, target dates and resource assumptions. |
+| Acceptance | Criteria, evidence and authority required to accept the package. |
+| Control | Status, progress basis, risks, issues, assumptions and change state. |
+| Closure | Accepted outputs, residual actions, lessons and maintenance handover. |
+
+
+## 7.2 Work package sizing
+
+A work package should normally produce one coherent outcome that can be assigned to one accountable owner and reviewed as a unit. A package is too large when it contains unrelated outputs, multiple independent acceptance authorities or a duration that prevents meaningful progress assessment. It is too small when its administration is greater than its decision or delivery value.
+
+
+## 7.3 Definition of ready
+
+- The purpose and scope are understandable to the accountable owner.
+- Mandatory upstream inputs are available or an approved assumption is recorded.
+- The responsible resources and reviewer are identified.
+- Acceptance criteria and required evidence are stated.
+- Known dependencies, security constraints and material risks are visible.
+- The planned output is not duplicated by another active work package.
+
+## 7.4 Definition of done
+
+- All required deliverables are complete and stored in the controlled location.
+- Acceptance criteria have been tested and evidence recorded.
+- Review comments are resolved or formally dispositioned.
+- Downstream consumers and change impacts have been notified where required.
+- Residual risks, assumptions and maintenance responsibilities are handed over.
+- The accountable owner and acceptance authority have confirmed closure.
+*Figure 5 - Work package lifecycle*
+
+
+# 8. Deliverables and Acceptance Architecture
+
+
+## 8.1 Deliverable classes
+
+| Class | Description | Examples | Acceptance evidence |
+| --- | --- | --- | --- |
+| Controlled publication | Issued manual, report, plan or decision paper. | Country report, sector study, business plan. | Approved issue, review record and source traceability. |
+| Register / dataset | Structured controlled information. | Client register, project pipeline, requirement register. | Schema validation, completeness and steward approval. |
+| Model / calculation | Analytical logic and outputs. | Financial model, opportunity scoring, resource model. | Verification, assumptions, sensitivity and reviewer approval. |
+| Decision package | Synthesis prepared for a named choice. | Country sequence, partner selection, business model. | Decision record, alternatives, criteria and evidence cut-off. |
+| Capability asset | Reusable method, template or technical position. | Design guide, checklist, standard comparison. | Technical review and controlled release. |
+| Implementation result | Executed establishment or mobilisation outcome. | Licence, bank account, insurance, systems. | External confirmation and internal handover. |
+
+
+## 8.2 Acceptance authority
+
+The work package accountable owner confirms that the package is complete, but may not be the final acceptance authority. Acceptance authority follows the consequence of the deliverable and may sit with programme governance, enterprise architecture, business leadership, technical authority or another nominated decision owner.
+
+
+## 8.3 Acceptance evidence
+
+| Evidence Type | Application |
+| --- | --- |
+| Review record | Names, roles, dates, comments and resolution. |
+| Validation report | Structural, semantic, numerical or package checks. |
+| Approval record | Decision, conditions, dissent and effective date. |
+| External evidence | Authority correspondence, licence, certificate or supplier confirmation. |
+| Traceability record | Sources, assumptions, datasets, models and linked decisions. |
+| Handover record | Custodian, maintenance trigger, access location and residual actions. |
+
+
+## 8.4 Conditional acceptance
+
+Conditional acceptance may be used where the output is fit for its immediate decision purpose but a defined residual action remains. Conditions shall have an owner, due date and consequence. A condition shall not be used to bypass a missing mandatory requirement or unresolved high-consequence technical, legal or financial issue.
+
+
+# 9. Dependency and Sequence Management
+
+
+## 9.1 Dependency types
+
+| Type | Meaning | Control |
+| --- | --- | --- |
+| Mandatory prerequisite | The work package cannot reliably start or complete without the input. | Blocks Ready or Acceptance status. |
+| Supporting input | Improves quality but may be replaced by an approved assumption. | Assumption and confidence shall be recorded. |
+| Interface dependency | Two work packages must coordinate definitions, timing or outputs. | Named interface owner and review point. |
+| Downstream dependency | Another work package or decision consumes the output. | Consumer notification and change-impact assessment. |
+| External dependency | Authority, partner, supplier or market event outside direct control. | Owner, forecast, contingency and escalation trigger. |
+| Resource dependency | Shared specialist, reviewer or tool limits execution. | Capacity assumption and priority rule. |
+
+
+## 9.2 Dependency register
+
+Material dependencies shall be recorded against both the predecessor and successor work package. The dependency record shall state the required input, date or condition, owner, current status, impact if late and approved mitigation.
+
+
+## 9.3 Sequence rule
+
+Work may overlap where this reduces programme duration without undermining evidence quality or creating uncontrolled rework. Overlap shall be explicit. For example, early market scanning may begin while detailed data schemas are finalised, but controlled country publication shall not be accepted until the required schema, evidence and review controls are operational.
+
+*Figure 4 - Phase and decision-gate sequence*
+
+
+## 9.4 Critical path
+
+The programme critical path is defined by the longest sequence of work packages and gates that controls a required decision or implementation date. Criticality shall not be assigned merely because a work package is important; it shall be supported by dependency logic and forecast impact.
+
+
+# 10. Milestones and Decision Gates
+
+
+## 10.1 Gate standard
+
+| Gate | Decision Purpose | Minimum Evidence |
+| --- | --- | --- |
+| F0 - Foundation Ready | Confirm the five foundation manuals are approved for controlled implementation. | Baselines, interfaces, work package mobilisation and unresolved action plan. |
+| M1 - Market Evidence Ready | Confirm UAE/KSA and priority-sector evidence is sufficient for business-model testing. | Country and sector intelligence, confidence, gaps and evidence cut-off. |
+| B1 - Business Model Ready | Confirm viable delivery-model and financial options are defined. | Legal, commercial, operational, capital and risk analysis. |
+| F1 - Falcon Strategic Decision | Select country, entry model, sector priorities and sequence. | Comparative decision package and approval record. |
+| R1 - Establishment Ready | Confirm mobilisation requirements, funding and owners are ready. | Licensing, people, partners, systems, capital and implementation plan. |
+| L1 - Launch / Learning Review | Confirm implementation outcomes and controlled transition to continuous improvement. | Delivered outcomes, lessons, residual risks and maintenance plan. |
+
+
+## 10.2 Milestones versus gates
+
+A milestone records a significant event or deliverable date. A gate is a decision that determines whether the programme proceeds, pauses, reworks or changes direction. Milestones may support a gate but do not replace the gate decision.
+
+
+## 10.3 Gate outcomes
+
+| Outcome | Meaning |
+| --- | --- |
+| Proceed | Requirements satisfied; next phase may commence. |
+| Proceed with conditions | Next phase may commence subject to controlled residual actions. |
+| Rework | Evidence or acceptance is insufficient; specified work must be repeated or completed. |
+| Hold | External dependency, capacity or decision requires pause. |
+| Redirect | Scope or sequence changes based on evidence. |
+| Stop | The programme or option no longer supports the North Star or acceptable risk position. |
+
+
+## 10.4 Gate pack
+
+Each gate pack shall state the decision, sponsor, evidence cut-off, required outputs, open conditions, risks, recommended outcome and links to the accepted work packages. The gate record shall preserve the rationale and any dissent.
+
+
+# 11. Roles, Accountability and Handover
+
+
+## 11.1 Core roles
+
+| Role | Accountability |
+| --- | --- |
+| Programme Sponsor | Owns strategic direction, major investment decisions and programme continuation. |
+| Programme Director | Owns integrated delivery, priorities, gates, escalation and overall programme status. |
+| Workstream Lead | Owns workstream outputs, resourcing, quality and cross-workstream coordination. |
+| Work Package Owner | Accountable for scope, plan, progress, deliverables, acceptance evidence and closure. |
+| Contributor | Performs defined work and records evidence, assumptions and issues. |
+| Reviewer | Checks the output against stated technical, business, data or governance criteria. |
+| Acceptance Authority | Confirms that acceptance criteria are met and approves conditions or closure. |
+| Knowledge / Data Steward | Maintains the controlled asset after handover and manages review triggers. |
+
+
+## 11.2 RACI rules
+
+- Each work package shall have one Accountable owner.
+- Multiple Responsible contributors may be assigned where coordination is explicit.
+- Consulted roles shall be used selectively for material interfaces, not as a substitute for ownership.
+- Informed roles shall receive the output or change notice but do not approve it.
+- The Acceptance Authority shall be distinct from the author where consequence or independence requires it.
+- AI systems shall not appear as Accountable, Responsible or Acceptance Authority roles.
+
+## 11.3 Handover
+
+A work package that produces a controlled asset is not closed until the asset has a custodian, storage location, access classification, review trigger and known downstream consumers. Handover shall also record unresolved conditions and the work package or operational process that owns them.
+
+
+## 11.4 Capacity conflicts
+
+Where the same specialist or reviewer is required by multiple critical work packages, the Programme Director shall establish priority based on decision consequence, gate dependency and realistic substitution options. Resource conflicts shall not be hidden through optimistic dates.
+
+
+# 12. Effort, Duration and Resource Planning
+
+
+## 12.1 Planning approach
+
+Issue 0.1 uses range-based planning rather than false precision. Effort, duration and resource assumptions shall be progressively refined as scope and evidence improve. Estimates are planning inputs, not commitments independent of assumptions.
+
+| Estimate Class | Use | Typical Accuracy Position |
+| --- | --- | --- |
+| Class 5 - Concept | Initial architecture or market-scan planning. | Very wide range; major assumptions unresolved. |
+| Class 4 - Screening | Prioritisation and mobilisation planning. | Wide range; key scope and dependencies known. |
+| Class 3 - Budget / Baseline | Gate, funding or resource baseline. | Moderate range; deliverables and controls defined. |
+| Class 2 - Control | Active delivery and forecast update. | Narrower range; actual performance available. |
+| Class 1 - Closeout | Final actual effort, duration and lesson record. | Actual outcome with explanation of variance. |
+
+
+## 12.2 Effort and duration
+
+Effort is the estimated labour required. Duration is the elapsed working time. The two shall not be treated as interchangeable. Review waiting time, external authority response, parallel work and limited specialist capacity can cause duration to exceed effort significantly.
+
+
+## 12.3 Resource profile
+
+| Resource Attribute | Requirement |
+| --- | --- |
+| Accountable owner | Named role with sufficient authority and availability. |
+| Contributors | Disciplines, expected effort and timing. |
+| Reviewer / approver | Required independence, competence and lead time. |
+| External support | Consultant, legal, tax, supplier, partner or authority dependency. |
+| Tools and access | Required systems, datasets, subscriptions or document access. |
+| Contingency | Allowance for rework, uncertainty and external delay appropriate to consequence. |
+
+
+## 12.4 Baseline and forecast
+
+The approved baseline records the expected scope, deliverables, effort, duration and gate contribution. The current forecast reflects the best available view. Variance is the difference between baseline and forecast and shall be explained where material.
+
+
+# 13. Progress, Status and Reporting
+
+*Figure 6 - Progress and evidence roll-up*
+
+
+## 13.1 Status values
+
+| Status | Meaning |
+| --- | --- |
+| Planned | Approved in the PWBS but not yet ready to start. |
+| Ready | Definition of ready is satisfied and execution may start. |
+| In Progress | Controlled work is underway. |
+| Review | Required output is complete enough for assurance. |
+| Accepted | Acceptance criteria are met; closure actions may remain. |
+| Closed | Acceptance, records, handover and lessons are complete. |
+| On Hold | Paused by decision, external dependency or capacity constraint. |
+| Cancelled | Formally stopped; rationale and impacts recorded. |
+
+
+## 13.2 Progress measurement
+
+Progress shall be measured using observable completion of defined deliverables and acceptance steps. Percentage-complete values may be used only where the basis is stated. A work package shall not report high completion solely because substantial effort has been spent.
+
+
+## 13.3 Minimum status report
+
+| Field | Requirement |
+| --- | --- |
+| Overall state | Status, confidence and accountable owner. |
+| Completed since last report | Accepted outputs or evidenced progress. |
+| Next period | Planned outputs and dependencies. |
+| Forecast | Target completion and gate effect. |
+| Risks / issues | Material items, owner and response. |
+| Decisions required | Decision, authority and latest useful date. |
+| Changes | Approved, proposed or pending baseline changes. |
+| Evidence links | Controlled deliverables, validation and acceptance records. |
+
+
+## 13.4 Roll-up rule
+
+Programme and phase status shall be derived from accepted outputs, critical dependencies, forecast dates, unresolved risks and gate readiness. Simple averaging of work package percentages is prohibited because it can hide blocked critical work and overstate readiness.
+
+
+# 14. Quality, Risk, Assumption and Change Control
+
+
+## 14.1 Integrated control
+
+Quality, risk, assumptions and change are integrated into work package delivery. They are not separate administrative streams. Each work package shall identify the controls proportionate to its consequence and intended decision use.
+
+| Control Object | Minimum Record |
+| --- | --- |
+| Quality requirement | Applicable criteria, reviewer, evidence and disposition. |
+| Risk | Cause, event, consequence, owner, response and current exposure. |
+| Issue | Current problem, impact, owner, due date and escalation. |
+| Assumption | Statement, basis, confidence, owner and validation trigger. |
+| Change request | Reason, scope, impact, options, recommendation and authority. |
+| Decision | Question, alternatives, evidence, outcome, owner and effective date. |
+| Lesson | Observation, consequence, recommended reuse and affected assets. |
+
+
+## 14.2 Change classes
+
+| Class | Example | Approval |
+| --- | --- | --- |
+| Editorial | Formatting, spelling or non-substantive clarification. | Work package owner. |
+| Minor | No material effect on scope, gate, cost, duration or dependent outputs. | Workstream lead. |
+| Material | Changes deliverables, dependencies, acceptance, forecast or decision evidence. | Programme Director and affected authorities. |
+| Strategic | Changes country, business model, programme scope, investment or North Star. | Programme Sponsor / decision authority. |
+
+
+## 14.3 Escalation triggers
+
+- A critical dependency threatens a gate or committed external date.
+- A mandatory legal, regulatory, technical or commercial requirement cannot be met.
+- Forecast effort, duration or cost exceeds the approved tolerance.
+- Evidence quality or confidence is insufficient for the intended decision.
+- A work package conflicts with an approved foundation baseline or another accepted output.
+- A confidentiality, security, data-transfer or responsible-AI control may have been breached.
+
+# 15. Country and Sector Delivery Model
+
+
+## 15.1 Country separation
+
+UAE and KSA work packages shall remain separately identifiable where jurisdiction, evidence, stakeholders, licensing, procurement, commercial conditions or conclusions may differ. Common methods, schemas, templates and global knowledge may be reused through controlled dependencies rather than copied without ownership.
+
+
+## 15.2 Country delivery pattern
+
+| Deliverable Group | Typical Work Packages | Primary Workstreams |
+| --- | --- | --- |
+| Country baseline | Jurisdictions, economy, construction market, sector demand and evidence register. | WS-03, WS-02 |
+| Business establishment | Legal forms, ownership, licensing, tax, labour, banking, insurance and local content. | WS-04, WS-06 |
+| Client and project intelligence | Clients, developers, authorities, consultants, contractors, projects and procurement routes. | WS-03, WS-04 |
+| Technical pathways | Codes, authorities, approvals, design, commissioning and sector requirements. | WS-05, WS-02 |
+| Commercial and financial | Fees, rates, costs, working capital, contracts, bonding and financial scenarios. | WS-06, WS-07 |
+| Decision synthesis | Country attractiveness, entry model, partner, sector and sequence. | WS-01, WS-03 to WS-07 |
+
+
+## 15.3 Sector delivery pattern
+
+Each priority sector shall use a common minimum pattern: demand and pipeline; client and procurement environment; regulatory and authority pathway; technical requirements; competitor and partner landscape; commercial characteristics; capability gap; risks; and recommended market position. Sector-specific work packages may add requirements but shall not remove the common minimum without approval.
+
+
+## 15.4 Evidence cut-off
+
+Country and sector deliverables shall state an evidence cut-off date. Later developments may trigger update or caveat, but shall not prevent a decision indefinitely. The gate owner shall determine whether new information is material to the decision.
+
+
+# 16. Foundation-to-Implementation Transition
+
+
+## 16.1 Foundation completion
+
+The foundation phase is complete when MDR, EOM, EKAM, EDSM and PWBS Revision 0 baselines are approved, their interfaces are consistent, and the initial country-intelligence work packages are ready to commence under controlled ownership.
+
+
+## 16.2 Transition sequence
+
+| Step | Action | Output |
+| --- | --- | --- |
+| 1 | Approve the five foundation baselines and open controlled action register. | Gate F0 decision record. |
+| 2 | Nominate workstream leads, work package owners, reviewers and acceptance authorities. | Accountability register. |
+| 3 | Create the initial UAE and KSA deliverable groups and package records. | Mobilised PWBS register. |
+| 4 | Confirm source access, data structures, publication templates and security controls. | Definition-of-ready evidence. |
+| 5 | Execute priority country, sector and establishment work packages. | Accepted P1 deliverables. |
+| 6 | Assemble business-model and financial decision packages. | P2 outputs and Gate B1. |
+| 7 | Complete comparative decision and establishment-readiness planning. | Gates F1 and R1. |
+| 8 | Implement the approved route and transition recurring work to controlled maintenance. | P5 delivery and Gate L1. |
+
+
+## 16.3 Foundation work closure
+
+Open development comments from the foundation manuals shall be converted into controlled actions or work packages. They shall not remain embedded as ambiguous future intent. A completed foundation document may still have downstream implementation actions without being considered incomplete.
+
+
+## 16.4 No additional foundation manuals
+
+The PWBS completes the approved five-document foundation. Additional manuals, frameworks, SOPs or software shall be created only where implementation demonstrates a defined requirement and the MDR approves the controlled asset.
+
+
+# 17. Issue 0.1 Implementation Priorities
+
+
+## 17.1 Immediate priorities
+
+| Priority | Action | Owner | Acceptance |
+| --- | --- | --- | --- |
+| P1 | Review PWBS hierarchy, codes, lifecycle and work package standard against all four parent baselines. | Enterprise Architecture Lead | No unresolved interface conflict. |
+| P2 | Nominate programme, workstream and acceptance roles for controlled mobilisation. | Programme Director | Accountability register approved. |
+| P3 | Load the initial work package register into the selected interim control tool. | Programme Management Lead | IDs, dependencies, owners and status preserved. |
+| P4 | Mobilise the first UAE and KSA country-baseline work packages. | WS-03 / WS-04 Leads | Definition of ready satisfied. |
+| P5 | Test one cross-domain decision package through the full lifecycle. | Programme Director | Accepted pilot with lessons recorded. |
+| P6 | Capture issues and enhancements for Issue 0.2 without creating parallel work structures. | PWBS Custodian | Controlled change log. |
+
+
+## 17.2 Issue 0.2 direction
+
+Issue 0.2 should add detailed country and sector work package profiles, an expanded dependency and milestone register, effort and review-cadence guidance, and a pilot integrated schedule. It should not redefine the foundation hierarchy unless pilot evidence demonstrates a material defect.
+
+
+## 17.3 Acceptance position
+
+Issue 0.1 is suitable for stakeholder review when the hierarchy, identifiers, work package standard, phase and gate sequence, accountability and initial register can be applied without inventing missing control intent.
+
+
+# Appendix A - Initial WBS Dictionary
+
+| WBS Code | Element | Boundary |
+| --- | --- | --- |
+| 0.0 | Project Falcon Programme | Entire programme governed by the MDR. |
+| P0 | Foundation | Five foundation baselines and mobilisation controls. |
+| P0.WS01 | Governance | MDR control, decisions, reviews and programme status. |
+| P0.WS02 | Enterprise Knowledge | EOM, EKAM, EDSM, PWBS and foundation registers. |
+| P1 | Country and Sector Evidence | UAE/KSA market, establishment, technical and commercial evidence. |
+| P1.WS03 | Market Intelligence | Market, client, project, competitor and procurement intelligence. |
+| P1.WS04 | Business Establishment | Legal, licensing, tax, labour, insurance and entry requirements. |
+| P1.WS05 | Technical Excellence | Codes, authority pathways, design and commissioning requirements. |
+| P1.WS06 | Commercial & Financial | Fees, rates, costs, contracts and financial benchmarks. |
+| P2 | Business Model and Finance | Delivery-model, organisation, capital and financial analysis. |
+| P2.WS04 | Business Establishment | Legal structures and partner options. |
+| P2.WS06 | Commercial & Financial | Financial models and risk-adjusted business cases. |
+| P2.WS07 | Operations & Delivery | Capability, staffing, systems and delivery-model requirements. |
+| P3 | Comparative Decision | Country, sector, model and sequence decision packages. |
+| P3.WS01 | Governance | Decision criteria, gate packs and approval record. |
+| P4 | Establishment Readiness | Mobilisation plan and readiness evidence. |
+| P4.WS04 | Business Establishment | Registrations, licences and external establishment actions. |
+| P4.WS07 | Operations & Delivery | People, systems, premises, partners and mobilisation. |
+| P5 | Implementation & Continuous Improvement | Approved launch, delivery, learning and maintenance. |
+| P5.WS08 | AI & Automation | Approved use cases after governing knowledge and workflows exist. |
+| P5.WS09 | Templates & Knowledge Assets | Reusable assets developed from demonstrated delivery needs. |
+
+
+# Appendix B - Initial Work Package Register
+
+| Work Package ID | Title | Phase | Lead | Primary Completion Evidence |
+| --- | --- | --- | --- | --- |
+| WP-P0-WS01-001 | Foundation baseline approval pack | P0 | WS-01 | F0 approval evidence and open-action register. |
+| WP-P0-WS01-002 | Programme accountability register | P0 | WS-01 | Named programme, workstream, reviewer and acceptance roles. |
+| WP-P0-WS02-001 | Foundation interface verification | P0 | WS-02 | MDR/EOM/EKAM/EDSM/PWBS interface check. |
+| WP-P0-WS02-002 | Initial controlled-register mobilisation | P0 | WS-02 | Core document, entity, asset, data and work package registers. |
+| WP-P0-WS09-001 | Publication and repository controls | P0 | WS-09 | Repository structure, issue package and reusable publication controls. |
+| WP-P1-WS03-001 | UAE country market baseline | P1 | WS-03 | Country demand, sectors and market evidence. |
+| WP-P1-WS03-002 | KSA country market baseline | P1 | WS-03 | Country demand, sectors and market evidence. |
+| WP-P1-WS03-003 | UAE client and project register | P1 | WS-03 | Prioritised clients, projects and procurement routes. |
+| WP-P1-WS03-004 | KSA client and project register | P1 | WS-03 | Prioritised clients, projects and procurement routes. |
+| WP-P1-WS03-005 | Competitor and partner landscape | P1 | WS-03 | Country-specific competitor, partner and capability evidence. |
+| WP-P1-WS04-001 | UAE establishment pathway | P1 | WS-04 | Legal forms, ownership, licensing, tax and labour pathway. |
+| WP-P1-WS04-002 | KSA establishment pathway | P1 | WS-04 | Legal forms, ownership, licensing, tax and labour pathway. |
+| WP-P1-WS04-003 | Local-content and registration requirements | P1 | WS-04 | Country obligations and qualification implications. |
+| WP-P1-WS05-001 | UAE authority and code pathway | P1 | WS-05 | Authorities, codes, approvals and technical obligations. |
+| WP-P1-WS05-002 | KSA authority and code pathway | P1 | WS-05 | Authorities, codes, approvals and technical obligations. |
+| WP-P1-WS05-003 | Data-centre sector intelligence | P1 | WS-05 | Demand, clients, requirements and capability position. |
+| WP-P1-WS05-004 | Healthcare sector intelligence | P1 | WS-05 | Demand, clients, requirements and capability position. |
+| WP-P1-WS05-005 | Airports sector intelligence | P1 | WS-05 | Demand, clients, requirements and capability position. |
+| WP-P1-WS05-006 | Metro and rail sector intelligence | P1 | WS-05 | Demand, clients, requirements and capability position. |
+| WP-P1-WS05-007 | District cooling sector intelligence | P1 | WS-05 | Demand, clients, requirements and capability position. |
+| WP-P1-WS06-001 | UAE fees and cost benchmarks | P1 | WS-06 | Consultancy, supervision and D&C commercial benchmarks. |
+| WP-P1-WS06-002 | KSA fees and cost benchmarks | P1 | WS-06 | Consultancy, supervision and D&C commercial benchmarks. |
+| WP-P1-WS06-003 | Contract, bonding and payment environment | P1 | WS-06 | Commercial risks and working-capital implications. |
+| WP-P1-WS02-001 | Country evidence and data validation pilot | P1 | WS-02 | Validated UAE/KSA data and publication package. |
+| WP-P2-WS04-001 | Consultancy/supervision entry option | P2 | WS-04 | Legal and establishment model for Option 1. |
+| WP-P2-WS04-002 | Turnkey MEP entry option | P2 | WS-04 | Legal and establishment model for Option 2. |
+| WP-P2-WS07-001 | Operating capability comparison | P2 | WS-07 | People, systems, delivery and assurance comparison. |
+| WP-P2-WS06-001 | Option 1 financial model | P2 | WS-06 | Revenue, cost, cash flow, capital and risk scenario. |
+| WP-P2-WS06-002 | Option 2 financial model | P2 | WS-06 | Revenue, cost, cash flow, capital and risk scenario. |
+| WP-P2-WS06-003 | Staged/hybrid entry model | P2 | WS-06 | Sequenced option and transition economics. |
+| WP-P3-WS01-001 | Country sequencing decision package | P3 | WS-01 | UAE-first, KSA-first, dual-entry or defer recommendation. |
+| WP-P3-WS01-002 | Business-model decision package | P3 | WS-01 | Consultancy, turnkey, staged or partner-led recommendation. |
+| WP-P3-WS01-003 | Priority sector portfolio decision | P3 | WS-01 | Target, monitor and defer sector portfolio. |
+| WP-P3-WS01-004 | Strategic partner route decision | P3 | WS-01 | Partner, alliance or independent route. |
+| WP-P4-WS04-001 | Establishment readiness plan | P4 | WS-04 | Licensing, banking, tax, insurance and external actions. |
+| WP-P4-WS07-001 | Organisation and staffing readiness | P4 | WS-07 | Minimum roles, recruitment and mobilisation sequence. |
+| WP-P4-WS07-002 | Delivery systems and assurance readiness | P4 | WS-07 | Design, QA, BIM, commercial and project-control readiness. |
+| WP-P4-WS06-001 | Capital and working-capital readiness | P4 | WS-06 | Funding requirement, limits and approval. |
+| WP-P4-WS03-001 | Launch pipeline and client-engagement plan | P4 | WS-03 | Qualified launch opportunities and engagement sequence. |
+| WP-P5-WS07-001 | Approved entry implementation | P5 | WS-07 | Executed launch plan and controlled handover. |
+| WP-P5-WS09-001 | Operational template release | P5 | WS-09 | Only templates proven necessary by implementation. |
+| WP-P5-WS08-001 | AI use-case implementation pilot | P5 | WS-08 | Approved, controlled use case with human accountability. |
+| WP-P5-WS02-001 | Knowledge maintenance cycle | P5 | WS-02 | Recurring review, update and supersession control. |
+| WP-P5-WS01-001 | Launch and learning review | P5 | WS-01 | Gate L1, lessons and continuous-improvement actions. |
+
+
+# Appendix C - Work Package Data Template
+
+| Field | Required Content |
+| --- | --- |
+| Work Package ID | Persistent identifier. |
+| Title | Concise outcome-oriented title. |
+| Phase / Workstream / Group | Classification and reporting path. |
+| Purpose / Decision Supported | Why the package exists. |
+| Scope and Exclusions | Included work and boundaries. |
+| Deliverables | Outputs and formats. |
+| Dependencies | Mandatory, supporting, interface, downstream and external. |
+| Accountable Owner | One named role. |
+| Contributors / Reviewers / Approver | Execution and assurance roles. |
+| Estimate | Effort range, duration range and resource assumptions. |
+| Target Dates | Planned start, review, acceptance and gate dates. |
+| Acceptance Criteria | Observable tests and required evidence. |
+| Status / Forecast / Confidence | Current execution position. |
+| Risks / Issues / Assumptions | Material control items. |
+| Change State | Baseline, proposed and approved changes. |
+| Closure / Handover | Acceptance, custodian, maintenance and lessons. |
+
+
+## Template use
+
+The template may be implemented in a spreadsheet, structured file, project-management platform or another approved tool. Field names may be mapped to system terminology, but their meaning and required controls shall remain consistent with this manual and the EDSM.
+
+
+# Appendix D - Issue 0.1 Acceptance Checklist
+
+| Acceptance Area | Test | Status |
+| --- | --- | --- |
+| Scope | Purpose, inclusions, exclusions and boundaries are explicit. |  |
+| Hierarchy | Levels 0 to 5 are coherent and do not duplicate MDR workstreams. |  |
+| Coding | Phase, workstream, work package and WBS-path rules are implementable. |  |
+| Work package standard | Minimum fields, sizing, ready and done criteria are sufficient. |  |
+| Dependencies | Types, sequencing and change-impact requirements are clear. |  |
+| Gates | P0-P5 and F0-M1-B1-F1-R1-L1 are aligned with the MDR. |  |
+| Accountability | Owner, reviewer, acceptance and handover roles are explicit. |  |
+| Planning | Effort, duration, resources, baseline and forecast are distinguished. |  |
+| Reporting | Status and roll-up avoid misleading percentage averaging. |  |
+| Integrated controls | Quality, risk, assumptions, changes and decisions are included. |  |
+| Country and sector use | UAE/KSA separation and controlled reuse are clear. |  |
+| Initial register | Foundation and first implementation packages are sufficient to mobilise. |  |
+| Presentation | Tables, figures, headers, footers and pagination are publication-ready. |  |
+| Downstream readiness | Issue 0.2 pilot requirements can be developed without inventing missing control intent. |  |
+
+
+## Issue 0.1 decision statement
+
+Issue 0.1 establishes the minimum programme execution architecture required to mobilise controlled UAE and KSA country and sector work. It is issued for stakeholder review. Review comments shall be resolved through a controlled change log and incorporated into later authored issues or the Revision 0 consolidated baseline.
+
