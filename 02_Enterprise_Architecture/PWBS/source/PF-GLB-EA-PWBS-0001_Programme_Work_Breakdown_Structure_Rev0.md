@@ -6,33 +6,17 @@
 
 ## Programme Work Breakdown Structure
 
-**Issue 0.3 - Resource Capacity, Estimate Profiles, Schedule Risk, Review Cadence and Programme Dashboards**
+**Revision 0 - Controlled Baseline**
 
-**Status:** Authored Issue - For Stakeholder Review
+**Status:** Controlled Baseline - Issued for Approval
 
-**Issue Date:** 17 July 2026
+**Revision Date:** 17 July 2026
 
 **Parent Baselines:** PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0; PF-GLB-EA-EDSM-0001 Rev 0
 
+**Supersedes:** PWBS Issues 0.1-0.4 upon approval
+
 ---
-
-PROJECT FALCON
-
-Enterprise Engineering Operating System (EEOS)
-
-PF-GLB-EA-PWBS-0001
-
-Programme Work Breakdown Structure
-
-Issue 0.3 - Resource Capacity, Estimate Profiles, Schedule Risk, Review Cadence and Programme Dashboards
-
-Status: Authored Issue - For Stakeholder Review
-
-Issue Date: 17 July 2026
-
-Parent Baselines: MDR Rev 0 | EOM Rev 0 | EKAM Rev 0 | EDSM Rev 0
-
-Classification: Internal Strategic
 
 
 # Document Control
@@ -41,22 +25,25 @@ Classification: Internal Strategic
 | --- | --- |
 | Document Number | PF-GLB-EA-PWBS-0001 |
 | Title | Programme Work Breakdown Structure |
-| Issue | Issue 0.3 |
-| Status | Authored Issue - For Stakeholder Review |
+| Revision | Rev 0 |
+| Status | Controlled Baseline - Issued for Approval |
 | Classification | Internal Strategic |
 | Document Owner | Project Falcon Programme Director |
 | Custodian | Programme Management / Enterprise Architecture Lead |
 | Parent Documents | PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0; PF-GLB-EA-EKAM-0001 Rev 0; PF-GLB-EA-EDSM-0001 Rev 0 |
 | Downstream Interfaces | UAE and KSA country libraries; sector studies; business-model analysis; comparative decisions; establishment readiness and implementation plans |
+| Supersedes | Issues 0.1, 0.2, 0.3 and 0.4 upon approval |
 
 
-## Revision and Issue History
+## Development and Revision History
 
 | Issue | Date | Description | Status |
 | --- | --- | --- | --- |
 | Issue 0.1 | 16 July 2026 | Initial authored issue defining the programme execution architecture, WBS hierarchy, work package standard, lifecycle, dependencies, gates, accountability, progress controls and initial work package register. | For stakeholder review |
 | Issue 0.2 | 17 July 2026 | Cumulative issue adding detailed country and sector work package architectures, dependency and interface controls, milestone and gate evidence, and a pilot integrated schedule. | For stakeholder review |
 | Issue 0.3 | 17 July 2026 | Cumulative issue adding resource-capacity and allocation controls, work package estimate profiles, schedule-risk scenarios, recurring review cadence and evidence-based programme dashboards. | For stakeholder review |
+| Issue 0.4 | 17 July 2026 | Cumulative issue adding implementation profiles and tailoring, governance integration and decision rights, release/handover/closure controls, assurance and auditability, continuous improvement, and Revision 0 baseline closure requirements. | For stakeholder review |
+| Rev 0 | 17 July 2026 | Consolidated baseline incorporating Issues 0.1-0.4, reconciling development-stage wording, confirming foundation-manual interfaces and registers, and correcting the programme assurance cycle figure. | Issued for approval |
 
 
 ## Approval Matrix
@@ -78,49 +65,61 @@ This document converts the approved Project Falcon governance, ontology, knowled
 
 | Section | Title | Page |
 | --- | --- | --- |
-| 1 | Executive Summary | 5 |
-| 2 | Purpose, Scope and Boundaries | 8 |
-| 3 | Governing Programme-Execution Principles | 9 |
-| 4 | Foundation Manual Interfaces | 10 |
-| 5 | Programme Execution Architecture | 11 |
-| 6 | Work Breakdown Hierarchy and Coding | 12 |
-| 7 | Controlled Work Package Standard | 14 |
-| 8 | Deliverables and Acceptance Architecture | 16 |
-| 9 | Dependency and Sequence Management | 17 |
-| 10 | Milestones and Decision Gates | 19 |
-| 11 | Roles, Accountability and Handover | 20 |
-| 12 | Effort, Duration and Resource Planning | 21 |
-| 13 | Progress, Status and Reporting | 22 |
-| 14 | Quality, Risk, Assumption and Change Control | 24 |
-| 15 | Country and Sector Delivery Model | 25 |
-| 16 | Foundation-to-Implementation Transition | 26 |
-| 17 | Issue 0.1 Implementation Priorities | 27 |
-| 18 | Country Delivery Work Package Architecture | 28 |
-| 19 | Sector Work Package Architecture | 30 |
-| 20 | Detailed Dependencies and Interfaces | 32 |
-| 21 | Milestones, Gates and Integrated Baseline | 34 |
-| 22 | Pilot Integrated Schedule | 36 |
-| 23 | Issue 0.2 Implementation and Validation | 38 |
-| 24 | Resource Capacity and Role Loading | 39 |
-| 25 | Work Package Estimating and Basis of Estimate | 41 |
-| 26 | Schedule Risk, Scenarios and Forecast Confidence | 43 |
-| 27 | Programme Review Cadence and Control Cycle | 45 |
-| 28 | Programme Dashboards and Decision Views | 47 |
-| 29 | Issue 0.3 Implementation and Validation | 49 |
-| Appendix A | Initial WBS Dictionary | 50 |
-| Appendix B | Initial Work Package Register | 51 |
-| Appendix C | Work Package Data Template | 53 |
-| Appendix D | Issue 0.1 Acceptance Checklist | 54 |
-| Appendix E | Detailed Country Work Package Register | 55 |
-| Appendix F | Detailed Sector Work Package Register | 56 |
-| Appendix G | Dependency and Milestone Register | 57 |
-| Appendix H | Pilot Integrated Schedule Baseline | 58 |
-| Appendix I | Issue 0.2 Acceptance Checklist | 59 |
-| Appendix J | Resource Capacity and Allocation Register | 60 |
-| Appendix K | Work Package Estimate Profile Register | 61 |
-| Appendix L | Schedule Risk and Scenario Register | 62 |
-| Appendix M | Review Cadence and Dashboard Register | 63 |
-| Appendix N | Issue 0.3 Acceptance Checklist | 64 |
+| 1 | Executive Summary | 7 |
+| 2 | Purpose, Scope and Boundaries | 10 |
+| 3 | Governing Programme-Execution Principles | 11 |
+| 4 | Foundation Manual Interfaces | 12 |
+| 5 | Programme Execution Architecture | 13 |
+| 6 | Work Breakdown Hierarchy and Coding | 14 |
+| 7 | Controlled Work Package Standard | 16 |
+| 8 | Deliverables and Acceptance Architecture | 18 |
+| 9 | Dependency and Sequence Management | 19 |
+| 10 | Milestones and Decision Gates | 21 |
+| 11 | Roles, Accountability and Handover | 22 |
+| 12 | Effort, Duration and Resource Planning | 23 |
+| 13 | Progress, Status and Reporting | 24 |
+| 14 | Quality, Risk, Assumption and Change Control | 26 |
+| 15 | Country and Sector Delivery Model | 27 |
+| 16 | Foundation-to-Implementation Transition | 28 |
+| 17 | Foundation Implementation Priorities | 29 |
+| 18 | Country Delivery Work Package Architecture | 30 |
+| 19 | Sector Work Package Architecture | 32 |
+| 20 | Detailed Dependencies and Interfaces | 34 |
+| 21 | Milestones, Gates and Integrated Baseline | 36 |
+| 22 | Pilot Integrated Schedule | 38 |
+| 23 | Country and Sector Package Implementation and Validation | 40 |
+| 24 | Resource Capacity and Role Loading | 41 |
+| 25 | Work Package Estimating and Basis of Estimate | 43 |
+| 26 | Schedule Risk, Scenarios and Forecast Confidence | 45 |
+| 27 | Programme Review Cadence and Control Cycle | 47 |
+| 28 | Programme Dashboards and Decision Views | 49 |
+| 29 | Resource, Estimate and Schedule-Control Implementation and Validation | 51 |
+| 30 | Implementation Profiles and Tailoring | 52 |
+| 31 | Governance Integration and Decision Rights | 54 |
+| 32 | Work Package Release, Handover and Closure | 56 |
+| 33 | Assurance, Auditability and Continuous Improvement | 58 |
+| 34 | Revision 0 Baseline Preparation and Closure | 61 |
+| 35 | Revision 0 Acceptance and Implementation | 63 |
+| Appendix A | Initial WBS Dictionary | 64 |
+| Appendix B | Initial Work Package Register | 65 |
+| Appendix C | Work Package Data Template | 67 |
+| Appendix D | Foundation Acceptance Checklist | 68 |
+| Appendix E | Detailed Country Work Package Register | 69 |
+| Appendix F | Detailed Sector Work Package Register | 70 |
+| Appendix G | Dependency and Milestone Register | 71 |
+| Appendix H | Pilot Integrated Schedule Baseline | 72 |
+| Appendix I | Country and Sector Package Acceptance Checklist | 73 |
+| Appendix J | Resource Capacity and Allocation Register | 74 |
+| Appendix K | Work Package Estimate Profile Register | 75 |
+| Appendix L | Schedule Risk and Scenario Register | 76 |
+| Appendix M | Review Cadence and Dashboard Register | 77 |
+| Appendix N | Resource and Schedule-Control Acceptance Checklist | 78 |
+| Appendix O | Implementation Profile Register | 79 |
+| Appendix P | Governance Interface and Decision-Rights Matrix | 80 |
+| Appendix Q | Release, Handover and Closure Register | 81 |
+| Appendix R | Assurance and Audit Register | 82 |
+| Appendix S | Revision 0 Closure Matrix | 83 |
+| Appendix T | Revision 0 Acceptance Checklist | 84 |
 
 ## Abbreviations
 
@@ -148,7 +147,7 @@ Project Falcon now has four approved foundation baselines that define programme 
 The PWBS is deliberately not a software implementation plan and is not a detailed operating procedure. It provides a stable execution architecture that can be used in Git, a spreadsheet, a project-management platform or another approved tool without changing the meaning of the work packages.
 
 
-## 1.2 Issue 0.1 outcomes
+## 1.2 Foundation execution architecture
 
 - A programme hierarchy linking phases, workstreams, deliverable groups, work packages and optional tasks.
 - A controlled work package standard with required scope, deliverables, dependencies, ownership, acceptance and control information.
@@ -164,9 +163,9 @@ The authoritative programme scope remains in the MDR. The EOM governs meaning, t
 *Figure 1 - Programme execution architecture*
 
 
-## 1.4 Issue 0.2 extensions
+## 1.4 Country and sector delivery architecture
 
-Issue 0.2 converts the foundation execution architecture into a practical mobilisation baseline. It defines detailed country and sector delivery packages, explicit dependency and interface controls, a milestone register, gate evidence requirements and an indicative integrated schedule expressed in relative weeks.
+The controlled baseline includes detailed country and sector delivery packages, explicit dependency and interface controls, a milestone register, gate evidence requirements and an indicative integrated schedule expressed in relative weeks.
 
 - Separate but comparable UAE and KSA country-delivery structures with controlled reuse of shared methods and data.
 - A standard sector work package pattern suitable for data centres, healthcare, airports, metro and rail, district cooling, commercial and other priority sectors.
@@ -174,15 +173,25 @@ Issue 0.2 converts the foundation execution architecture into a practical mobili
 - A milestone and gate baseline linking accepted work packages to decision readiness.
 - A pilot integrated schedule that can be transferred to the selected programme-control tool without changing work package meaning.
 
-## 1.5 Issue 0.3 extensions
+## 1.5 Resource, estimate and schedule-control architecture
 
-Issue 0.3 adds the controls needed to forecast and steer the programme after mobilisation. It defines resource-capacity and allocation rules, work package estimate profiles, schedule-risk and scenario controls, recurring review cadence, and evidence-based dashboards.
+The controlled baseline includes the controls needed to forecast and steer the programme after mobilisation: resource-capacity and allocation rules, work package estimate profiles, schedule-risk and scenario controls, recurring review cadence, and evidence-based dashboards.
 
 - Role- and capability-based capacity planning.
 - Controlled screening, planning, control and reforecast estimate profiles.
 - Schedule-risk scenarios and forecast confidence.
 - Review cadence from work package control to architecture review.
 - Decision views based on authoritative controlled records.
+
+## 1.6 Implementation, governance and baseline controls
+
+Issue 0.4 completes the planned development sequence before Revision 0 consolidation. It defines implementation profiles and tailoring, governance integration, release/handover/closure controls, assurance and auditability, continuous improvement and Revision 0 closure gates.
+
+- Layered implementation profiles preserving a mandatory global core.
+- Clear proposal, assurance, acceptance, exception and programme-approval rights.
+- Controlled release, handover, closure, reopen, supersession and withdrawal.
+- Proportionate assurance tiers and complete audit trails.
+- Five closure gates for the Revision 0 baseline.
 
 # 2. Purpose, Scope and Boundaries
 
@@ -381,7 +390,7 @@ A work package should normally produce one coherent outcome that can be assigned
 - Downstream consumers and change impacts have been notified where required.
 - Residual risks, assumptions and maintenance responsibilities are handed over.
 - The accountable owner and acceptance authority have confirmed closure.
-*Figure 5 - Work package lifecycle*
+*Figure 4 - Work package lifecycle*
 
 
 # 8. Deliverables and Acceptance Architecture
@@ -445,7 +454,7 @@ Material dependencies shall be recorded against both the predecessor and success
 
 Work may overlap where this reduces programme duration without undermining evidence quality or creating uncontrolled rework. Overlap shall be explicit. For example, early market scanning may begin while detailed data schemas are finalised, but controlled country publication shall not be accepted until the required schema, evidence and review controls are operational.
 
-![Figure 4 - Phase and decision-gate sequence](figures/figure_4_phase_gate_sequence.png)
+![Figure 5 - Phase and decision-gate sequence](figures/figure_5_phase_gate_sequence.png)
 
 
 ## 9.4 Critical path
@@ -531,7 +540,7 @@ Where the same specialist or reviewer is required by multiple critical work pack
 
 ## 12.1 Planning approach
 
-Issue 0.1 uses range-based planning rather than false precision. Effort, duration and resource assumptions shall be progressively refined as scope and evidence improve. Estimates are planning inputs, not commitments independent of assumptions.
+The PWBS uses range-based planning rather than false precision. Effort, duration and resource assumptions shall be progressively refined as scope and evidence improve. Estimates are planning inputs, not commitments independent of assumptions.
 
 | Estimate Class | Use | Typical Accuracy Position |
 | --- | --- | --- |
@@ -706,7 +715,7 @@ Open development comments from the foundation manuals shall be converted into co
 The PWBS completes the approved five-document foundation. Additional manuals, frameworks, SOPs or software shall be created only where implementation demonstrates a defined requirement and the MDR approves the controlled asset.
 
 
-# 17. Issue 0.1 Implementation Priorities
+# 17. Foundation Implementation Priorities
 
 
 ## 17.1 Immediate priorities
@@ -718,7 +727,7 @@ The PWBS completes the approved five-document foundation. Additional manuals, fr
 | P3 | Load the initial work package register into the selected interim control tool. | Programme Management Lead | IDs, dependencies, owners and status preserved. |
 | P4 | Mobilise the first UAE and KSA country-baseline work packages. | WS-03 / WS-04 Leads | Definition of ready satisfied. |
 | P5 | Test one cross-domain decision package through the full lifecycle. | Programme Director | Accepted pilot with lessons recorded. |
-| P6 | Capture issues and enhancements for Issue 0.2 without creating parallel work structures. | PWBS Custodian | Controlled change log. |
+| P6 | Capture issues and enhancements through the controlled change log without creating parallel work structures. | PWBS Custodian | Controlled change log. |
 
 
 ## 17.2 Issue 0.2 direction
@@ -728,7 +737,7 @@ Issue 0.2 should add detailed country and sector work package profiles, an expan
 
 ## 17.3 Acceptance position
 
-Issue 0.1 is suitable for stakeholder review when the hierarchy, identifiers, work package standard, phase and gate sequence, accountability and initial register can be applied without inventing missing control intent.
+The foundation architecture is suitable for controlled use when the hierarchy, identifiers, work package standard, phase and gate sequence, accountability and initial register can be applied without inventing missing control intent.
 
 
 # 18. Country Delivery Work Package Architecture
@@ -857,13 +866,13 @@ The minimum chain is F0; country and establishment baselines; sector packages; v
 
 ## 21.3 Gate evidence rule
 
-![Figure 12 - Gate readiness evidence roll-up](figures/figure_12_gate_readiness_rollup.png)
+![Figure 11 - Gate readiness evidence roll-up](figures/figure_11_gate_readiness_rollup.png)
 
 A gate pack shall distinguish accepted evidence, conditional evidence, open issues, assumptions, unresolved conflicts and excluded scope.
 
 # 22. Pilot Integrated Schedule
 
-![Figure 11 - Pilot integrated schedule in relative weeks](figures/figure_11_pilot_integrated_schedule.png)
+![Figure 12 - Pilot integrated schedule in relative weeks](figures/figure_12_pilot_integrated_schedule.png)
 
 ## 22.2 Planning assumptions
 
@@ -907,19 +916,19 @@ A gate pack shall distinguish accepted evidence, conditional evidence, open issu
 | Establishment readiness | W29-W36 | 8 weeks | F1 decision | Readiness plan and Gate R1 evidence. |
 | Implementation pilot and L1 | W37-W40 | 4 weeks | R1 decision | Pilot execution, learning review and actions. |
 
-# 23. Issue 0.2 Implementation and Validation
+# 23. Country and Sector Package Implementation and Validation
 
 ## 23.1 Pilot implementation sequence
 
 | Step | Action |
 | --- | --- |
-| 1 | Load the Issue 0.2 country, sector, dependency and milestone registers into the interim programme-control tool. |
+| 1 | Load the country, sector, dependency and milestone registers into the interim programme-control tool. |
 | 2 | Nominate accountable owners, reviewers, acceptance authorities and country/sector leads. |
 | 3 | Validate the definition of ready for the first UAE and KSA country work packages. |
 | 4 | Execute a limited pilot using at least one country package and two sector packages. |
 | 5 | Test dependency, gate, schedule and change-impact reporting using real evidence. |
 | 6 | Record defects, ambiguities and unnecessary controls as controlled improvement actions. |
-| 7 | Prepare Issue 0.3 only where pilot evidence justifies additional execution controls. |
+| 7 | Implement additional execution controls only where pilot evidence justifies them. |
 
 ## 23.2 Validation tests
 
@@ -1106,7 +1115,7 @@ The current forecast and approved baseline shall remain distinguishable.
 | Confidence | Display forecast or evidence confidence separately from status. |
 | Trend | Show whether the position is improving, stable or deteriorating and why. |
 
-# 29. Issue 0.3 Implementation and Validation
+# 29. Resource, Estimate and Schedule-Control Implementation and Validation
 
 ## 29.1 Pilot implementation sequence
 
@@ -1118,7 +1127,7 @@ The current forecast and approved baseline shall remain distinguishable.
 | 4 | Build base, constrained and disruption schedule scenarios around the current milestone baseline. |
 | 5 | Run two weekly controls, one integrated delivery review and one steering review using controlled records. |
 | 6 | Produce the minimum executive, delivery, capacity, risk and quality views without duplicate data entry. |
-| 7 | Record defects, excessive burden, missing fields and justified changes before Issue 0.4. |
+| 7 | Record defects, excessive burden, missing fields and justified changes through the controlled change process. |
 
 ## 29.2 Validation tests
 
@@ -1136,6 +1145,205 @@ The current forecast and approved baseline shall remain distinguishable.
 ## 29.3 Issue 0.4 direction
 
 Issue 0.4 should finalise implementation profiles, governance integration, release and stewardship controls, and Revision 0 closure requirements without adding unjustified control layers.
+
+# 30. Implementation Profiles and Tailoring
+
+![Figure 19 - PWBS implementation profile stack](figures/figure_19_implementation_profile_stack.png)
+
+## 30.2 Applicability statuses
+
+| Status | Controlled Meaning |
+| --- | --- |
+| Mandatory | Required for the applicable profile and cannot be omitted without approved deviation. |
+| Conditional | Required when the stated trigger, threshold or context exists. |
+| Optional | Permitted where useful, with ownership and source maintained. |
+| Prohibited | Not permitted because it conflicts with governance, privacy, assurance or scope. |
+| Deferred | Approved for later implementation with owner, reason and review date. |
+
+## 30.3 Minimum implementation-profile record
+
+| Field | Requirement |
+| --- | --- |
+| Profile ID and title | Persistent identifier, controlled name and issue status. |
+| Profile hierarchy | Baseline core, country extension, sector overlay, business-model/use-case and project/decision instance. |
+| Applicability | Mandatory, conditional, optional, prohibited or deferred for each control group. |
+| Context | Country, sector, business model, project, decision, time and jurisdiction boundaries. |
+| Required work packages | Minimum package classes, deliverables, acceptance evidence and gates. |
+| Tailoring decisions | Approved inclusions, exclusions, substitutions and conditions. |
+| Authority | Profile owner, approver and review authority. |
+| Conformance result | Full, conditional, partial or non-conforming with evidence and action. |
+| Review triggers | Scheduled review and events requiring reassessment. |
+
+## 30.5 Profile conformance
+
+| Result | Minimum Interpretation |
+| --- | --- |
+| Full | All mandatory and triggered conditional requirements are satisfied with no open material findings. |
+| Conditional | Requirements are satisfied subject to named conditions, owners and dates that do not invalidate the decision. |
+| Partial | Some mandatory requirements are unmet; restricted use may be approved for a defined purpose. |
+| Non-conforming | The profile cannot support the proposed release, gate or decision. |
+
+# 31. Governance Integration and Decision Rights
+
+![Figure 20 - Governance integration and decision rights](figures/figure_20_governance_integration.png)
+
+## 31.2 Governance roles
+
+| Role | Primary Accountability |
+| --- | --- |
+| Programme Authority | Approves programme scope, priorities, material baseline changes and gate decisions. |
+| Work Package Owner | Defines, plans, executes, forecasts and assembles evidence for the assigned work package. |
+| Reviewer / Assurer | Independently checks quality, traceability, compliance and fitness for intended use. |
+| Acceptance Authority | Accepts the controlled deliverable against stated criteria and conditions. |
+| Architecture / Knowledge / Data Steward | Confirms alignment with EOM, EKAM, EDSM and controlled terminology/data structures. |
+| Country or Sector Lead | Confirms local and sector context, dependencies and relevance. |
+| Consumer / Handover Owner | Confirms receipt, operational use, ongoing stewardship and change notification needs. |
+
+## 31.3 Decision-rights matrix
+
+| Decision / Action | Primary Authority | Required Input | Control Condition |
+| --- | --- | --- | --- |
+| Routine work package planning | Work Package Owner | Reviewer or lead | Within approved scope and baseline. |
+| Conditional readiness | Work Package Owner | Workstream / country / sector lead | Conditions must be explicit and time-bounded. |
+| Deliverable acceptance | Acceptance Authority | Reviewer / Assurer | Evidence and criteria must be complete. |
+| Material scope or baseline change | Programme Authority | Affected owners and architecture leads | Formal change record and impact assessment required. |
+| Gate decision | Programme Authority / nominated gate chair | Gate reviewers and decision owners | Decision, conditions and dissent recorded. |
+| Foundation manual change | Document Owner / Programme Authority | Affected manual owners | Interface and migration impacts assessed. |
+| Exception or waiver | Named exception authority | Reviewer / steward | Time-limited, traceable and reviewed. |
+
+# 32. Work Package Release, Handover and Closure
+
+![Figure 21 - Work package release, handover and closure lifecycle](figures/figure_21_release_handover_closure.png)
+
+## 32.2 Controlled lifecycle states
+
+| State | Minimum Evidence | Accountable Role |
+| --- | --- | --- |
+| Prepared | Required deliverables, records, references and metadata assembled. | Owner |
+| Assured | Review and validation complete; findings resolved, accepted or escalated. | Reviewer / Assurer |
+| Accepted | Acceptance authority confirms criteria and conditions. | Acceptance Authority |
+| Released | Controlled issue, publication or data package made available. | Release Custodian |
+| Handed Over | Consumer, steward and operational owner confirm receipt and obligations. | Handover Owner |
+| Closed | Residual actions, archive, lessons and dependency updates complete. | Work Package Owner / Programme Controls |
+
+## 32.3 Minimum release package
+
+| Component | Requirement |
+| --- | --- |
+| Release note | Identifier, revision, status, purpose, scope and effective date. |
+| Deliverables | Approved documents, registers, datasets, models or decision records. |
+| Acceptance evidence | Criteria, reviewer findings, approvals, conditions and dissent. |
+| Dependency status | Provider/consumer interfaces, unresolved actions and notification list. |
+| Change record | Baseline variance, approved changes and superseded references. |
+| Handover record | Receiving owner, steward, consumers, training or access requirements. |
+| Archive / retention | Authoritative location, retention, security and retrieval method. |
+| Lessons / follow-up | Improvement items, residual risks, review dates and owners. |
+
+## 32.5 Reopen, supersede, withdraw and archive
+
+| Action | Trigger / Meaning |
+| --- | --- |
+| Reopen | Material error, changed requirement, failed condition, new evidence or consumer impact. |
+| Supersede | A replacement package or revision becomes authoritative. |
+| Withdraw | The release is unsafe, invalid, non-compliant or no longer fit for use. |
+| Archive | The package is inactive but retained for traceability and record obligations. |
+
+# 33. Assurance, Auditability and Continuous Improvement
+
+![Figure 22 - Programme assurance and auditability cycle](figures/figure_22_assurance_audit_cycle.png)
+
+## 33.2 Assurance tiers
+
+| Tier | Name | Minimum Assurance | Typical Application |
+| --- | --- | --- | --- |
+| A0 | Administrative Check | Identifier, ownership, status, completeness and required fields. | Low-risk internal working records. |
+| A1 | Peer Review | Technical or business reasonableness and source traceability. | Standard work packages and internal publications. |
+| A2 | Independent Assurance | Reviewer independent of primary authoring; method and evidence tested. | Gate-critical, regulatory, commercial or external-use outputs. |
+| A3 | Specialist / Authority Assurance | Qualified specialist, legal, financial, regulatory or executive authority review. | High-impact, statutory, safety-critical or strategic decisions. |
+
+## 33.3 Minimum assurance and audit record
+
+| Field | Requirement |
+| --- | --- |
+| Object and version | Work package, deliverable, model, record or gate decision reviewed. |
+| Control expectation | Applicable requirement, profile, criterion or approval condition. |
+| Evidence tested | Source, record, calculation, review note or system extract. |
+| Method and sample | Full review, sampling basis, interview, recalculation or trace test. |
+| Finding | Clear statement of conformity, weakness, defect or opportunity. |
+| Severity | Critical, major, minor, observation or improvement. |
+| Disposition | Corrected, accepted, waived, escalated or deferred. |
+| Owner and due date | Accountable person and time-bound response. |
+| Verification | Evidence that the response is effective and closed. |
+
+## 33.5 Controlled improvement
+
+![Figure 23 - Controlled improvement feedback loop](figures/figure_23_improvement_feedback_loop.png)
+
+| Rule | Requirement |
+| --- | --- |
+| Evidence before change | Improvement proposals require a defined problem, evidence and expected outcome. |
+| Proportionate control | Do not add controls whose burden exceeds the risk or decision benefit. |
+| Pilot first | Material changes should be trialled on a limited scope where practicable. |
+| Single authority | Approved change updates the authoritative manual, template, register or data structure. |
+| Migration and communication | Affected work packages, consumers and records are updated or notified. |
+| Effectiveness review | The result is measured after implementation and retained as evidence. |
+
+# 34. Revision 0 Baseline Preparation and Closure
+
+![Figure 24 - Revision 0 baseline closure gates](figures/figure_24_rev0_closure_gates.png)
+
+## 34.2 Closure gates
+
+| Gate | Title | Pass Requirement |
+| --- | --- | --- |
+| C1 | Content Consolidated | Issue 0.1-0.4 content is reconciled, duplicate development wording removed and chapter flow confirmed. |
+| C2 | Interfaces Verified | No unresolved conflict exists with MDR, EOM, EKAM or EDSM Rev 0 baselines. |
+| C3 | Registers Complete | Required work package, dependency, milestone, resource, risk, review, release and assurance registers are present. |
+| C4 | Publication QA Passed | TOC, page numbers, tables, figures, bookmarks, accessibility and PDF preflight are verified. |
+| C5 | Approval Ready | Reviewer roles, conditions, residual actions, supersession and approval route are confirmed. |
+
+## 34.3 Consolidation actions
+
+| Action | Requirement |
+| --- | --- |
+| Consolidate | Remove cumulative issue-development repetition while preserving approved requirements. |
+| Reconcile | Resolve terminology, numbering, role and interface inconsistencies. |
+| Verify | Check all cross-references, tables, figures, appendices and registers. |
+| Baseline | Set Rev 0 status, supersession, document control, approval and release metadata. |
+| Publish | Issue controlled Word, PDF and repository source with matching content. |
+| Archive | Retain Issues 0.1-0.4 in Git or archive as development history. |
+
+# 35. Revision 0 Acceptance and Implementation
+
+## 35.1 Pilot implementation sequence
+
+| Step | Action |
+| --- | --- |
+| 1 | Select one UAE and one KSA country package and assign applicable implementation profiles. |
+| 2 | Confirm governance decision rights, acceptance authorities and exception routes. |
+| 3 | Apply release, handover and closure controls to at least one gate-critical package. |
+| 4 | Apply A0-A3 assurance tiers and verify audit-trail completeness. |
+| 5 | Log at least one controlled improvement proposal and test the approval route. |
+| 6 | Complete the Revision 0 closure matrix and resolve all critical/major findings. |
+| 7 | Prepare the consolidated Rev 0 package for approval. |
+
+## 35.2 Validation tests
+
+| Validation Area | Test |
+| --- | --- |
+| Profile applicability | Mandatory, conditional, optional, prohibited and deferred requirements are unambiguous. |
+| Tailoring control | Every exclusion, substitution or deferment has authority, reason and review date. |
+| Decision rights | Proposal, assurance, acceptance and programme approval responsibilities are distinct. |
+| Release integrity | Prepared, assured, accepted, released, handed-over and closed states have evidence. |
+| Assurance proportionality | A0-A3 tier is appropriate to risk, audience and decision impact. |
+| Auditability | Who, what, when, evidence, authority and outcome can be reconstructed. |
+| Improvement discipline | Changes use evidence, approval, controlled update and effectiveness review. |
+| Rev 0 closure | All five closure gates pass or have formally accepted conditions. |
+| Publication QA | Figures, tables, TOC, page fields and accessibility pass final checks. |
+
+## 35.3 Controlled baseline status
+
+The next controlled deliverable is the PWBS Revision 0 consolidated baseline.
 
 # Appendix A - Initial WBS Dictionary
 
@@ -1241,7 +1449,7 @@ Issue 0.4 should finalise implementation profiles, governance integration, relea
 The template may be implemented in a spreadsheet, structured file, project-management platform or another approved tool. Field names may be mapped to system terminology, but their meaning and required controls shall remain consistent with this manual and the EDSM.
 
 
-# Appendix D - Issue 0.1 Acceptance Checklist
+# Appendix D - Foundation Acceptance Checklist
 
 | Acceptance Area | Test | Status |
 | --- | --- | --- |
@@ -1258,12 +1466,12 @@ The template may be implemented in a spreadsheet, structured file, project-manag
 | Country and sector use | UAE/KSA separation and controlled reuse are clear. |  |
 | Initial register | Foundation and first implementation packages are sufficient to mobilise. |  |
 | Presentation | Tables, figures, headers, footers and pagination are publication-ready. |  |
-| Downstream readiness | Issue 0.2 pilot requirements can be developed without inventing missing control intent. |  |
+| Downstream readiness | Country and sector pilot requirements can be developed without inventing missing control intent. |  |
 
 
-## Issue 0.1 decision statement
+## Foundation baseline decision statement
 
-Issue 0.1 establishes the minimum programme execution architecture required to mobilise controlled UAE and KSA country and sector work. It is issued for stakeholder review. Review comments shall be resolved through a controlled change log and incorporated into later authored issues or the Revision 0 consolidated baseline.
+The foundation execution architecture establishes the minimum controls required to mobilise UAE and KSA country and sector work. It is incorporated into Revision 0 and remains subject to the approval and change controls defined in this baseline.
 
 
 # Appendix E - Detailed Country Work Package Register
@@ -1329,7 +1537,7 @@ Issue 0.1 establishes the minimum programme execution architecture required to m
 | 10 | Establishment readiness | W29 | W36 | R1 |
 | 11 | Implementation pilot | W37 | W40 | L1 |
 
-# Appendix I - Issue 0.2 Acceptance Checklist
+# Appendix I - Country and Sector Package Acceptance Checklist
 
 | Acceptance Area | Test | Status |
 | --- | --- | --- |
@@ -1343,7 +1551,7 @@ Issue 0.1 establishes the minimum programme execution architecture required to m
 | Tables | Tables fit within margins, repeat headers and do not split rows inappropriately. | Pending |
 | Page numbering | Word and PDF use sequential dynamic page numbering. | Pending |
 | Interfaces | No conflict exists with MDR, EOM, EKAM or EDSM baselines. | Pending |
-| Scope discipline | Issue 0.2 does not create new foundation manuals or software dependencies. | Pending |
+| Scope discipline | The country and sector package layer does not create new foundation manuals or software dependencies. | Pending |
 | Pilot readiness | At least one country and two sector packages can be mobilised without inventing missing controls. | Pending |
 
 # Appendix J - Resource Capacity and Allocation Register
@@ -1397,7 +1605,7 @@ Issue 0.1 establishes the minimum programme execution architecture required to m
 | DV-RSK | Fortnightly / monthly | Risk, Issue and Change View | Exposure, response, decision and milestone impact. | Material exposure and trend view. |
 | DV-QLT | Weekly / release | Quality and Evidence View | Validation, findings, confidence, source gaps and release status. | Assurance and release decision view. |
 
-# Appendix N - Issue 0.3 Acceptance Checklist
+# Appendix N - Resource and Schedule-Control Acceptance Checklist
 
 | Acceptance Area | Test | Status |
 | --- | --- | --- |
@@ -1412,5 +1620,76 @@ Issue 0.1 establishes the minimum programme execution architecture required to m
 | Tables | Tables fit page margins, repeat headers and prevent inappropriate row splitting. | Pending |
 | Page numbering | Word and PDF use sequential dynamic page numbering. | Pending |
 | Interfaces | No conflict exists with MDR, EOM, EKAM or EDSM baselines. | Pending |
-| Scope discipline | Issue 0.3 remains tool-neutral and does not create a staff-performance system. | Pending |
+| Scope discipline | The resource and schedule-control layer remains tool-neutral and does not create a staff-performance system. | Pending |
 | Pilot readiness | The controls can be applied to current country and sector work packages without duplicate data entry. | Pending |
+
+# Appendix O - Implementation Profile Register
+
+| ID | Profile | Scope | Applicability | Owner | Conformance |
+| --- | --- | --- | --- | --- | --- |
+| IP-CORE-001 | Global Baseline Core | All Project Falcon work packages | Mandatory | Programme Authority | Full |
+| IP-UAE-001 | UAE Country Extension | UAE market, establishment, regulatory and delivery work | Conditional by country | UAE Country Lead | Pending |
+| IP-KSA-001 | KSA Country Extension | KSA market, establishment, regulatory and delivery work | Conditional by country | KSA Country Lead | Pending |
+| IP-DC-001 | Data Centre Sector Overlay | Mission-critical / data centre sector packages | Conditional by sector | Sector Lead | Pending |
+| IP-CON-001 | Consultancy and Supervision Profile | Consultancy, design and construction-supervision model | Conditional by business model | Business Model Lead | Pending |
+| IP-TK-001 | Turnkey MEP Profile | Design-and-construct / turnkey MEP model | Conditional by business model | Business Model Lead | Pending |
+| IP-DEC-001 | Decision Package Profile | Country, sector, partner and business-model decisions | Conditional by use case | Programme Director | Pending |
+
+# Appendix P - Governance Interface and Decision-Rights Matrix
+
+| Controlled Subject | Authority Source | Primary Steward / Authority | PWBS Integration Requirement |
+| --- | --- | --- | --- |
+| Scope / phase / gate | MDR | Programme Authority | PWBS records must use approved programme scope and gates. |
+| Entity / role / relationship | EOM | Ontology Steward | PWBS identifiers and role terms must conform. |
+| Evidence / module / publication | EKAM | Knowledge Steward | Work package outputs must retain evidence and consumer links. |
+| Record / field / validation | EDSM | Data Steward | PWBS records and exchanges must meet schema requirements. |
+| Work package / dependency / schedule | PWBS | Programme Controls Lead | Execution and forecast controls are authoritative here. |
+| Country / sector context | Country or Sector Lead | Programme Authority | Contextual applicability is confirmed without changing the global core. |
+| Material exception / baseline change | Programme Authority | Document Owners | Change impact and migration are approved before release. |
+
+# Appendix Q - Release, Handover and Closure Register
+
+| ID | Package | Current State | Accountable Authority | Minimum Release Content | Gate / Consumer |
+| --- | --- | --- | --- | --- | --- |
+| REL-001 | Country Entry Evidence Package | Prepared | Programme Director | Market, legal, regulatory, commercial and capability modules | Gate M1 |
+| REL-002 | Business Model Assessment | Assured | Business Model Lead | Comparative model, assumptions, risk and recommendation | Gate B1 |
+| REL-003 | Falcon Strategic Decision Package | Accepted | Programme Authority | Comparative evidence and decision record | Gate F1 |
+| REL-004 | Establishment Readiness Package | Released | Establishment Lead | Licensing, banking, tax, HR, insurance and mobilisation evidence | Gate R1 |
+| REL-005 | Implementation Pilot Package | Handed Over | Implementation Lead | Pilot plan, operating controls, lessons and L1 review | Gate L1 |
+
+# Appendix R - Assurance and Audit Register
+
+| ID | Assurance Activity | Tier | Assurer | Scope / Sample | Cadence / Trigger |
+| --- | --- | --- | --- | --- | --- |
+| ASR-001 | Work package administrative completeness | A0 | Programme Controls | All active packages | Weekly |
+| ASR-002 | Country/sector evidence traceability | A1 | Peer Reviewer | Sample of UAE and KSA packages | Fortnightly |
+| ASR-003 | Gate M1 and B1 decision packages | A2 | Independent Reviewer | Full gate package | At gate |
+| ASR-004 | Legal, tax, licensing and statutory advice | A3 | Qualified External Adviser | Relevant advice and assumptions | At release / change |
+| ASR-005 | Rev 0 baseline publication QA | A2 | Independent Publication Reviewer | Full DOCX, PDF and source package | Before approval |
+
+# Appendix S - Revision 0 Closure Matrix
+
+| Gate | Title | Evidence / Scope | Owner | Status | Pass Condition |
+| --- | --- | --- | --- | --- | --- |
+| C1 | Content Consolidated | All chapters and appendices | Programme Document Owner | Pending | No critical duplicate or contradiction. |
+| C2 | Interfaces Verified | MDR/EOM/EKAM/EDSM cross-check | Architecture Leads | Pending | No unresolved interface conflict. |
+| C3 | Registers Complete | Appendices A-T | Programme Controls Lead | Pending | All required registers present and internally consistent. |
+| C4 | Publication QA Passed | DOCX/PDF/source package | Publication Reviewer | Pending | All layout, accessibility and preflight checks pass. |
+| C5 | Approval Ready | Approval matrix and residual actions | Programme Authority | Pending | Reviewers and conditions confirmed. |
+
+# Appendix T - Revision 0 Acceptance Checklist
+
+| Acceptance Area | Test | Status |
+| --- | --- | --- |
+| Document control | Revision 0 title, date, history, status, header and dynamic page number are correct. | Pending |
+| Profile architecture | Global, country, sector, business-model/use-case and project/decision layers are distinct. | Pending |
+| Applicability | Mandatory, conditional, optional, prohibited and deferred statuses are controlled. | Pending |
+| Governance integration | Decision rights and interfaces with MDR, EOM, EKAM and EDSM are explicit. | Pending |
+| Release controls | Prepared through closed states have owners and evidence. | Pending |
+| Assurance controls | A0-A3 tiers, audit records and finding disposition are proportionate and traceable. | Pending |
+| Improvement controls | Changes require evidence, approval, controlled update and effectiveness review. | Pending |
+| Rev 0 closure | Five closure gates and consolidation actions are complete and practical. | Pending |
+| Figures | All 24 figures are legible at publication size with contained text and clear connectors. | Pending |
+| Tables | Tables fit page margins, repeat headers and prevent inappropriate row splitting. | Pending |
+| Page numbering | Word and PDF use sequential dynamic page numbering. | Pending |
+| Scope discipline | Revision 0 does not add unnecessary frameworks, software or performance scoring. | Pending |
