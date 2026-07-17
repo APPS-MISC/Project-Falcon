@@ -1,3 +1,51 @@
+---
+asset_id: PF-GLB-EA-EKAM-0001
+asset_class: controlled_manual
+title: Enterprise Knowledge Architecture Manual
+country_scope:
+- GLB
+domain:
+- EA
+sector_scope:
+- GENERAL
+revision: Rev 0
+status: approved
+classification: internal_strategic
+owner_role: Project Falcon Programme Director
+custodian_role: Enterprise Architecture / Knowledge Lead
+work_package_id: null
+issue_date: '2026-07-16'
+effective_date: '2026-07-17'
+evidence_cutoff: null
+review_due: '2027-07-17'
+language: en-AU
+source_register: null
+parent_assets:
+- PF-GLB-GOV-MDR-0001
+- PF-GLB-EA-EOM-0001
+downstream_assets:
+- PF-GLB-EA-EDSM-0001
+- PF-GLB-EA-PWBS-0001
+supersedes:
+- Issues 0.1-0.4
+keywords:
+- knowledge architecture
+- modules
+- evidence
+- stewardship
+schema_version: PF-META-1.0
+approval_reference: Gate F0
+confidence: null
+file_paths:
+  markdown: 02_Enterprise_Architecture/EKAM/source/PF-GLB-EA-EKAM-0001.md
+  docx: 13_Publications/DOCX/PF-GLB-EA-EKAM-0001_Enterprise_Knowledge_Architecture_Manual_Rev0.docx
+  pdf: 13_Publications/PDF/PF-GLB-EA-EKAM-0001_Enterprise_Knowledge_Architecture_Manual_Rev0.pdf
+  xlsx: null
+  csv: null
+  figures: null
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-EKAM-0001.yaml
+---
+
 **PROJECT FALCON**
 
 **Enterprise Engineering Operating System (EEOS)**

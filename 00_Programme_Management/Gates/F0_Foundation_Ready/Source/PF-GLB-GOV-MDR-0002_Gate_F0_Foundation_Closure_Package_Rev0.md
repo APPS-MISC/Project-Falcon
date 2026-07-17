@@ -1,3 +1,51 @@
+---
+asset_id: PF-GLB-GOV-MDR-0002
+asset_class: decision_package
+title: Gate F0 Foundation Closure Package
+country_scope:
+- GLB
+domain:
+- GOV
+sector_scope:
+- GENERAL
+revision: Rev 0
+status: approved
+classification: internal_strategic
+owner_role: Project Falcon Programme Sponsor
+custodian_role: Programme Management / Document Control
+work_package_id: null
+issue_date: '2026-07-17'
+effective_date: '2026-07-17'
+evidence_cutoff: '2026-07-17'
+review_due: '2027-07-17'
+language: en-AU
+source_register: PF-GLB-GOV-MDR-0002
+parent_assets:
+- PF-GLB-GOV-MDR-0001
+- PF-GLB-EA-EOM-0001
+- PF-GLB-EA-EKAM-0001
+- PF-GLB-EA-EDSM-0001
+- PF-GLB-EA-PWBS-0001
+downstream_assets:
+- PF-GLB-PLN-MOB-0001
+supersedes: []
+keywords:
+- Gate F0
+- foundation closure
+- approval
+schema_version: PF-META-1.0
+approval_reference: Gate F0
+confidence: null
+file_paths:
+  markdown: 00_Programme_Management/Gates/F0_Foundation_Ready/source/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.md
+  docx: 13_Publications/DOCX/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.docx
+  pdf: 13_Publications/PDF/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.pdf
+  xlsx: 00_Programme_Management/Gates/F0_Foundation_Ready/registers/PF-GLB-GOV-MDR-0002_Gate_F0_Closure_Register_Rev0.xlsx
+  csv: null
+  figures: null
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-GLB-GOV-MDR-0002.yaml
+---
+
 # PF-GLB-GOV-MDR-0002
 
 ## Gate F0 Foundation Closure Package

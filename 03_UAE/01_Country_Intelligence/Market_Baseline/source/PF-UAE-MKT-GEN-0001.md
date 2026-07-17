@@ -1,3 +1,56 @@
+---
+asset_id: PF-UAE-MKT-GEN-0001
+asset_class: market_intelligence_report
+title: UAE Country Market Baseline
+country_scope:
+- UAE
+domain:
+- MKT
+sector_scope:
+- GENERAL
+- DC
+- DCL
+- AP
+- HC
+- CMR
+- INF
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: '2026-07-17'
+effective_date: null
+evidence_cutoff: '2026-07-17'
+review_due: null
+language: en-AU
+source_register: PF-UAE-MKT-GEN-0002
+parent_assets:
+- PF-GLB-PLN-MOB-0001
+downstream_assets:
+- PF-UAE-MKT-GEN-0002
+supersedes: []
+keywords:
+- UAE
+- Dubai
+- Abu Dhabi
+- market baseline
+- Phase 1
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Market_Baseline/source/PF-UAE-MKT-GEN-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.pdf
+  xlsx: null
+  csv: null
+  figures: null
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0001.yaml
+---
+
 # PF-UAE-MKT-GEN-0001 - UAE Country Market Baseline
 
 **Issue 0.1 - Initial Country Market Baseline**  
