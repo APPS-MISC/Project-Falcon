@@ -1,0 +1,43 @@
+asset_id: PF-GLB-EA-DAT-0002
+asset_class: controlled_register
+title: Project Falcon Asset Catalogue
+country_scope:
+- GLB
+domain:
+- EA
+- DAT
+sector_scope:
+- GENERAL
+revision: Issue 0.1
+status: published
+classification: internal_strategic
+owner_role: Enterprise Architecture / Data Lead
+custodian_role: Programme Management / Document Control
+work_package_id: null
+issue_date: '2026-07-17'
+effective_date: '2026-07-17'
+evidence_cutoff: null
+review_due: '2027-07-17'
+language: en-AU
+source_register: null
+parent_assets:
+- PF-GLB-EA-DAT-0001
+downstream_assets:
+- Future repository catalogue and semantic platform
+supersedes: []
+keywords:
+- asset catalogue
+- metadata manifest
+- checksums
+- lineage
+schema_version: PF-META-1.0
+approval_reference: Metadata Implementation Pack Issue 0.1
+confidence: null
+file_paths:
+  markdown: null
+  docx: null
+  pdf: null
+  xlsx: 11_Data/Asset_Catalogue/manifest/PF-GLB-EA-DAT-0002_Project_Falcon_Asset_Catalogue_Issue_0.1.xlsx
+  csv: 11_Data/Asset_Catalogue/manifest/project_falcon_asset_manifest.csv
+  figures: null
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0002.yaml

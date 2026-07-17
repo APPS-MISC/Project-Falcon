@@ -1,0 +1,6 @@
+PDF: /mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/13_Publications/PDF/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.pdf
+Pages: 14
+Encrypted: False
+Openable (PyMuPDF): True
+Likely scanned: False
+XFA present: False

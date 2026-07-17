@@ -1,0 +1,81 @@
+vocabulary_version: '1.0'
+asset_class:
+  controlled_manual: Approved architecture or governance manual.
+  implementation_pack: Controlled implementation package applying approved architecture.
+  market_intelligence_report: Country or market intelligence publication.
+  sector_intelligence_report: Sector-specific intelligence publication.
+  decision_package: Evidence synthesis prepared for a named decision.
+  controlled_register: Structured governed register or dataset.
+  template: Controlled reusable document or data template.
+  figure: Controlled visual asset.
+  source_record: Controlled reference to an external or internal source.
+  evidence_item: Specific supporting extract, observation or record.
+  analytical_model: Controlled quantitative model.
+  validation_report: Controlled validation or assurance output.
+asset_status:
+  planned: Approved for future creation.
+  research: Evidence gathering is active.
+  authoring: Controlled content is being prepared.
+  internal_review: Internal assurance is active.
+  stakeholder_review: Issued for stakeholder review.
+  approved: Approved and authoritative.
+  published: Approved and distributed as the current issue.
+  periodic_review: Under scheduled review while remaining current.
+  superseded: Replaced by another controlled issue.
+  archived: Retained for history and audit.
+classification:
+  public: Approved for unrestricted public release.
+  internal: Internal business use.
+  internal_strategic: Restricted internal strategic use.
+  confidential: Confidential access by named need.
+  restricted: Highly restricted or legally controlled.
+country_scope:
+  GLB: Global / enterprise-wide.
+  UAE: United Arab Emirates.
+  KSA: Kingdom of Saudi Arabia.
+  BOTH: Applies jointly to UAE and KSA.
+domain:
+  GOV: Programme governance and controlled assets.
+  EA: Enterprise architecture.
+  MKT: Market intelligence.
+  BUS: Business establishment.
+  REG: Regulation, authorities and approvals.
+  SEC: Sector intelligence.
+  DAT: Data, schemas and registers.
+  COM: Commercial and financial.
+  PRC: Procurement and delivery.
+  PLN: Programme and business planning.
+  ENG: Engineering and technical.
+  OPS: Operations and corporate capability.
+  AI: AI and digital enablement.
+  TMP: Templates and publication assets.
+sector_scope:
+  GENERAL: Cross-sector or general.
+  DC: Data centres and mission critical.
+  DCL: District cooling and central energy.
+  HC: Healthcare.
+  AP: Airports and aviation.
+  RLT: Metro and rail.
+  CMR: Commercial, mixed-use and retail.
+  INF: Infrastructure and government.
+  IND: Industrial and logistics.
+  HSP: Hospitality.
+confidence:
+  C0: Unknown - no defensible confidence.
+  C1: Low - weak, indirect or conflicting evidence.
+  C2: Moderate - plausible but material verification remains.
+  C3: High - strong evidence with limited uncertainty.
+  C4: Confirmed - current authoritative evidence with no material contradiction.
+source_tier:
+  S1: Government, regulator, legislation or standards body.
+  S2: Official client, operator, developer or corporate publication.
+  S3: Contract, project record or direct written confirmation.
+  S4: Peer-reviewed research or recognised industry dataset.
+  S5: Reputable industry intelligence or professional media.
+  S6: Vendor marketing, informal commentary or unverified lead.
+language:
+  en-AU: English - Australia.
+  en-AE: English - United Arab Emirates context.
+  en-SA: English - Saudi Arabia context.
+  ar-AE: Arabic - United Arab Emirates.
+  ar-SA: Arabic - Saudi Arabia.

@@ -1,0 +1,11 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0002.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0002",
+    "valid": true,
+    "errors": [],
+    "actions": [
+      "Updated manifest: /mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/manifest/project_falcon_asset_manifest.csv"
+    ]
+  }
+]

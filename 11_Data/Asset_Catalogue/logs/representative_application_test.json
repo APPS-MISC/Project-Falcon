@@ -1,0 +1,14 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0001.yaml",
+    "asset_id": "PF-UAE-MKT-GEN-0001",
+    "valid": true,
+    "errors": [],
+    "actions": [
+      "Updated markdown: 03_UAE/01_Country_Intelligence/Market_Baseline/source/PF-UAE-MKT-GEN-0001.md",
+      "Updated docx: 13_Publications/DOCX/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.docx",
+      "Updated pdf: 13_Publications/PDF/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.pdf",
+      "Updated manifest: /mnt/data/metadata_pack_test_repo_v2/manifest.csv"
+    ]
+  }
+]

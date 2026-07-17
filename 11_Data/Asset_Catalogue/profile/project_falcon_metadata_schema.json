@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project-falcon.local/schema/metadata-1.0.json",
+  "title": "Project Falcon Asset Metadata",
+  "type": "object",
+  "required": [
+    "asset_id",
+    "asset_class",
+    "title",
+    "country_scope",
+    "domain",
+    "revision",
+    "status",
+    "classification",
+    "owner_role",
+    "custodian_role",
+    "issue_date",
+    "language",
+    "schema_version",
+    "file_paths"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^PF-[A-Z0-9]+-[A-Z0-9]+-[A-Z0-9]+-[0-9]{4}$"
+    },
+    "asset_class": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "domain": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "sector_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "revision": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "classification": {
+      "type": "string"
+    },
+    "owner_role": {
+      "type": "string"
+    },
+    "custodian_role": {
+      "type": "string"
+    },
+    "work_package_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^WP-P[0-5]-WS[0-9]{2}-[0-9]{3}$"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "effective_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "evidence_cutoff": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "review_due": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "language": {
+      "type": "string"
+    },
+    "source_register": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "downstream_assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "approval_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "file_paths": {
+      "type": "object",
+      "properties": {
+        "markdown": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "docx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pdf": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "xlsx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "csv": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "figures": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sidecar": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

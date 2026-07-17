@@ -23,3 +23,6 @@ Desktop.ini
 # Archive contents are not actively versioned
 99_Archive/*
 !99_Archive/.gitkeep
+*.bak
+__pycache__/
+*.pyc

@@ -1,0 +1,79 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0001.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0002.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0002",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-EDSM-0001.yaml",
+    "asset_id": "PF-GLB-EA-EDSM-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-EKAM-0001.yaml",
+    "asset_id": "PF-GLB-EA-EKAM-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-EOM-0001.yaml",
+    "asset_id": "PF-GLB-EA-EOM-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-PWBS-0001.yaml",
+    "asset_id": "PF-GLB-EA-PWBS-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-GOV-MDR-0001.yaml",
+    "asset_id": "PF-GLB-GOV-MDR-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-GOV-MDR-0002.yaml",
+    "asset_id": "PF-GLB-GOV-MDR-0002",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-GLB-PLN-MOB-0001.yaml",
+    "asset_id": "PF-GLB-PLN-MOB-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0001.yaml",
+    "asset_id": "PF-UAE-MKT-GEN-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0002.yaml",
+    "asset_id": "PF-UAE-MKT-GEN-0002",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  }
+]

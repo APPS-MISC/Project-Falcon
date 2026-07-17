@@ -1,0 +1,72 @@
+﻿vocabulary,code,definition,version
+asset_class,controlled_manual,Approved architecture or governance manual.,1.0
+asset_class,implementation_pack,Controlled implementation package applying approved architecture.,1.0
+asset_class,market_intelligence_report,Country or market intelligence publication.,1.0
+asset_class,sector_intelligence_report,Sector-specific intelligence publication.,1.0
+asset_class,decision_package,Evidence synthesis prepared for a named decision.,1.0
+asset_class,controlled_register,Structured governed register or dataset.,1.0
+asset_class,template,Controlled reusable document or data template.,1.0
+asset_class,figure,Controlled visual asset.,1.0
+asset_class,source_record,Controlled reference to an external or internal source.,1.0
+asset_class,evidence_item,"Specific supporting extract, observation or record.",1.0
+asset_class,analytical_model,Controlled quantitative model.,1.0
+asset_class,validation_report,Controlled validation or assurance output.,1.0
+asset_status,planned,Approved for future creation.,1.0
+asset_status,research,Evidence gathering is active.,1.0
+asset_status,authoring,Controlled content is being prepared.,1.0
+asset_status,internal_review,Internal assurance is active.,1.0
+asset_status,stakeholder_review,Issued for stakeholder review.,1.0
+asset_status,approved,Approved and authoritative.,1.0
+asset_status,published,Approved and distributed as the current issue.,1.0
+asset_status,periodic_review,Under scheduled review while remaining current.,1.0
+asset_status,superseded,Replaced by another controlled issue.,1.0
+asset_status,archived,Retained for history and audit.,1.0
+classification,public,Approved for unrestricted public release.,1.0
+classification,internal,Internal business use.,1.0
+classification,internal_strategic,Restricted internal strategic use.,1.0
+classification,confidential,Confidential access by named need.,1.0
+classification,restricted,Highly restricted or legally controlled.,1.0
+country_scope,GLB,Global / enterprise-wide.,1.0
+country_scope,UAE,United Arab Emirates.,1.0
+country_scope,KSA,Kingdom of Saudi Arabia.,1.0
+country_scope,BOTH,Applies jointly to UAE and KSA.,1.0
+domain,GOV,Programme governance and controlled assets.,1.0
+domain,EA,Enterprise architecture.,1.0
+domain,MKT,Market intelligence.,1.0
+domain,BUS,Business establishment.,1.0
+domain,REG,"Regulation, authorities and approvals.",1.0
+domain,SEC,Sector intelligence.,1.0
+domain,DAT,"Data, schemas and registers.",1.0
+domain,COM,Commercial and financial.,1.0
+domain,PRC,Procurement and delivery.,1.0
+domain,PLN,Programme and business planning.,1.0
+domain,ENG,Engineering and technical.,1.0
+domain,OPS,Operations and corporate capability.,1.0
+domain,AI,AI and digital enablement.,1.0
+domain,TMP,Templates and publication assets.,1.0
+sector_scope,GENERAL,Cross-sector or general.,1.0
+sector_scope,DC,Data centres and mission critical.,1.0
+sector_scope,DCL,District cooling and central energy.,1.0
+sector_scope,HC,Healthcare.,1.0
+sector_scope,AP,Airports and aviation.,1.0
+sector_scope,RLT,Metro and rail.,1.0
+sector_scope,CMR,"Commercial, mixed-use and retail.",1.0
+sector_scope,INF,Infrastructure and government.,1.0
+sector_scope,IND,Industrial and logistics.,1.0
+sector_scope,HSP,Hospitality.,1.0
+confidence,C0,Unknown - no defensible confidence.,1.0
+confidence,C1,"Low - weak, indirect or conflicting evidence.",1.0
+confidence,C2,Moderate - plausible but material verification remains.,1.0
+confidence,C3,High - strong evidence with limited uncertainty.,1.0
+confidence,C4,Confirmed - current authoritative evidence with no material contradiction.,1.0
+source_tier,S1,"Government, regulator, legislation or standards body.",1.0
+source_tier,S2,"Official client, operator, developer or corporate publication.",1.0
+source_tier,S3,"Contract, project record or direct written confirmation.",1.0
+source_tier,S4,Peer-reviewed research or recognised industry dataset.,1.0
+source_tier,S5,Reputable industry intelligence or professional media.,1.0
+source_tier,S6,"Vendor marketing, informal commentary or unverified lead.",1.0
+language,en-AU,English - Australia.,1.0
+language,en-AE,English - United Arab Emirates context.,1.0
+language,en-SA,English - Saudi Arabia context.,1.0
+language,ar-AE,Arabic - United Arab Emirates.,1.0
+language,ar-SA,Arabic - Saudi Arabia.,1.0

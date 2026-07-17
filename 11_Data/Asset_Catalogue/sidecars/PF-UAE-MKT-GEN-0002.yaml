@@ -1,0 +1,42 @@
+asset_id: PF-UAE-MKT-GEN-0002
+asset_class: controlled_register
+title: UAE Market Evidence Register
+country_scope:
+- UAE
+domain:
+- MKT
+- DAT
+sector_scope:
+- GENERAL
+revision: Issue 0.1
+status: published
+classification: internal_strategic
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: '2026-07-17'
+effective_date: '2026-07-17'
+evidence_cutoff: '2026-07-17'
+review_due: '2027-07-17'
+language: en-AU
+source_register: null
+parent_assets:
+- PF-UAE-MKT-GEN-0001
+downstream_assets: []
+supersedes: []
+keywords:
+- UAE
+- evidence
+- sources
+- metrics
+schema_version: PF-META-1.0
+approval_reference: WP-P1-WS03-001 issue
+confidence: C3
+file_paths:
+  markdown: null
+  docx: null
+  pdf: null
+  xlsx: 03_UAE/01_Country_Intelligence/Market_Baseline/registers/PF-UAE-MKT-GEN-0002_UAE_Market_Evidence_Register_Issue_0.1.xlsx
+  csv: null
+  figures: null
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0002.yaml
