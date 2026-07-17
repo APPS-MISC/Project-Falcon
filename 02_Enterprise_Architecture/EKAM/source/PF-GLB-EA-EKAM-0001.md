@@ -6,13 +6,15 @@
 
 ## Enterprise Knowledge Architecture Manual
 
-**Issue 0.4 - Implementation Profiles, Crosswalks, Stewardship and Baseline Preparation**
+**Revision 0 - Controlled Baseline**
 
-**Status:** Authored Issue - For Stakeholder Review
+**Status:** Controlled Baseline - Issued for Approval
 
 **Issue Date:** 16 July 2026
 
 **Parent Documents:** PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0
+
+**Supersedes:** EKAM Issues 0.1, 0.2, 0.3 and 0.4
 
 ---
 
@@ -21,15 +23,16 @@
 | Document Number | PF-GLB-EA-EKAM-0001 |
 | --- | --- |
 | Title | Enterprise Knowledge Architecture Manual |
-| Issue | Issue 0.4 |
-| Status | Authored Issue - For Stakeholder Review |
+| Revision | Rev 0 |
+| Status | Controlled Baseline - Issued for Approval |
 | Classification | Internal Strategic |
 | Document Owner | Project Falcon Programme Director |
 | Custodian | Enterprise Architecture / Knowledge Lead |
 | Parent Documents | PF-GLB-GOV-MDR-0001 Rev 0; PF-GLB-EA-EOM-0001 Rev 0 |
 | Downstream Interfaces | PF-GLB-EA-EDSM-0001; PF-GLB-EA-PWBS-0001; UAE and KSA controlled libraries |
+| Supersedes | Issues 0.1, 0.2, 0.3 and 0.4 |
 
-## Revision and Issue History
+## Development and Revision History
 
 | Issue | Date | Description | Status |
 | --- | --- | --- | --- |
@@ -37,6 +40,8 @@
 | Issue 0.2 | 16 July 2026 | Cumulative issue adding detailed knowledge-domain profiles, module catalogue and registration rules, publication and view architecture, competency-question design, cross-domain decision packages and implementation validation. | For stakeholder review |
 | Issue 0.3 | 16 July 2026 | Cumulative issue adding quantitative knowledge assets, dataset and metric controls, analytical model governance, staged validation, dependency and change-impact assessment, and scenario, assumption and sensitivity management. | For stakeholder review |
 | Issue 0.4 | 16 July 2026 | Cumulative issue adding implementation profiles and conformance, controlled taxonomy crosswalks, stewardship and decision rights, release and responsible-AI assurance, and Revision 0 baseline closure requirements. | For stakeholder review |
+| Rev 0 | 17 July 2026 | Consolidated controlled baseline integrating Issues 0.1 to 0.4, correcting publication controls and establishing the authoritative EKAM baseline for implementation. | Issued for approval |
+| Rev 0 | 16 July 2026 | Consolidated baseline incorporating Issues 0.1–0.4, finalised status, and improved figure presentation for controlled issue. | Issued for approval |
 
 ## Approval Matrix
 
@@ -52,7 +57,7 @@ This manual defines how Project Falcon knowledge is organised from authoritative
 
 # Table of Contents
 
-This contents list is compiled for Issue 0.4. Page references are based on the issued PDF pagination.
+This contents list is compiled for Revision 0. Page references are based on the issued PDF pagination.
 
 | Section | Title | Page |
 | --- | --- | --- |
@@ -1547,7 +1552,7 @@ Unless all approval information is available at consolidation, the initial compi
 
 Revision 0 will supersede Issues 0.1 to 0.4 for operational use. Development issues shall remain in Git history or the controlled archive. They shall not remain in active publication folders in a manner that could be mistaken for the current baseline.
 
-# 34. Issue 0.4 Implementation and Validation
+# 34. Revision 0 Implementation and Validation
 
 ## 34.1 Implementation sequence
 
@@ -1576,7 +1581,7 @@ The following sequence shall prepare the EKAM for Revision 0:
 
 ## 34.3 Issue 0.4 completion statement
 
-Issue 0.4 completes the planned development content for the EKAM foundation series. The next step is consolidation, not another expansion issue. Revision 0 shall reconcile the cumulative text, compile final navigation and approval records, and establish the first authoritative EKAM baseline.
+Revision 0 consolidates the planned EKAM development content and establishes the first authoritative baseline. Further changes shall follow the approved change, assurance and release controls in this manual.
 
 # Appendix A - Initial Knowledge Asset Register
 

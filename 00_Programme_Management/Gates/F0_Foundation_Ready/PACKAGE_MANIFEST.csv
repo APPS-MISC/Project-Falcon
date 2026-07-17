@@ -1,0 +1,10 @@
+Relative Path,Purpose,Action
+00_Programme_Management/Gates/F0/source/PF-GLB-GOV-MDR-0002.md,Gate F0 package source,Add
+00_Programme_Management/Gates/F0/registers/PF-GLB-GOV-MDR-0002_Gate_F0_Closure_Register_Rev0.xlsx,"Working gate criteria, actions, approvals and decision record",Add
+13_Publications/DOCX/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.docx,Editable gate publication,Add
+13_Publications/PDF/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.pdf,Issued gate review publication,Add
+13_Publications/DOCX/PF-GLB-EA-EOM-0001_Enterprise_Ontology_Manual_Rev0.docx,Corrected dynamic-pagination EOM baseline,Replace
+13_Publications/PDF/PF-GLB-EA-EOM-0001_Enterprise_Ontology_Manual_Rev0.pdf,Corrected dynamic-pagination EOM baseline,Replace
+02_Enterprise_Architecture/EKAM/source/PF-GLB-EA-EKAM-0001.md,Corrected EKAM Rev 0 controlled wording,Replace
+13_Publications/DOCX/PF-GLB-EA-EKAM-0001_Enterprise_Knowledge_Architecture_Manual_Rev0.docx,Corrected EKAM footer and Rev 0 metadata,Replace
+13_Publications/PDF/PF-GLB-EA-EKAM-0001_Enterprise_Knowledge_Architecture_Manual_Rev0.pdf,Corrected EKAM footer and Rev 0 metadata,Replace
