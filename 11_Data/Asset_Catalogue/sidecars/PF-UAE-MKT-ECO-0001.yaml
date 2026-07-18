@@ -1,0 +1,52 @@
+asset_id: PF-UAE-MKT-ECO-0001
+asset_class: market_intelligence_report
+title: UAE Economy and Investment Outlook
+country_scope:
+- UAE
+domain:
+- MKT
+sector_scope:
+- GENERAL
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: '2026-07-18'
+effective_date: null
+evidence_cutoff: '2026-07-17'
+review_due: null
+language: en-AU
+source_register: PF-GLB-REF-SRC-0001
+parent_assets:
+- PF-GLB-GOV-MDR-0001
+- PF-GLB-PLN-MOB-0001
+- PF-UAE-MKT-OVR-0001
+downstream_assets:
+- PF-UAE-MKT-CON-0001
+- PF-UAE-MKT-INV-0001
+- PF-UAE-MKT-OUT-0001
+- PF-UAE-MKT-ENT-0001
+- PF-GLB-FIN-MOD-0001
+supersedes: []
+keywords:
+- UAE
+- economy
+- GDP
+- investment
+- fiscal
+- currency
+- inflation
+- outlook
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Economy_Investment_Outlook/source/PF-UAE-MKT-ECO-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-ECO-0001_UAE_Economy_and_Investment_Outlook_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-ECO-0001_UAE_Economy_and_Investment_Outlook_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Economy_Investment_Outlook/registers/PF-UAE-MKT-ECO-0001_UAE_Economy_and_Investment_Outlook_Evidence_Register_Issue_0.1.xlsx
+  csv: null
+  figures: 03_UAE/01_Country_Intelligence/Economy_Investment_Outlook/figures
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-ECO-0001.yaml
