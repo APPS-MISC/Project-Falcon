@@ -1,0 +1,26 @@
+source_id: PFSRC-UAE-000056
+source_family_id: null
+title: United Arab Emirates country profile
+publisher: International Labour Organization — ILOSTAT
+publication_date: Accessed 18 Jul 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S1
+source_type: dataset profile
+status: Validated
+confidence: C4
+canonical_url: https://ilostat.ilo.org/data/country-profiles/are/
+normalised_url: https://ilostat.ilo.org/data/country-profiles/are
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S08
+owner: Market Intelligence Lead
+review_trigger: ILO country-profile update
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: International labour-statistics authority.

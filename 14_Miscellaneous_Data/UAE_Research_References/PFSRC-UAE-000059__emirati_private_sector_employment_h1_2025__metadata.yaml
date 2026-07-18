@@ -1,0 +1,26 @@
+source_id: PFSRC-UAE-000059
+source_family_id: null
+title: More than 152,000 Emiratis employed in the private sector by end of June 2025
+publisher: Ministry of Human Resources and Emiratisation
+publication_date: 21 Jul 2025
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: C4
+canonical_url: https://mohre.gov.ae/en/media-center/news/21/7/2025/mohre-more-than-152000-emiratis-employed-in-the-private-sector-by-end-of-june-2025
+normalised_url: https://mohre.gov.ae/en/media-center/news/21/7/2025/mohre-more-than-152000-emiratis-employed-in-the-private-sector-by-end-of-june-2025
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S11
+owner: Market Intelligence Lead
+review_trigger: New private-sector Emirati employment stock release
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Official administrative progress release.

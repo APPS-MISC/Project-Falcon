@@ -1,0 +1,26 @@
+source_id: PFSRC-UAE-000060
+source_family_id: null
+title: 'UAE Labour Market: social security and protecting workers’ entitlements'
+publisher: Ministry of Human Resources and Emiratisation
+publication_date: 12 Feb 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: C4
+canonical_url: https://mohre.gov.ae/en/media-center/news/12/2/2026/uae-labour-market-a-pioneering-model-in-social-security-and-protecting-workers-entitlements
+normalised_url: https://mohre.gov.ae/en/media-center/news/12/2/2026/uae-labour-market-a-pioneering-model-in-social-security-and-protecting-workers-entitlements
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S12
+owner: Market Intelligence Lead
+review_trigger: New annual worker-protection results
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Official administrative compliance summary.

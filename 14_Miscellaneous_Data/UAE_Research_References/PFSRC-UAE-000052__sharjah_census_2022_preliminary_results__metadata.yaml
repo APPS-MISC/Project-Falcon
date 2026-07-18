@@ -1,0 +1,27 @@
+source_id: PFSRC-UAE-000052
+source_family_id: null
+title: Sharjah Census 2022 preliminary results announcement
+publisher: Sharjah24 reporting Department of Statistics and Community Development
+  results
+publication_date: 25 May 2023
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S2
+source_type: webpage
+status: Validated
+confidence: C3
+canonical_url: https://sharjah24.ae/en/Articles/2023/05/24/Sultan-bin-Ahmed-Al-Qasimi-attends-Sharjah-Census-announcement
+normalised_url: https://sharjah24.ae/en/Articles/2023/05/24/Sultan-bin-Ahmed-Al-Qasimi-attends-Sharjah-Census-announcement
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S04
+owner: Market Intelligence Lead
+review_trigger: Final or updated Sharjah census release
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Official local media report of DSCD census announcement; reference year 2022.

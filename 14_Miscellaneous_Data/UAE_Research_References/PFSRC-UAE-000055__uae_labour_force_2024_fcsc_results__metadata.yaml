@@ -1,0 +1,27 @@
+source_id: PFSRC-UAE-000055
+source_family_id: null
+title: UAE labour force hits record 9.4 million in 2024
+publisher: Gulf News reporting Federal Competitiveness and Statistics Centre results
+publication_date: 16 Oct 2025
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S2
+source_type: news report
+status: Validated
+confidence: C3
+canonical_url: https://gulfnews.com/uae/government/uae-among-worlds-lowest-in-unemployment-as-labour-force-hits-record-94-million-1.500309490
+normalised_url: https://gulfnews.com/uae/government/uae-among-worlds-lowest-in-unemployment-as-labour-force-hits-record-94-million-1.500309490
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S07
+owner: Market Intelligence Lead
+review_trigger: Official FCSC Labour Force Survey table or 2025 survey release
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Household Labour Force Survey results, Q4 2024; secondary access path due FCSC
+  robots restriction.

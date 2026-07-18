@@ -12,6 +12,7 @@
 8. Where a recurring publication has a newer issue, create a new source record in the same `source_family_id`.
 9. Record the new report relationship in `SOURCE_USAGE_MAP.csv`.
 10. Never treat a Project Falcon snippet as the authoritative original source.
+11. For every new deliverable, update the package metadata, master manifest, usage map, duplicate log, derived-figure index and checksum inventory before issue.
 
 ## Minimum evidence controls
 

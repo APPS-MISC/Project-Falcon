@@ -1,16 +1,18 @@
 package_id: PF-GLB-DAT-SRC-0001
 title: Project Falcon Simplified UAE Research Reference Pack
-issue: Issue 0.1
+issue: Issue 0.2
 status: operational
 country_scope:
 - UAE
 folder: 14_Miscellaneous_Data/UAE_Research_References
-source_count: 50
-usage_record_count: 56
-duplicate_group_count: 6
-derived_figure_count: 21
+source_count: 64
+usage_record_count: 72
+duplicate_group_count: 7
+derived_figure_count: 30
 created_at: '2026-07-18'
 used_by_assets:
 - PF-UAE-MKT-OVR-0001
 - PF-UAE-MKT-ECO-0001
 - PF-UAE-MKT-CON-0001
+- PF-UAE-MKT-DEM-0001
+updated_at: '2026-07-18'

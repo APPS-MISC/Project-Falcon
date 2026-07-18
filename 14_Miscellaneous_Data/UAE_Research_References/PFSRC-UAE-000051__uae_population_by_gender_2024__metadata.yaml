@@ -1,0 +1,26 @@
+source_id: PFSRC-UAE-000051
+source_family_id: null
+title: UAE Population by Gender — 2024
+publisher: Federal Competitiveness and Statistics Centre (UAE.Stat)
+publication_date: 2025 data release; accessed 18 Jul 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S1
+source_type: interactive dataset
+status: Validated
+confidence: C4
+canonical_url: https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_POP&df%5Bvs%5D=2.7.0&fc=FCSC+-+Statistical+Hierarchy&fs%5B0%5D=FCSC+-+Statistical+Hierarchy%2C0%7CPopulation+Estimates%23POP_ES%23&lc=en&pg=0&snb=2
+normalised_url: https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_POP&df%5Bvs%5D=2.7.0&fc=FCSC+-+Statistical+Hierarchy&fs%5B0%5D=FCSC+-+Statistical+Hierarchy%2C0%7CPopulation+Estimates%23POP_ES%23&lc=en&pg=0&snb=2
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S01
+owner: Market Intelligence Lead
+review_trigger: New annual federal population estimate
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: JavaScript data explorer; values captured from the indexed dataset result.

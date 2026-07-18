@@ -1,0 +1,26 @@
+source_id: PFSRC-UAE-000061
+source_family_id: null
+title: Occupational Heat Stress Prevention Policy
+publisher: Ministry of Human Resources and Emiratisation
+publication_date: Accessed 18 Jul 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+- DEM
+source_tier: S1
+source_type: guidance webpage
+status: Validated
+confidence: C4
+canonical_url: https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break
+normalised_url: https://mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break
+used_by_assets:
+- PF-UAE-MKT-DEM-0001
+local_source_references:
+- PF-UAE-MKT-DEM-0001:S13
+owner: Market Intelligence Lead
+review_trigger: Annual heat-policy update or incident
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Current official guidance page at evidence cut-off.

@@ -1,0 +1,7 @@
+﻿asset_id,file_name,file_role,size_bytes,sha256,issue,status,evidence_cutoff
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001_UAE_Demographics_and_Workforce_Context_Issue_0.1.docx,Editable controlled report,682803,8de85d3640f9fd4a7b0374b905e32c8959bc59fede479c7ba981aa22ee2f32d5,Issue 0.1,For Stakeholder Review,2026-07-18
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001_UAE_Demographics_and_Workforce_Context_Issue_0.1.pdf,Fixed-layout controlled report,1333839,a6c4ab3002f499df6f2969b5344c65cf51c2a66d6acf7d08bfa95c543bee7b85,Issue 0.1,For Stakeholder Review,2026-07-18
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001_UAE_Demographics_and_Workforce_Context_Issue_0.1.md,Machine-readable report,10224,368957d16f6ce95cf16802f5b831bea5989e61f049afac5f902833ffa529ac6a,Issue 0.1,For Stakeholder Review,2026-07-18
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001.yaml,Asset metadata and lineage,7082,d9f688741adeff4578c797fe2223dd1f7fb83235eb1ae75d402a292617ee7622,Issue 0.1,For Stakeholder Review,2026-07-18
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001_UAE_Demographics_and_Workforce_Context_Evidence_Register_Issue_0.1.xlsx,Evidence and calculation register,23139,61f406b0f5b42cde57f0c0cbc24ec43600dce581a75961b1941f1e243a63a71a,Issue 0.1,For Stakeholder Review,2026-07-18
+PF-UAE-MKT-DEM-0001,PF-UAE-MKT-DEM-0001_DELIVERY_README.md,Machine-readable report,658,16db9c01ddad4a523c860a0382ee08d61c3b814751f321348d688966d975fc9b,Issue 0.1,For Stakeholder Review,2026-07-18

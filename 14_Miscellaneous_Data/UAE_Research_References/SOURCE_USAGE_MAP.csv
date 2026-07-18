@@ -11,6 +11,7 @@ PFSRC-UAE-000006,PF-UAE-MKT-OVR-0001,S01,Quarterly Economic Review - March 2026,
 PFSRC-UAE-000007,PF-UAE-MKT-OVR-0001,S24,DXB 2025 record traffic and DWC outlook,https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/
 PFSRC-UAE-000008,PF-UAE-MKT-OVR-0001,S09,Dubai Airports - who we are,https://dubaiairports.ae/corporate/our-story/who-we-are
 PFSRC-UAE-000009,PF-UAE-MKT-CON-0001,S07,33% growth in new construction company memberships,https://www.mediaoffice.ae/en/news/2025/march/16-03/dubai-chamber-of-commerce-records-33-percent-growth-in-number-of-construction-companies
+PFSRC-UAE-000010,PF-UAE-MKT-DEM-0001,S02,Population Bulletin — Emirate of Dubai 2024,https://www.dsc.gov.ae/Publication/Population%20Bulletin%20Emirate%20of%20Dubai%20-%202024.pdf
 PFSRC-UAE-000010,PF-UAE-MKT-OVR-0001,S04,Population Bulletin - Emirate of Dubai 2024,https://www.dsc.gov.ae/Publication/Population%20Bulletin%20Emirate%20of%20Dubai%20-%202024.pdf
 PFSRC-UAE-000011,PF-UAE-MKT-CON-0001,S09,Governance Policy for Government Construction Projects,https://www.protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-approves-new-policies-to-boost-education-environmental-standards-in-dubai/
 PFSRC-UAE-000012,PF-UAE-MKT-CON-0001,S06,Dubai rental sector and 2025 real estate execution indicators,https://dubailand.gov.ae/en/news-media/dubai-s-rental-sector-records-strong-growth-in-2025-underscoring-market-stability-and-the-strength-of-the-emirate-s-real-estate-ecosystem/
@@ -50,8 +51,23 @@ PFSRC-UAE-000044,PF-UAE-MKT-CON-0001,S16,Abu Dhabi GDP Q2 2025,https://scad.gov.
 PFSRC-UAE-000045,PF-UAE-MKT-CON-0001,S17,Abu Dhabi GDP Q3 2025,https://scad.gov.ae/w/abu-dhabi-s-gdp-expands-7-7-and-non-oil-economy-grows-7-6-in-q3-202
 PFSRC-UAE-000045,PF-UAE-MKT-OVR-0001,S05,Abu Dhabi GDP Q3 2025,https://scad.gov.ae/w/abu-dhabi-s-gdp-expands-7-7-and-non-oil-economy-grows-7-6-in-q3-202
 PFSRC-UAE-000046,PF-UAE-MKT-CON-0001,S19,Abu Dhabi population 2024,https://scad.gov.ae/w/abu-dhabi-population-in-2024-grows-7-5-to-reach-4-14m
+PFSRC-UAE-000046,PF-UAE-MKT-DEM-0001,S03,Abu Dhabi population in 2024 grows 7.5% to reach 4.14m,https://scad.gov.ae/w/abu-dhabi-population-in-2024-grows-7-5-to-reach-4-14m
 PFSRC-UAE-000046,PF-UAE-MKT-OVR-0001,S06,Abu Dhabi population 2024,https://scad.gov.ae/w/abu-dhabi-population-in-2024-grows-7-5-to-reach-4-14m
 PFSRC-UAE-000047,PF-UAE-MKT-CON-0001,S20,Construction Cost Index - Q4 2025,https://scad.gov.ae/w/construction-cost-index-quarterly-fourth-quarter-2025
 PFSRC-UAE-000048,PF-UAE-MKT-OVR-0001,S12,FY2025 results and capacity growth,https://www.tabreed.ae/en/news/tabreed-reports-fy-2025-revenue-aed-246-billion-capacity-growth-and-strategic-execution-drive
 PFSRC-UAE-000049,PF-UAE-MKT-ECO-0001,S03,Federal Budget Plan for fiscal year 2026,https://mof.gov.ae/en/news/maktoum-bin-mohammed-the-federal-budget-for-the-fiscal-year-2026-represents-a-milestone-in-the-journey-of-government-work/
 PFSRC-UAE-000050,PF-UAE-MKT-ECO-0001,S09,Government Financial Statistics,https://mof.gov.ae/en/public-finance/government-financial-statistics/
+PFSRC-UAE-000051,PF-UAE-MKT-DEM-0001,S01,UAE Population by Gender — 2024,https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_POP&df%5Bvs%5D=2.7.0&fc=FCSC+-+Statistical+Hierarchy&fs%5B0%5D=FCSC+-+Statistical+Hierarchy%2C0%7CPopulation+Estimates%23POP_ES%23&lc=en&pg=0&snb=2
+PFSRC-UAE-000052,PF-UAE-MKT-DEM-0001,S04,Sharjah Census 2022 preliminary results announcement,https://sharjah24.ae/en/Articles/2023/05/24/Sultan-bin-Ahmed-Al-Qasimi-attends-Sharjah-Census-announcement
+PFSRC-UAE-000053,PF-UAE-MKT-DEM-0001,S05,United Arab Emirates country data,https://data.worldbank.org/country/united-arab-emirates
+PFSRC-UAE-000054,PF-UAE-MKT-DEM-0001,S06,Urban population (% of total population) — United Arab Emirates,https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AE
+PFSRC-UAE-000055,PF-UAE-MKT-DEM-0001,S07,UAE labour force hits record 9.4 million in 2024,https://gulfnews.com/uae/government/uae-among-worlds-lowest-in-unemployment-as-labour-force-hits-record-94-million-1.500309490
+PFSRC-UAE-000056,PF-UAE-MKT-DEM-0001,S08,United Arab Emirates country profile,https://ilostat.ilo.org/data/country-profiles/are/
+PFSRC-UAE-000057,PF-UAE-MKT-DEM-0001,S09,Built for Stability: UAE Labour Market Supports Business Continuity and Investor Confidence,https://www.mohre.gov.ae/en/media-center/news/12/3/2026/built-for-stability-uae-labour-market-supports-business-continuity-and-investor-confidence
+PFSRC-UAE-000058,PF-UAE-MKT-DEM-0001,S10,Emiratisation Targets,https://mohre.gov.ae/en/guidance-and-awareness-portal-new/emiratisation-targets
+PFSRC-UAE-000059,PF-UAE-MKT-DEM-0001,S11,"More than 152,000 Emiratis employed in the private sector by end of June 2025",https://mohre.gov.ae/en/media-center/news/21/7/2025/mohre-more-than-152000-emiratis-employed-in-the-private-sector-by-end-of-june-2025
+PFSRC-UAE-000060,PF-UAE-MKT-DEM-0001,S12,UAE Labour Market: social security and protecting workers’ entitlements,https://mohre.gov.ae/en/media-center/news/12/2/2026/uae-labour-market-a-pioneering-model-in-social-security-and-protecting-workers-entitlements
+PFSRC-UAE-000061,PF-UAE-MKT-DEM-0001,S13,Occupational Heat Stress Prevention Policy,https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break
+PFSRC-UAE-000062,PF-UAE-MKT-DEM-0001,S14,Dubai 2040 Urban Master Plan,https://www.mediaoffice.ae/en/news/2021/march/13-03/mohammed-bin-rashid
+PFSRC-UAE-000063,PF-UAE-MKT-DEM-0001,S15,MoHESR updates registration and admissions platform,https://www.mohesr.gov.ae/En/MediaCenter/News/Pages/MoHESR-launches-updates-to-the-registration-and-admissions-platform-.aspx
+PFSRC-UAE-000064,PF-UAE-MKT-DEM-0001,S16,United Arab Emirates country page — migrant worker risks,https://www.hrw.org/middle-east/north-africa/united-arab-emirates

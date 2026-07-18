@@ -1,0 +1,694 @@
+{
+  "asset": {
+    "id": "PF-UAE-MKT-DEM-0001",
+    "title": "UAE Demographics and Workforce Context",
+    "issue": "Issue 0.1",
+    "date": "2026-07-18",
+    "confidence": "C3"
+  },
+  "sources": [
+    {
+      "local_id": "S01",
+      "source_id": "PFSRC-UAE-000051",
+      "title": "UAE Population by Gender — 2024",
+      "publisher": "Federal Competitiveness and Statistics Centre (UAE.Stat)",
+      "publication_date": "2025 data release; accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "source_type": "interactive dataset",
+      "confidence": "C4",
+      "url": "https://uaestat.fcsc.gov.ae/vis?df%5Bag%5D=FCSA&df%5Bds%5D=FCSC-RDS&df%5Bid%5D=DF_POP&df%5Bvs%5D=2.7.0&fc=FCSC+-+Statistical+Hierarchy&fs%5B0%5D=FCSC+-+Statistical+Hierarchy%2C0%7CPopulation+Estimates%23POP_ES%23&lc=en&pg=0&snb=2",
+      "slug": "uae_population_by_gender_2024",
+      "evidence": [
+        "End-2024 population: 11,294,243; male 7,235,074; female 4,059,169.",
+        "The series is a federal administrative/statistical estimate and should not be blended with modeled international series without reconciliation."
+      ],
+      "control": "Primary national population baseline for this asset. Recheck when the 2025 federal estimate is released.",
+      "review_trigger": "New annual federal population estimate",
+      "notes": "JavaScript data explorer; values captured from the indexed dataset result."
+    },
+    {
+      "local_id": "S02",
+      "source_id": "PFSRC-UAE-000010",
+      "title": "Population Bulletin — Emirate of Dubai 2024",
+      "publisher": "Dubai Data and Statistics Establishment",
+      "publication_date": "2025 publication",
+      "source_tier": "S1",
+      "source_type": "pdf",
+      "confidence": "C4",
+      "url": "https://www.dsc.gov.ae/Publication/Population%20Bulletin%20Emirate%20of%20Dubai%20-%202024.pdf",
+      "slug": "population_bulletin_emirate_of_dubai_2024",
+      "evidence": [
+        "End-2024 resident population: 4,248,200; male 68.53%; female 31.47%.",
+        "Peak-hour active population: 5,937,800, including 1,689,600 workers residing outside Dubai and temporary residents.",
+        "People aged 25–44 comprised 56.72% of residents; 2022–2024 estimates were revised using a register-based approach."
+      ],
+      "control": "Authoritative emirate source. Retain the revision and resident-versus-daytime definitions.",
+      "review_trigger": "New annual Dubai population bulletin",
+      "notes": "Existing Project Falcon source record reused and expanded for this asset."
+    },
+    {
+      "local_id": "S03",
+      "source_id": "PFSRC-UAE-000046",
+      "title": "Abu Dhabi population in 2024 grows 7.5% to reach 4.14m",
+      "publisher": "Statistics Centre — Abu Dhabi",
+      "publication_date": "30 Jun 2025",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C4",
+      "url": "https://scad.gov.ae/w/abu-dhabi-population-in-2024-grows-7-5-to-reach-4-14m",
+      "slug": "abu_dhabi_population_2024",
+      "evidence": [
+        "End-2024 population: 4,135,985, up 7.5%; 84% aged 15–64; median age 33.",
+        "Abu Dhabi Region 68%, Al Ain 24%, Al Dhafra 8%; labour force expanded 9.1%.",
+        "Workforce mix reported as 44.8% white collar and 55.2% blue collar; population statistics are subject to revision."
+      ],
+      "control": "Authoritative register-based emirate source; preserve revision policy and approximate regional values.",
+      "review_trigger": "New annual Abu Dhabi population release",
+      "notes": "Existing Project Falcon source record reused and expanded for this asset."
+    },
+    {
+      "local_id": "S04",
+      "source_id": "PFSRC-UAE-000052",
+      "title": "Sharjah Census 2022 preliminary results announcement",
+      "publisher": "Sharjah24 reporting Department of Statistics and Community Development results",
+      "publication_date": "25 May 2023",
+      "source_tier": "S2",
+      "source_type": "webpage",
+      "confidence": "C3",
+      "url": "https://sharjah24.ae/en/Articles/2023/05/24/Sultan-bin-Ahmed-Al-Qasimi-attends-Sharjah-Census-announcement",
+      "slug": "sharjah_census_2022_preliminary_results",
+      "evidence": [
+        "2022 population: approximately 1.8 million, including 208,000 Emiratis and 1.6 million expatriates.",
+        "Working population: 1.1 million; people aged 20–39 represented 51% of the population.",
+        "The results are preliminary and older than the Dubai and Abu Dhabi baselines."
+      ],
+      "control": "Use only as a dated Sharjah baseline; do not combine into a current federal total.",
+      "review_trigger": "Final or updated Sharjah census release",
+      "notes": "Official local media report of DSCD census announcement; reference year 2022."
+    },
+    {
+      "local_id": "S05",
+      "source_id": "PFSRC-UAE-000053",
+      "title": "United Arab Emirates country data",
+      "publisher": "World Bank",
+      "publication_date": "2026 data update; accessed 18 Jul 2026",
+      "source_tier": "S2",
+      "source_type": "dataset webpage",
+      "confidence": "C3",
+      "url": "https://data.worldbank.org/country/united-arab-emirates",
+      "slug": "world_bank_uae_country_data",
+      "evidence": [
+        "Population: 11,513,149 in 2025; population growth 4.7% in 2025.",
+        "Modeled ILO unemployment estimate: 2.2% in 2025.",
+        "World Bank and federal population values use different methodologies and reference dates."
+      ],
+      "control": "Use for external comparability and scenario context, not to overwrite the federal administrative baseline.",
+      "review_trigger": "World Bank series revision",
+      "notes": "International comparable series; methodology differs from FCSC administrative estimates."
+    },
+    {
+      "local_id": "S06",
+      "source_id": "PFSRC-UAE-000054",
+      "title": "Urban population (% of total population) — United Arab Emirates",
+      "publisher": "World Bank / UN Population Division",
+      "publication_date": "2025 series; accessed 18 Jul 2026",
+      "source_tier": "S2",
+      "source_type": "dataset webpage",
+      "confidence": "C3",
+      "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AE",
+      "slug": "world_bank_uae_urban_population",
+      "evidence": [
+        "The World Bank publishes a 1960–2025 urban-population series sourced from UN World Urbanization Prospects and national definitions.",
+        "The series is useful for direction and external comparison; revisions and national-definition differences require caution."
+      ],
+      "control": "Use as context only; this asset anchors urban-planning implications in emirate sources rather than a single national percentage.",
+      "review_trigger": "UN World Urbanization Prospects revision",
+      "notes": "Value not used as a hard planning input because the series was revised during the evidence window."
+    },
+    {
+      "local_id": "S07",
+      "source_id": "PFSRC-UAE-000055",
+      "title": "UAE labour force hits record 9.4 million in 2024",
+      "publisher": "Gulf News reporting Federal Competitiveness and Statistics Centre results",
+      "publication_date": "16 Oct 2025",
+      "source_tier": "S2",
+      "source_type": "news report",
+      "confidence": "C3",
+      "url": "https://gulfnews.com/uae/government/uae-among-worlds-lowest-in-unemployment-as-labour-force-hits-record-94-million-1.500309490",
+      "slug": "uae_labour_force_2024_fcsc_results",
+      "evidence": [
+        "2024 labour force 9.4 million; employed population 9.2 million; participation rate 81.4%; unemployment 1.9%.",
+        "Private sector represented 85% of employment; men represented 81% of employed people.",
+        "Occupation mix: managers 8%; professionals/technicians 26%; clerical/sales/service 20%; trades/operators 28%; other workers 17% (rounding applies)."
+      ],
+      "control": "Secondary publication of named FCSC survey results. Validate against a future official FCSC table when accessible.",
+      "review_trigger": "Official FCSC Labour Force Survey table or 2025 survey release",
+      "notes": "Household Labour Force Survey results, Q4 2024; secondary access path due FCSC robots restriction."
+    },
+    {
+      "local_id": "S08",
+      "source_id": "PFSRC-UAE-000056",
+      "title": "United Arab Emirates country profile",
+      "publisher": "International Labour Organization — ILOSTAT",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "source_type": "dataset profile",
+      "confidence": "C4",
+      "url": "https://ilostat.ilo.org/data/country-profiles/are/",
+      "slug": "ilostat_uae_country_profile",
+      "evidence": [
+        "Latest household survey: Labour Force Survey 2024; standards and definitions: 19th ICLS.",
+        "Labour-force participation rate: 81.4% in 2024.",
+        "The profile distinguishes national figures from ILO modeled estimates."
+      ],
+      "control": "Use to validate survey year/standard and to separate national from modeled indicators.",
+      "review_trigger": "ILO country-profile update",
+      "notes": "International labour-statistics authority."
+    },
+    {
+      "local_id": "S09",
+      "source_id": "PFSRC-UAE-000057",
+      "title": "Built for Stability: UAE Labour Market Supports Business Continuity and Investor Confidence",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "publication_date": "12 Mar 2026",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C4",
+      "url": "https://www.mohre.gov.ae/en/media-center/news/12/3/2026/built-for-stability-uae-labour-market-supports-business-continuity-and-investor-confidence",
+      "slug": "mohre_labour_market_growth_and_flexibility",
+      "evidence": [
+        "Between 2021 and 2025, MoHRE reported workforce growth of 101.76%, skilled-labour growth of 49.92%, and company growth of 45.76%.",
+        "Available permit categories include temporary, mission, part-time, flexible and family-sponsored-resident permits."
+      ],
+      "control": "Administrative series may not share the FCSC survey universe; use indexed direction only.",
+      "review_trigger": "New MoHRE administrative labour-market release",
+      "notes": "MoHRE administrative growth series; base counts were not published on the page."
+    },
+    {
+      "local_id": "S10",
+      "source_id": "PFSRC-UAE-000058",
+      "title": "Emiratisation Targets",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "source_type": "guidance webpage",
+      "confidence": "C4",
+      "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/emiratisation-targets",
+      "slug": "mohre_emiratisation_targets",
+      "evidence": [
+        "Private-sector companies with 50 or more employees must achieve 2% annual growth of Emirati employees in skilled positions.",
+        "Companies with 20–49 employees in specified sectors must recruit at least one UAE national and retain existing UAE-national employees."
+      ],
+      "control": "Confirm the applying entity, activity and employee denominator with legal/HR advice before mobilisation.",
+      "review_trigger": "Emiratisation rule change",
+      "notes": "Current official guidance page at evidence cut-off."
+    },
+    {
+      "local_id": "S11",
+      "source_id": "PFSRC-UAE-000059",
+      "title": "More than 152,000 Emiratis employed in the private sector by end of June 2025",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "publication_date": "21 Jul 2025",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C4",
+      "url": "https://mohre.gov.ae/en/media-center/news/21/7/2025/mohre-more-than-152000-emiratis-employed-in-the-private-sector-by-end-of-june-2025",
+      "slug": "emirati_private_sector_employment_h1_2025",
+      "evidence": [
+        "More than 152,000 Emiratis were employed across more than 29,000 private-sector companies at 30 June 2025.",
+        "Named sectors included business services, finance, trade, repair services, construction and manufacturing."
+      ],
+      "control": "A stock count is not a company-level compliance denominator; plan role architecture and retention separately.",
+      "review_trigger": "New private-sector Emirati employment stock release",
+      "notes": "Official administrative progress release."
+    },
+    {
+      "local_id": "S12",
+      "source_id": "PFSRC-UAE-000060",
+      "title": "UAE Labour Market: social security and protecting workers’ entitlements",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "publication_date": "12 Feb 2026",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C4",
+      "url": "https://mohre.gov.ae/en/media-center/news/12/2/2026/uae-labour-market-a-pioneering-model-in-social-security-and-protecting-workers-entitlements",
+      "slug": "mohre_worker_protection_2025_results",
+      "evidence": [
+        "MoHRE reported 99% Wage Protection System coverage and 99% Workers Protection Programme coverage in 2025.",
+        "More than 2,700 companies were registered in the Labour Accommodation System, covering nearly 1.9 million workers.",
+        "MoHRE reported 99% company compliance with the Occupational Heat Stress Prevention Policy."
+      ],
+      "control": "System-level coverage does not replace project/employer/accommodation due diligence.",
+      "review_trigger": "New annual worker-protection results",
+      "notes": "Official administrative compliance summary."
+    },
+    {
+      "local_id": "S13",
+      "source_id": "PFSRC-UAE-000061",
+      "title": "Occupational Heat Stress Prevention Policy",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "source_type": "guidance webpage",
+      "confidence": "C4",
+      "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break",
+      "slug": "mohre_occupational_heat_stress_policy",
+      "evidence": [
+        "Outdoor work under direct sun is prohibited from 12:30–15:00 between 15 June and 15 September each year, subject to specified exemptions.",
+        "Employer obligations include shade, cooling, drinking water and first-aid equipment."
+      ],
+      "control": "Programme schedules, productivity assumptions and temporary facilities must incorporate heat controls and exceptions.",
+      "review_trigger": "Annual heat-policy update or incident",
+      "notes": "Current official guidance page at evidence cut-off."
+    },
+    {
+      "local_id": "S14",
+      "source_id": "PFSRC-UAE-000062",
+      "title": "Dubai 2040 Urban Master Plan",
+      "publisher": "Government of Dubai Media Office",
+      "publication_date": "13 Mar 2021",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C3",
+      "url": "https://www.mediaoffice.ae/en/news/2021/march/13-03/mohammed-bin-rashid",
+      "slug": "dubai_2040_urban_master_plan",
+      "evidence": [
+        "Planning scenario: Dubai residents increase from 3.3 million in 2020 to 5.8 million in 2040; daytime population from 4.5 million to 7.8 million.",
+        "Growth is structured around five urban centres and increased density around mass transit."
+      ],
+      "control": "Treat as a policy scenario and planning direction, not a forecast guarantee.",
+      "review_trigger": "Dubai 2040 plan refresh",
+      "notes": "Official strategic planning source; scenario horizon 2040."
+    },
+    {
+      "local_id": "S15",
+      "source_id": "PFSRC-UAE-000063",
+      "title": "MoHESR updates registration and admissions platform",
+      "publisher": "Ministry of Higher Education and Scientific Research",
+      "publication_date": "22 Jun 2026",
+      "source_tier": "S1",
+      "source_type": "webpage",
+      "confidence": "C4",
+      "url": "https://www.mohesr.gov.ae/En/MediaCenter/News/Pages/MoHESR-launches-updates-to-the-registration-and-admissions-platform-.aspx",
+      "slug": "mohesr_74_registered_higher_education_institutions",
+      "evidence": [
+        "Seventy-four public and private higher-education institutions were registered on the platform, including three federal universities."
+      ],
+      "control": "Institution count indicates ecosystem breadth, not the supply of construction/engineering disciplines or experienced hires.",
+      "review_trigger": "Higher-education register or graduate-output update",
+      "notes": "Used only as education-ecosystem context."
+    },
+    {
+      "local_id": "S16",
+      "source_id": "PFSRC-UAE-000064",
+      "title": "United Arab Emirates country page — migrant worker risks",
+      "publisher": "Human Rights Watch",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S4",
+      "source_type": "advocacy country page",
+      "confidence": "C2",
+      "url": "https://www.hrw.org/middle-east/north-africa/united-arab-emirates",
+      "slug": "hrw_uae_migrant_worker_risk_context",
+      "evidence": [
+        "HRW reports migrant-worker risks including wage theft and inadequate protection against dangerous heat-related health risks."
+      ],
+      "control": "Independent advocacy evidence is a risk signal, not an incidence measure. Test employer and site controls directly.",
+      "review_trigger": "New HRW UAE worker-rights report or relevant regulatory change",
+      "notes": "Contrasting risk source retained to avoid relying only on administrative compliance claims."
+    }
+  ],
+  "national_demographics": [
+    {
+      "indicator": "Population",
+      "period": "End-2024",
+      "value": 11294243,
+      "unit": "people",
+      "source": "S01",
+      "confidence": "C4",
+      "jurisdiction": "UAE",
+      "note": "Federal administrative/statistical estimate"
+    },
+    {
+      "indicator": "Male population",
+      "period": "End-2024",
+      "value": 7235074,
+      "unit": "people",
+      "source": "S01",
+      "confidence": "C4",
+      "jurisdiction": "UAE",
+      "note": "64.06% derived share"
+    },
+    {
+      "indicator": "Female population",
+      "period": "End-2024",
+      "value": 4059169,
+      "unit": "people",
+      "source": "S01",
+      "confidence": "C4",
+      "jurisdiction": "UAE",
+      "note": "35.94% derived share"
+    },
+    {
+      "indicator": "World Bank population",
+      "period": "2024",
+      "value": 10986400,
+      "unit": "people",
+      "source": "S05",
+      "confidence": "C3",
+      "jurisdiction": "UAE",
+      "note": "International-comparison series"
+    },
+    {
+      "indicator": "World Bank population",
+      "period": "2025",
+      "value": 11513149,
+      "unit": "people",
+      "source": "S05",
+      "confidence": "C3",
+      "jurisdiction": "UAE",
+      "note": "International-comparison series"
+    }
+  ],
+  "emirate_profiles": [
+    {
+      "emirate": "Dubai",
+      "period": "End-2024",
+      "population": 4248200,
+      "male_share": 0.6853,
+      "working_age_signal": "56.72% aged 25–44",
+      "workforce_signal": "Peak-hour active 5.938m",
+      "source": "S02",
+      "confidence": "C4"
+    },
+    {
+      "emirate": "Abu Dhabi",
+      "period": "2024",
+      "population": 4135985,
+      "male_share": 0.67,
+      "working_age_signal": "84% aged 15–64",
+      "workforce_signal": "Labour force +9.1%; 44.8/55.2 white/blue collar",
+      "source": "S03",
+      "confidence": "C4"
+    },
+    {
+      "emirate": "Sharjah",
+      "period": "2022",
+      "population": 1800000,
+      "male_share": null,
+      "working_age_signal": "51% aged 20–39",
+      "workforce_signal": "Working population 1.1m",
+      "source": "S04",
+      "confidence": "C3"
+    }
+  ],
+  "dubai_age": [
+    {
+      "age_group": "0–14",
+      "population": 558074,
+      "share": 0.13136716727084413,
+      "source": "S02"
+    },
+    {
+      "age_group": "15–24",
+      "population": 517502,
+      "share": 0.12181676945529872,
+      "source": "S02"
+    },
+    {
+      "age_group": "25–44",
+      "population": 2409200,
+      "share": 0.567110776328798,
+      "source": "S02"
+    },
+    {
+      "age_group": "45–64",
+      "population": 689311,
+      "share": 0.16225954521915165,
+      "source": "S02"
+    },
+    {
+      "age_group": "65+",
+      "population": 74113,
+      "share": 0.017445741725907443,
+      "source": "S02"
+    }
+  ],
+  "labour_force": [
+    {
+      "indicator": "Labour force",
+      "value": 9400000,
+      "unit": "people",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "Rounded FCSC LFS result"
+    },
+    {
+      "indicator": "Employed",
+      "value": 9200000,
+      "unit": "people",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "Rounded FCSC LFS result"
+    },
+    {
+      "indicator": "Participation rate age 15+",
+      "value": 0.814,
+      "unit": "%",
+      "period": "2024",
+      "source": "S07|S08",
+      "confidence": "C4",
+      "note": "National estimate, 19th ICLS"
+    },
+    {
+      "indicator": "Unemployment rate",
+      "value": 0.019,
+      "unit": "%",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "National estimate"
+    },
+    {
+      "indicator": "Private-sector employment share",
+      "value": 0.85,
+      "unit": "%",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "7.8m rounded"
+    },
+    {
+      "indicator": "Male employed share",
+      "value": 0.81,
+      "unit": "%",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "7.5m rounded"
+    },
+    {
+      "indicator": "Female employed share",
+      "value": 0.19,
+      "unit": "%",
+      "period": "2024",
+      "source": "S07",
+      "confidence": "C3",
+      "note": "1.7m rounded"
+    }
+  ],
+  "occupation_mix": [
+    {
+      "occupation": "Managers",
+      "share": 0.08,
+      "source": "S07",
+      "confidence": "C3"
+    },
+    {
+      "occupation": "Professionals and technicians",
+      "share": 0.26,
+      "source": "S07",
+      "confidence": "C3"
+    },
+    {
+      "occupation": "Clerical, sales and service",
+      "share": 0.2,
+      "source": "S07",
+      "confidence": "C3"
+    },
+    {
+      "occupation": "Trades and machine operators",
+      "share": 0.28,
+      "source": "S07",
+      "confidence": "C3"
+    },
+    {
+      "occupation": "Other workers",
+      "share": 0.17,
+      "source": "S07",
+      "confidence": "C3"
+    }
+  ],
+  "policy_controls": [
+    {
+      "control": "Emiratisation — 50+ employees",
+      "requirement": "2% annual growth in Emiratis in skilled positions",
+      "source": "S10",
+      "confidence": "C4",
+      "owner": "HR / Legal",
+      "trigger": "Entity/workforce design"
+    },
+    {
+      "control": "Wage Protection System",
+      "requirement": "Payroll/WPS coverage and monitoring",
+      "source": "S12",
+      "confidence": "C4",
+      "owner": "HR / Finance",
+      "trigger": "Before employment"
+    },
+    {
+      "control": "Labour accommodation",
+      "requirement": "Registered, inspected, fit-for-purpose accommodation",
+      "source": "S12",
+      "confidence": "C4",
+      "owner": "Operations / HSE",
+      "trigger": "Before mobilisation"
+    },
+    {
+      "control": "Occupational heat stress",
+      "requirement": "12:30–15:00 outdoor-work restriction, 15 Jun–15 Sep; controls/exceptions",
+      "source": "S13",
+      "confidence": "C4",
+      "owner": "HSE / Delivery",
+      "trigger": "Schedule and method planning"
+    },
+    {
+      "control": "Worker-welfare due diligence",
+      "requirement": "Project/employer/site verification beyond system coverage",
+      "source": "S12|S16",
+      "confidence": "C3",
+      "owner": "Assurance / HSE",
+      "trigger": "Before partner/subcontract award"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-DEM-001",
+      "class": "Finding",
+      "statement": "Large and expanding worker-led population and labour base",
+      "evidence": "S01,S07–S09",
+      "confidence": "C3",
+      "action": "Proceed to role-level market testing"
+    },
+    {
+      "id": "F-DEM-002",
+      "class": "Finding",
+      "statement": "Dubai, Abu Dhabi and Sharjah are distinct but linked labour basins",
+      "evidence": "S02–S04,S14",
+      "confidence": "C4/C3",
+      "action": "Build emirate/location mobilisation cases"
+    },
+    {
+      "id": "F-DEM-003",
+      "class": "Finding",
+      "statement": "Occupation breadth is evidenced; skill adequacy and availability are not",
+      "evidence": "S07,S15",
+      "confidence": "C2",
+      "action": "Commission role/credential/supply study"
+    },
+    {
+      "id": "F-DEM-004",
+      "class": "Finding",
+      "statement": "Emiratisation and worker welfare are operating-model requirements",
+      "evidence": "S10–S13",
+      "confidence": "C4",
+      "action": "Embed in entity, org and partner design"
+    }
+  ],
+  "research_gaps": [
+    {
+      "id": "G-DEM-001",
+      "gap": "Current official national population split by nationality",
+      "impact": "Expatriate-share denominator",
+      "priority": "Medium",
+      "owner": "Market Intelligence",
+      "next_test": "FCSC table/data request",
+      "confidence": "C0"
+    },
+    {
+      "id": "G-DEM-002",
+      "gap": "Role/grade vacancy, shortage, salary, attrition and time-to-fill",
+      "impact": "Workforce plan and cost",
+      "priority": "Critical",
+      "owner": "HR / Market Intelligence",
+      "next_test": "Recruiter/employer RFI and placement evidence",
+      "confidence": "C0"
+    },
+    {
+      "id": "G-DEM-003",
+      "gap": "Credential/licence supply and experienced engineering/trade cohorts",
+      "impact": "Technical mobilisation",
+      "priority": "Critical",
+      "owner": "Technical / HR",
+      "next_test": "Authority and candidate-pool verification",
+      "confidence": "C0"
+    },
+    {
+      "id": "G-DEM-004",
+      "gap": "Comparable project productivity and mobilisation lead time",
+      "impact": "Schedule and estimate",
+      "priority": "Critical",
+      "owner": "Delivery / Controls",
+      "next_test": "Comparable-project evidence",
+      "confidence": "C0"
+    }
+  ],
+  "figures": [
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_1_population_composition.png",
+      "source": "S01",
+      "role": "Federal population composition"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_2_population_series_boundary.png",
+      "source": "S01|S05",
+      "role": "Population methodology boundary"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_3_dubai_daytime_population.png",
+      "source": "S02",
+      "role": "Dubai resident and daytime population"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_4_dubai_age_structure.png",
+      "source": "S02",
+      "role": "Dubai age structure"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_5_abu_dhabi_regions.png",
+      "source": "S03",
+      "role": "Abu Dhabi regional demographics"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_6_labour_force_scale.png",
+      "source": "S07|S08",
+      "role": "National labour-force scale"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_7_occupation_mix.png",
+      "source": "S07",
+      "role": "Employment occupation mix"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_8_workforce_composition.png",
+      "source": "S07",
+      "role": "Workforce gender and age composition"
+    },
+    {
+      "file": "PFDERV-PF-UAE-MKT-DEM-0001__figure_9_mohre_growth_index.png",
+      "source": "S09",
+      "role": "MoHRE labour-market growth indices"
+    }
+  ]
+}

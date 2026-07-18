@@ -1,16 +1,4 @@
 ﻿derived_file,asset_id,source_role,sha256
-PFDERV-PF-UAE-MKT-OVR-0001__figure_1_uae_market_evidence_architecture.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,5fd9a803f177aa0361abce37c5a83b7373ba01deb5deeee199b193e9796eda03
-PFDERV-PF-UAE-MKT-OVR-0001__figure_2_uae_market_segmentation.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,b7eca2d39da487eb785e9942e383b80f44217322851c2ad4475f847f450708a0
-PFDERV-PF-UAE-MKT-OVR-0001__figure_3_uae_sector_positioning.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,1ec8c345c00eb3ea7bd39c2d74f918c48315a11869f5999bf2c8b8ff1d64e198
-PFDERV-PF-UAE-MKT-OVR-0001__figure_4_route_to_market_logic.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,81dcc2e75fe4ad00e3c2e122abed3f779cf7ba9be3fcabae9d3ce7d706ce2748
-PFDERV-PF-UAE-MKT-ECO-0001__figure_1_gdp_growth.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,5f057026b85a081a0d9eba05764dba980d526f73ae735b94bd5a44dec1872826
-PFDERV-PF-UAE-MKT-ECO-0001__figure_2_forecast_dispersion.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,c28043cc0f4ff2c7f3a5889219ad15cfc4494ccfe5f30724819d3603f8c79a2d
-PFDERV-PF-UAE-MKT-ECO-0001__figure_3_sector_contributions.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,6b61020b4759c1c6412d9018492be9859b6ce62fb20f8309ee3b8fd9df4cdebc
-PFDERV-PF-UAE-MKT-ECO-0001__figure_4_fiscal_buffers.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,90fee050faed6eaf0477a3d01e3ee85e33430a65ace3f885109962028977122f
-PFDERV-PF-UAE-MKT-ECO-0001__figure_5_inflation.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,de9462409f3510f7f7d285d6ba0359a14aeae6ed73ba224cfef6bb08b7e9a08a
-PFDERV-PF-UAE-MKT-ECO-0001__figure_6_federal_budget.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,9d85fee8e948c59f6556be37eaa8953f7834b9916b37602d3caed125cd1996f4
-PFDERV-PF-UAE-MKT-ECO-0001__figure_7_fdi.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,f70630001a2bd177dbe33ed48749166496fb7c52f4f336b338ebede694cc37ab
-PFDERV-PF-UAE-MKT-ECO-0001__figure_8_banking_growth.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,113b598f98c4f64e81790bc6bbb9a7eac12876f7081de000bf774e0d8ef84b5a
 PFDERV-PF-UAE-MKT-CON-0001__figure_1_initial_market_assessment.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,cd985bbc765c07151823479362085f763f7efe684f9a7f1b1424a58bcd643621
 PFDERV-PF-UAE-MKT-CON-0001__figure_2_national_growth_contributions.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,a9f31074b1bb669c9b3c415d3396d2e75ee430f2126e629cb809c996718b4763
 PFDERV-PF-UAE-MKT-CON-0001__figure_3_dubai_activity_indicators.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,561d0671154b1eb0bb0a45c6ccedac92703aa49a89de036341b1d791df4dfa53
@@ -20,3 +8,24 @@ PFDERV-PF-UAE-MKT-CON-0001__figure_6_pipeline_signals.png,PF-UAE-MKT-CON-0001,Re
 PFDERV-PF-UAE-MKT-CON-0001__figure_7_addressability_funnel.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,9dfe094050376650a2fb7c4c811aacd60e51b96d12bea5591b5fab9ec0fd55cd
 PFDERV-PF-UAE-MKT-CON-0001__figure_8_risk_matrix.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,911814d24c9f4cc96162ba85d0ccea77fb6a9ccd1ce80d05d895025666be124a
 PFDERV-PF-UAE-MKT-CON-0001__figure_9_entry_route_comparison.png,PF-UAE-MKT-CON-0001,Report figure derived from controlled evidence,5c0a7712bec08bd3ca982f327f4ba9fac3e257e464ad8251ee610c051d54d0a1
+PFDERV-PF-UAE-MKT-DEM-0001__figure_1_population_composition.png,PF-UAE-MKT-DEM-0001,Federal population composition derived from controlled evidence (S01),1e5041d9229e169a19199ce7664fcc15c6b888ac40d31b0fd87cda26d05152ee
+PFDERV-PF-UAE-MKT-DEM-0001__figure_2_population_series_boundary.png,PF-UAE-MKT-DEM-0001,Population methodology boundary derived from controlled evidence (S01|S05),e4dddd5c7d7bde8346902eb9eb445d4dbf277b29d6b3741a725d1442afd0f417
+PFDERV-PF-UAE-MKT-DEM-0001__figure_3_dubai_daytime_population.png,PF-UAE-MKT-DEM-0001,Dubai resident and daytime population derived from controlled evidence (S02),abc80b2d074bae2d7982587f44850fbcea5ee883d65dcd256c18f7b6b37bca6b
+PFDERV-PF-UAE-MKT-DEM-0001__figure_4_dubai_age_structure.png,PF-UAE-MKT-DEM-0001,Dubai age structure derived from controlled evidence (S02),349e0ccb8c8bb2609f518bc72aa8f3ad62b289ccc5661cb315d9530bee6e91b0
+PFDERV-PF-UAE-MKT-DEM-0001__figure_5_abu_dhabi_regions.png,PF-UAE-MKT-DEM-0001,Abu Dhabi regional demographics derived from controlled evidence (S03),89dcb9663d13f6bbc408ba6fc15526689f5485e0b721f35dd36efd3c7f3f4e87
+PFDERV-PF-UAE-MKT-DEM-0001__figure_6_labour_force_scale.png,PF-UAE-MKT-DEM-0001,National labour-force scale derived from controlled evidence (S07|S08),f6a025b978e5dde0d94413d1cbe788625a9f5b79561c249aef1f5adbc175a1a1
+PFDERV-PF-UAE-MKT-DEM-0001__figure_7_occupation_mix.png,PF-UAE-MKT-DEM-0001,Employment occupation mix derived from controlled evidence (S07),f38abd036f0fc01104de09cafffa6c3786d488fd33db991a3788335f281b1077
+PFDERV-PF-UAE-MKT-DEM-0001__figure_8_workforce_composition.png,PF-UAE-MKT-DEM-0001,Workforce gender and age composition derived from controlled evidence (S07),dcf63b26fe9843b25a14b4cb036da66ca2673d884c3f07efea57c77fad98f04a
+PFDERV-PF-UAE-MKT-DEM-0001__figure_9_mohre_growth_index.png,PF-UAE-MKT-DEM-0001,MoHRE labour-market growth indices derived from controlled evidence (S09),b958fa8a1c5e9cfc184ffff0cdbba81548d42f4124efde92288c71e4ce66c913
+PFDERV-PF-UAE-MKT-ECO-0001__figure_1_gdp_growth.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,5f057026b85a081a0d9eba05764dba980d526f73ae735b94bd5a44dec1872826
+PFDERV-PF-UAE-MKT-ECO-0001__figure_2_forecast_dispersion.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,c28043cc0f4ff2c7f3a5889219ad15cfc4494ccfe5f30724819d3603f8c79a2d
+PFDERV-PF-UAE-MKT-ECO-0001__figure_3_sector_contributions.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,6b61020b4759c1c6412d9018492be9859b6ce62fb20f8309ee3b8fd9df4cdebc
+PFDERV-PF-UAE-MKT-ECO-0001__figure_4_fiscal_buffers.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,90fee050faed6eaf0477a3d01e3ee85e33430a65ace3f885109962028977122f
+PFDERV-PF-UAE-MKT-ECO-0001__figure_5_inflation.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,de9462409f3510f7f7d285d6ba0359a14aeae6ed73ba224cfef6bb08b7e9a08a
+PFDERV-PF-UAE-MKT-ECO-0001__figure_6_federal_budget.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,9d85fee8e948c59f6556be37eaa8953f7834b9916b37602d3caed125cd1996f4
+PFDERV-PF-UAE-MKT-ECO-0001__figure_7_fdi.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,f70630001a2bd177dbe33ed48749166496fb7c52f4f336b338ebede694cc37ab
+PFDERV-PF-UAE-MKT-ECO-0001__figure_8_banking_growth.png,PF-UAE-MKT-ECO-0001,Report figure derived from controlled evidence,113b598f98c4f64e81790bc6bbb9a7eac12876f7081de000bf774e0d8ef84b5a
+PFDERV-PF-UAE-MKT-OVR-0001__figure_1_uae_market_evidence_architecture.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,5fd9a803f177aa0361abce37c5a83b7373ba01deb5deeee199b193e9796eda03
+PFDERV-PF-UAE-MKT-OVR-0001__figure_2_uae_market_segmentation.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,b7eca2d39da487eb785e9942e383b80f44217322851c2ad4475f847f450708a0
+PFDERV-PF-UAE-MKT-OVR-0001__figure_3_uae_sector_positioning.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,1ec8c345c00eb3ea7bd39c2d74f918c48315a11869f5999bf2c8b8ff1d64e198
+PFDERV-PF-UAE-MKT-OVR-0001__figure_4_route_to_market_logic.png,PF-UAE-MKT-OVR-0001,Report figure derived from controlled evidence,81dcc2e75fe4ad00e3c2e122abed3f779cf7ba9be3fcabae9d3ce7d706ce2748

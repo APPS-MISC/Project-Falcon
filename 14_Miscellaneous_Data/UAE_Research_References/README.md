@@ -1,6 +1,6 @@
 # Project Falcon — Simplified UAE Research References
 
-This folder is intentionally flat. Copy the entire `UAE_Research_References` folder into:
+This folder is intentionally flat. It is the controlled contents of the programme's `14_miscellaneous_data` source folder. Copy the entire `UAE_Research_References` folder into:
 
 ```text
 14_Miscellaneous_Data\UAE_Research_References
@@ -8,20 +8,32 @@ This folder is intentionally flat. Copy the entire `UAE_Research_References` fol
 
 ## What is included
 
-- 50 unique source records consolidated from:
+- 64 unique source records consolidated from:
   - PF-UAE-MKT-OVR-0001
   - PF-UAE-MKT-ECO-0001
   - PF-UAE-MKT-CON-0001
+  - PF-UAE-MKT-DEM-0001
 - One `.url` shortcut for every source.
 - One YAML metadata file for every source.
 - One Markdown evidence/snippet card for every source.
 - Original public PDFs where a stable direct download was available.
 - Selected evidence-page PNGs from archived PDFs.
-- Derived figures used in the three controlled reports.
+- Derived figures used in the four controlled reports.
 - CSV and Excel master source catalogues.
 - A report-to-source usage map.
 - A duplicate-resolution log.
 - A package checksum inventory.
+
+## Current package control
+
+- Package ID: `PF-GLB-DAT-SRC-0001`
+- Issue: `Issue 0.2`
+- Updated: `2026-07-18`
+- Unique sources: `64`
+- Report–source links: `72`
+- Duplicate groups resolved: `7`
+- Derived figures: `30`
+- Latest deliverable incorporated: `PF-UAE-MKT-DEM-0001`
 
 ## Simple operating rule
 
