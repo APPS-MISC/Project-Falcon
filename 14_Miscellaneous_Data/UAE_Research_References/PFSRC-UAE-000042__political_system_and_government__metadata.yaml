@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000042
+source_family_id: null
+title: Political system and government
+publisher: Official UAE Government Portal
+publication_date: 30 Dec 2024
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government
+normalised_url: https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S23
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000007
+source_family_id: null
+title: DXB 2025 record traffic and DWC outlook
+publisher: Dubai Airports
+publication_date: 11 Feb 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S2
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/
+normalised_url: https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S24
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

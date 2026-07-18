@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000028
+source_family_id: null
+title: Law No. 7 of 2025 regulating contracting activities
+publisher: Dubai Municipality
+publication_date: 27 Aug 2025
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated - title/scope only
+confidence: C4
+canonical_url: https://www.dm.gov.ae/documents/law-no-7-of-2025-regulating-contracting-activities-in-the-emirate-of-dubai/
+normalised_url: https://dm.gov.ae/documents/law-no-7-of-2025-regulating-contracting-activities-in-the-emirate-of-dubai
+used_by_assets:
+- PF-UAE-MKT-CON-0001
+local_source_references:
+- PF-UAE-MKT-CON-0001:S13
+owner: Business Establishment Lead
+review_trigger: Legal translation/review
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Arabic law text requires legal review.

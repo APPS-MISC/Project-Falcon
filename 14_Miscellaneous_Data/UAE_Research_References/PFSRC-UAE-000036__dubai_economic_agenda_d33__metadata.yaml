@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000036
+source_family_id: null
+title: Dubai Economic Agenda D33
+publisher: Government of Dubai
+publication_date: 4 Jan 2023
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://www.protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-launches-dubai-economic-agenda-d33-with-total-economic-targets-of-aed-32-trillion-over-next-10-years/
+normalised_url: https://protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-launches-dubai-economic-agenda-d33-with-total-economic-targets-of-aed-32-trillion-over-next-10-years
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S19
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000047
+source_family_id: null
+title: Construction Cost Index - Q4 2025
+publisher: Statistics Centre - Abu Dhabi
+publication_date: 20 Apr 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Captured - values pending
+confidence: C2
+canonical_url: https://scad.gov.ae/w/construction-cost-index-quarterly-fourth-quarter-2025
+normalised_url: https://scad.gov.ae/w/construction-cost-index-quarterly-fourth-quarter-2025
+used_by_assets:
+- PF-UAE-MKT-CON-0001
+local_source_references:
+- PF-UAE-MKT-CON-0001:S20
+owner: Commercial / Finance Lead
+review_trigger: Next index release / dataset extraction
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: Source publication identified; detailed values not used.

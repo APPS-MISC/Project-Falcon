@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000050
+source_family_id: null
+title: Government Financial Statistics
+publisher: UAE Ministry of Finance
+publication_date: Accessed 17 Jul 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Captured
+confidence: C3
+canonical_url: https://mof.gov.ae/en/public-finance/government-financial-statistics/
+normalised_url: https://mof.gov.ae/en/public-finance/government-financial-statistics
+used_by_assets:
+- PF-UAE-MKT-ECO-0001
+local_source_references:
+- PF-UAE-MKT-ECO-0001:S09
+owner: Market Intelligence Lead
+review_trigger: Dataset update
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

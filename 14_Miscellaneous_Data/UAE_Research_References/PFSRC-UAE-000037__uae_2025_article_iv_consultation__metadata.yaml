@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000037
+source_family_id: null
+title: UAE 2025 Article IV consultation
+publisher: International Monetary Fund
+publication_date: 8 Dec 2025
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: C3
+canonical_url: https://www.imf.org/en/Publications/CR/Issues/2025/12/08/United-Arab-Emirates-2025-Article-IV-Consultation-Press-Release-and-Staff-Report-572438
+normalised_url: https://imf.org/en/Publications/CR/Issues/2025/12/08/United-Arab-Emirates-2025-Article-IV-Consultation-Press-Release-and-Staff-Report-572438
+used_by_assets:
+- PF-UAE-MKT-ECO-0001
+local_source_references:
+- PF-UAE-MKT-ECO-0001:S06
+owner: Market Intelligence Lead
+review_trigger: Next Article IV
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

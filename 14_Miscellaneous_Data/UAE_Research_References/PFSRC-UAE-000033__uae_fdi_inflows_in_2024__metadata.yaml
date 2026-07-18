@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000033
+source_family_id: null
+title: UAE FDI inflows in 2024
+publisher: Emirates News Agency / UNCTAD
+publication_date: 19 Jun 2025
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S2
+source_type: webpage
+status: Validated
+confidence: C4
+canonical_url: https://www.wam.ae/en/article/bk9kxbg-uae-cements-its-position-global-destination-for
+normalised_url: https://wam.ae/en/article/bk9kxbg-uae-cements-its-position-global-destination-for
+used_by_assets:
+- PF-UAE-MKT-ECO-0001
+local_source_references:
+- PF-UAE-MKT-ECO-0001:S07
+owner: Market Intelligence Lead
+review_trigger: UNCTAD update
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

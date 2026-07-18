@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000032
+source_family_id: null
+title: UAE FDI inflows in 2025
+publisher: Emirates News Agency / Dhaman
+publication_date: 8 Jul 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S2
+source_type: webpage
+status: Captured - provisional
+confidence: C2-C3
+canonical_url: https://www.wam.ae/en/article/c149m6o-uae-tops-arab-region-fdi-inflows-2025-with-482
+normalised_url: https://wam.ae/en/article/c149m6o-uae-tops-arab-region-fdi-inflows-2025-with-482
+used_by_assets:
+- PF-UAE-MKT-ECO-0001
+local_source_references:
+- PF-UAE-MKT-ECO-0001:S08
+owner: Market Intelligence Lead
+review_trigger: Underlying final report
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

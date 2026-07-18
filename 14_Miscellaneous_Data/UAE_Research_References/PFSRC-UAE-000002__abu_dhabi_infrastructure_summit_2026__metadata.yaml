@@ -1,0 +1,27 @@
+source_id: PFSRC-UAE-000002
+source_family_id: null
+title: Abu Dhabi Infrastructure Summit 2026
+publisher: Abu Dhabi Media Office / ADPIC
+publication_date: 30 Mar 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: C4
+canonical_url: https://www.mediaoffice.abudhabi/en/infrastructure/abu-dhabi-projects-and-infrastructure-centre-launches-2nd-abu-dhabi-infrastructure-summit-to-advance-smart-sustainable-cities/
+normalised_url: https://mediaoffice.abudhabi/en/infrastructure/abu-dhabi-projects-and-infrastructure-centre-launches-2nd-abu-dhabi-infrastructure-summit-to-advance-smart-sustainable-cities
+used_by_assets:
+- PF-UAE-MKT-CON-0001
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-CON-0001:S18
+- PF-UAE-MKT-OVR-0001:S07
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

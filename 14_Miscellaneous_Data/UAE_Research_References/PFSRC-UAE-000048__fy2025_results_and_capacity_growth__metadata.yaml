@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000048
+source_family_id: null
+title: FY2025 results and capacity growth
+publisher: Tabreed
+publication_date: 13 Feb 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S2
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://www.tabreed.ae/en/news/tabreed-reports-fy-2025-revenue-aed-246-billion-capacity-growth-and-strategic-execution-drive
+normalised_url: https://tabreed.ae/en/news/tabreed-reports-fy-2025-revenue-aed-246-billion-capacity-growth-and-strategic-execution-drive
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S12
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

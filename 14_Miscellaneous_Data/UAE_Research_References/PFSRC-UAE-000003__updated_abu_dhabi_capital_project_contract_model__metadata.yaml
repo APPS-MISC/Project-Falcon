@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000003
+source_family_id: null
+title: Updated Abu Dhabi capital-project contract models
+publisher: Abu Dhabi Media Office / ADPIC
+publication_date: 1 Aug 2024
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-projects-and-infrastructure-centre-implements-enhanced-construction-contract-models-for-capital-projects-in-the-emirate/
+normalised_url: https://mediaoffice.abudhabi/en/economy/abu-dhabi-projects-and-infrastructure-centre-implements-enhanced-construction-contract-models-for-capital-projects-in-the-emirate
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S21
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null

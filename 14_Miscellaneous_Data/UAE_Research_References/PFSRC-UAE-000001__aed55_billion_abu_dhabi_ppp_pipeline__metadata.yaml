@@ -1,0 +1,25 @@
+source_id: PFSRC-UAE-000001
+source_family_id: null
+title: AED55 billion Abu Dhabi PPP pipeline
+publisher: Abu Dhabi Media Office / ADIO / ADPIC
+publication_date: 11 May 2026
+captured_at: '2026-07-18'
+country_scope:
+- UAE
+domain:
+- MKT
+source_tier: S1
+source_type: webpage
+status: Validated
+confidence: ''
+canonical_url: https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-abu-dhabi-projects-and-infrastructure-centre-launch-aed55bn-public-private-partnership-pipeline/
+normalised_url: https://mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-abu-dhabi-projects-and-infrastructure-centre-launch-aed55bn-public-private-partnership-pipeline
+used_by_assets:
+- PF-UAE-MKT-OVR-0001
+local_source_references:
+- PF-UAE-MKT-OVR-0001:S08
+owner: Market Intelligence Lead
+review_trigger: null
+access_class: Public link
+snapshot_status: Link and metadata only
+notes: null
