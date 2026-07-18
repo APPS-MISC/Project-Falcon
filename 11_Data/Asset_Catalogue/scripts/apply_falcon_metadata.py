@@ -13,7 +13,7 @@ Dependencies:
 
 Examples:
     python apply_falcon_metadata.py --repo-root "C:\Users\EHaykal\Documents\Project Falcon" \
-        --metadata "../sidecars/PF-UAE-MKT-GEN-0001.yaml" --apply --update-manifest
+        --metadata "../sidecars/PF-UAE-MKT-OVR-0001.yaml" --apply --update-manifest
 
     python apply_falcon_metadata.py --repo-root . --metadata-dir "../sidecars" \
         --apply-all --update-manifest
