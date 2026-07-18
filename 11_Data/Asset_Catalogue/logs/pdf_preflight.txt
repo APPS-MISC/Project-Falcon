@@ -1,5 +1,5 @@
-PDF: /mnt/data/Project_Falcon_Metadata_Implementation_Pack_Issue_0.1/13_Publications/PDF/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.pdf
-Pages: 14
+PDF: /mnt/data/Project_Falcon_UAE_Construction_Market_Issue_0.1/13_Publications/PDF/PF-UAE-MKT-CON-0001_UAE_Construction_Market_Issue_0.1.pdf
+Pages: 25
 Encrypted: False
 Openable (PyMuPDF): True
 Likely scanned: False

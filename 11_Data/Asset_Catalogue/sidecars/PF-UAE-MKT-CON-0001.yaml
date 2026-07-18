@@ -1,0 +1,60 @@
+asset_id: PF-UAE-MKT-CON-0001
+asset_class: market_intelligence_report
+title: UAE Construction Market
+country_scope:
+- UAE
+domain:
+- MKT
+sector_scope:
+- GENERAL
+- CMR
+- INF
+- AP
+- RLT
+- DC
+- DCL
+- HC
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: '2026-07-18'
+effective_date: null
+evidence_cutoff: '2026-07-18'
+review_due: null
+language: en-AU
+source_register: PF-UAE-MKT-CON-0001
+parent_assets:
+- PF-GLB-PLN-MOB-0001
+- PF-UAE-MKT-OVR-0001
+- PF-UAE-MKT-ECO-0001
+downstream_assets:
+- PF-UAE-MKT-DEM-0001
+- PF-UAE-MKT-INV-0001
+- PF-UAE-MKT-OUT-0001
+- PF-UAE-MKT-ENT-0001
+- PF-UAE-SEC-DC-0001
+supersedes: []
+keywords:
+- UAE
+- construction
+- Dubai
+- Abu Dhabi
+- infrastructure
+- real estate
+- contracting
+- engineering consultancy
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Construction_Market/source/PF-UAE-MKT-CON-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-CON-0001_UAE_Construction_Market_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-CON-0001_UAE_Construction_Market_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Construction_Market/registers/PF-UAE-MKT-CON-0001_UAE_Construction_Market_Evidence_Register_Issue_0.1.xlsx
+  csv: null
+  figures: 03_UAE/01_Country_Intelligence/Construction_Market/figures
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-CON-0001.yaml

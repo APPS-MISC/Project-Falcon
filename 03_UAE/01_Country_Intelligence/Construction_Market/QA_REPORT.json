@@ -1,0 +1,29 @@
+{
+  "asset_id": "PF-UAE-MKT-CON-0001",
+  "issue": "Issue 0.1",
+  "qa_date": "2026-07-18",
+  "docx_pages": 25,
+  "pdf_pages": 25,
+  "figures": 9,
+  "workbook_sheets": 11,
+  "docx_visual_review": "All 25 rendered pages reviewed; no clipping, overlap, blank pages or broken figures after final correction.",
+  "metadata_visual_diff": "No pixel differences after DOCX metadata application.",
+  "accessibility": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "pdf_preflight": {
+    "openable": true,
+    "encrypted": false,
+    "likely_scanned": false,
+    "xfa": false
+  },
+  "spreadsheet_formula_scan": "Zero formula-error matches in the final workbook.",
+  "known_limits": [
+    "Detailed Abu Dhabi cost-index values not yet captured.",
+    "Other-emirate evidence remains screening-level.",
+    "Pipeline values are not treated as addressable opportunity revenue.",
+    "Arabic legal instruments require qualified local interpretation."
+  ]
+}
