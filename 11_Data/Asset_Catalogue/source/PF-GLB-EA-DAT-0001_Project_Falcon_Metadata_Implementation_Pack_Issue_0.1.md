@@ -64,7 +64,7 @@ The YAML sidecar is the authoritative metadata record for each controlled asset.
 - JSON Schema for platform-neutral validation.
 - Controlled vocabulary YAML and CSV.
 - YAML and Markdown templates.
-- Initial sidecars for the five foundation manuals, Gate F0, Phase 1 mobilisation, the UAE market baseline and evidence register, the asset catalogue, and this pack.
+- Initial sidecars for the five foundation manuals, Gate F0, Phase 1 mobilisation, the UAE Country and Market Overview (including its companion evidence workbook), the asset catalogue, and this pack.
 - CSV and XLSX asset catalogues.
 - Python metadata application and validation utility.
 - PowerShell wrappers for validation and controlled batch application.

@@ -1,0 +1,4 @@
+old_asset_or_component,new_asset_or_component,treatment
+PF-UAE-MKT-GEN-0001,PF-UAE-MKT-OVR-0001,Archive old active files and replace with MDR-planned asset
+PF-UAE-MKT-GEN-0002,PF-UAE-MKT-OVR-0001 companion XLSX,Do not retain as a separate controlled asset
+Market_Baseline folder,Market_Overview folder,Archive obsolete GEN components and use the new active folder

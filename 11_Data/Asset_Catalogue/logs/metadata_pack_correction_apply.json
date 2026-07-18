@@ -1,0 +1,13 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0001.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0001",
+    "valid": true,
+    "errors": [],
+    "actions": [
+      "Updated markdown: 11_Data/Asset_Catalogue/source/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.md",
+      "Updated docx: 13_Publications/DOCX/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.docx",
+      "Updated pdf: 13_Publications/PDF/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.pdf"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-OVR-0001.yaml",
+    "asset_id": "PF-UAE-MKT-OVR-0001",
+    "valid": true,
+    "errors": [],
+    "actions": [
+      "Updated markdown: 03_UAE/01_Country_Intelligence/Market_Overview/source/PF-UAE-MKT-OVR-0001.md",
+      "Updated docx: 13_Publications/DOCX/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.docx",
+      "Updated pdf: 13_Publications/PDF/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.pdf"
+    ]
+  }
+]

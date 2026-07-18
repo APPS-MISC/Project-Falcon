@@ -1,0 +1,29 @@
+Project Falcon UAE OVR Controlled Correction Package - QA
+
+OVR DOCX pages: 19
+Metadata Pack DOCX pages: 14
+OVR PDF pages: 19
+Metadata Pack PDF pages: 14
+
+OVR DOCX accessibility: zero findings
+Metadata Pack DOCX accessibility: zero findings
+
+OVR PDF preflight:
+PDF: /mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/13_Publications/PDF/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.pdf
+Pages: 19
+Encrypted: False
+Openable (PyMuPDF): True
+Likely scanned: False
+XFA present: False
+
+Metadata Pack PDF preflight:
+PDF: /mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/13_Publications/PDF/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.pdf
+Pages: 14
+Encrypted: False
+Openable (PyMuPDF): True
+Likely scanned: False
+XFA present: False
+
+Sidecars validated: PF-UAE-MKT-OVR-0001, PF-GLB-PLN-MOB-0001, PF-GLB-EA-DAT-0001, PF-GLB-EA-DAT-0002
+Migration utility: dry-run and apply modes tested against a representative repository.
+Asset catalogue: 10 controlled assets; no obsolete GEN identifiers; no formula errors in inspected ranges.

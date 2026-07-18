@@ -1,7 +1,7 @@
 ---
-asset_id: PF-UAE-MKT-GEN-0001
+asset_id: PF-UAE-MKT-OVR-0001
 asset_class: market_intelligence_report
-title: UAE Country Market Baseline
+title: UAE Country and Market Overview
 country_scope:
 - UAE
 domain:
@@ -26,32 +26,41 @@ effective_date: null
 evidence_cutoff: '2026-07-17'
 review_due: null
 language: en-AU
-source_register: PF-UAE-MKT-GEN-0002
+source_register: PF-GLB-REF-SRC-0001
 parent_assets:
 - PF-GLB-PLN-MOB-0001
+- PF-GLB-GOV-MDR-0001
 downstream_assets:
-- PF-UAE-MKT-GEN-0002
+- PF-UAE-MKT-ECO-0001
+- PF-UAE-MKT-CON-0001
+- PF-UAE-MKT-DEM-0001
+- PF-UAE-MKT-GOV-0001
+- PF-UAE-MKT-INV-0001
+- PF-UAE-MKT-OUT-0001
+- PF-UAE-MKT-ENT-0001
 supersedes: []
 keywords:
 - UAE
 - Dubai
 - Abu Dhabi
-- market baseline
+- country overview
+- market overview
+- initial country market baseline
 - Phase 1
 schema_version: PF-META-1.0
 approval_reference: null
 confidence: C3
 file_paths:
-  markdown: 03_UAE/01_Country_Intelligence/Market_Baseline/source/PF-UAE-MKT-GEN-0001.md
-  docx: 13_Publications/DOCX/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.docx
-  pdf: 13_Publications/PDF/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.pdf
-  xlsx: null
+  markdown: 03_UAE/01_Country_Intelligence/Market_Overview/source/PF-UAE-MKT-OVR-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Market_Overview/registers/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Evidence_Register_Issue_0.1.xlsx
   csv: null
-  figures: null
-  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-GEN-0001.yaml
+  figures: 03_UAE/01_Country_Intelligence/Market_Overview/figures
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-OVR-0001.yaml
 ---
 
-# PF-UAE-MKT-GEN-0001 - UAE Country Market Baseline
+# PF-UAE-MKT-OVR-0001 - UAE Country and Market Overview
 
 **Issue 0.1 - Initial Country Market Baseline**  
 **Status:** For Stakeholder Review  

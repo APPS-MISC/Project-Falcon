@@ -26,7 +26,7 @@ parent_assets:
 - PF-GLB-EA-PWBS-0001
 - PF-GLB-GOV-MDR-0002
 downstream_assets:
-- PF-UAE-MKT-GEN-0001
+- PF-UAE-MKT-OVR-0001
 supersedes: []
 keywords:
 - Phase 1

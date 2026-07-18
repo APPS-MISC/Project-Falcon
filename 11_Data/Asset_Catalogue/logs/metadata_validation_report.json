@@ -63,15 +63,8 @@
     "actions": []
   },
   {
-    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0001.yaml",
-    "asset_id": "PF-UAE-MKT-GEN-0001",
-    "valid": true,
-    "errors": [],
-    "actions": []
-  },
-  {
-    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0002.yaml",
-    "asset_id": "PF-UAE-MKT-GEN-0002",
+    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-OVR-0001.yaml",
+    "asset_id": "PF-UAE-MKT-OVR-0001",
     "valid": true,
     "errors": [],
     "actions": []

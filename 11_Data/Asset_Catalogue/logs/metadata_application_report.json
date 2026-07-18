@@ -105,23 +105,14 @@
     ]
   },
   {
-    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0001.yaml",
-    "asset_id": "PF-UAE-MKT-GEN-0001",
+    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-OVR-0001.yaml",
+    "asset_id": "PF-UAE-MKT-OVR-0001",
     "valid": true,
     "errors": [],
     "actions": [
-      "Updated markdown: 03_UAE/01_Country_Intelligence/Market_Baseline/source/PF-UAE-MKT-GEN-0001.md",
-      "Updated docx: 13_Publications/DOCX/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.docx",
-      "Updated pdf: 13_Publications/PDF/PF-UAE-MKT-GEN-0001_UAE_Country_Market_Baseline_Issue_0.1.pdf",
-      "Updated manifest: C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\manifest\\project_falcon_asset_manifest.csv"
-    ]
-  },
-  {
-    "metadata_file": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0002.yaml",
-    "asset_id": "PF-UAE-MKT-GEN-0002",
-    "valid": true,
-    "errors": [],
-    "actions": [
+      "Updated markdown: 03_UAE/01_Country_Intelligence/Market_Overview/source/PF-UAE-MKT-OVR-0001.md",
+      "Updated docx: 13_Publications/DOCX/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.docx",
+      "Updated pdf: 13_Publications/PDF/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.pdf",
       "Updated manifest: C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\manifest\\project_falcon_asset_manifest.csv"
     ]
   }

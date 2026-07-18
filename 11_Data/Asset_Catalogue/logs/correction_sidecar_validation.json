@@ -1,0 +1,30 @@
+[
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0001.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-GLB-EA-DAT-0002.yaml",
+    "asset_id": "PF-GLB-EA-DAT-0002",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-GLB-PLN-MOB-0001.yaml",
+    "asset_id": "PF-GLB-PLN-MOB-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  },
+  {
+    "metadata_file": "/mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-OVR-0001.yaml",
+    "asset_id": "PF-UAE-MKT-OVR-0001",
+    "valid": true,
+    "errors": [],
+    "actions": []
+  }
+]

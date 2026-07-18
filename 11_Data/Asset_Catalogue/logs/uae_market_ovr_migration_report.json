@@ -1,0 +1,42 @@
+{
+  "mode": "apply",
+  "repo_root": "C:\\Users\\EHaykal\\Documents\\Project Falcon",
+  "replacement_asset": "PF-UAE-MKT-OVR-0001",
+  "obsolete_assets": [
+    "PF-UAE-MKT-GEN-0001",
+    "PF-UAE-MKT-GEN-0002"
+  ],
+  "obsolete_files_found": [
+    "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\examples\\PF-UAE-MKT-GEN-0001.example.yaml",
+    "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0001.yaml",
+    "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0002.yaml"
+  ],
+  "files_archived": [
+    {
+      "from": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\examples\\PF-UAE-MKT-GEN-0001.example.yaml",
+      "to": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\99_Archive\\Superseded_UAE_Market_Baseline_GEN\\20260718-134906\\11_Data\\Asset_Catalogue\\examples\\PF-UAE-MKT-GEN-0001.example.yaml"
+    },
+    {
+      "from": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0001.yaml",
+      "to": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\99_Archive\\Superseded_UAE_Market_Baseline_GEN\\20260718-134906\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0001.yaml"
+    },
+    {
+      "from": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0002.yaml",
+      "to": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\99_Archive\\Superseded_UAE_Market_Baseline_GEN\\20260718-134906\\11_Data\\Asset_Catalogue\\sidecars\\PF-UAE-MKT-GEN-0002.yaml"
+    }
+  ],
+  "archive_root": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\99_Archive\\Superseded_UAE_Market_Baseline_GEN\\20260718-134906",
+  "manifest": {
+    "manifest": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\manifest\\project_falcon_asset_manifest.csv",
+    "exists": true,
+    "removed_rows": [
+      "PF-UAE-MKT-GEN-0001",
+      "PF-UAE-MKT-GEN-0002"
+    ],
+    "updated_references": 1,
+    "new_asset_present": true,
+    "row_count_after": 10,
+    "backup": "C:\\Users\\EHaykal\\Documents\\Project Falcon\\11_Data\\Asset_Catalogue\\manifest\\project_falcon_asset_manifest.csv.pre_ovr_migration.bak"
+  },
+  "next_step": "Run full metadata validation, then apply metadata to synchronise front matter, file properties and checksums."
+}
