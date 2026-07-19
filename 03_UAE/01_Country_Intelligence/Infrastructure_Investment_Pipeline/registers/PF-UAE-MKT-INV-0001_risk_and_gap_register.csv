@@ -1,0 +1,9 @@
+﻿risk_id,risk,likelihood,impact,rating,control,owner
+R-INV-01,Programme headline double-counted with component packages,High,High,Severe,Use overlap_group and include_value; disclose unique-value basis.,Market Intelligence Lead
+R-INV-02,Announced investment treated as addressable revenue,High,High,Severe,"Keep capex, open procurement and addressable service value as separate fields.",Commercial Lead
+R-INV-03,Project stage becomes stale,High,High,Severe,Revalidate top-tier items monthly and before any external use.,Opportunity Owner
+R-INV-04,Awarded project mistaken for open prime opportunity,Medium,High,High,Mark stage and access route; pursue only verified downstream or future packages.,Bid Lead
+R-INV-05,Owner and procuring entity conflated,Medium,High,High,Create owner-authority-procurement cards before qualification.,Market Intelligence Lead
+R-INV-06,Public source omits package or supplier requirements,High,Medium,High,Obtain live tender/prequalification evidence from official channels.,Commercial Lead
+R-INV-07,Capacity metric compared as capital value,Medium,Medium,Medium,"Keep AED, MW, MIGD, RT, km and completion metrics in separate typed fields.",Data Steward
+R-INV-08,Priority score creates false precision,Medium,Medium,Medium,Treat score as a screening aid; preserve evidence and judgement fields.,Programme Sponsor

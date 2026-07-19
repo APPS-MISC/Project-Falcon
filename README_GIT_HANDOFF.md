@@ -1,17 +1,17 @@
-# PF-UAE-MKT-GOV-0001 repository handoff
+# PF-UAE-MKT-INV-0001 repository handoff
 
-Extract this ZIP into the root of the local Project Falcon repository. The numbered folders are already aligned to the repository structure.
+Extract this ZIP into the root of the local Project Falcon repository. The numbered folders are aligned to the repository structure.
 
 Recommended local workflow:
 
 ```powershell
 git fetch origin
-git switch -c deliverable/PF-UAE-MKT-GOV-0001 origin/main
+git switch -c deliverable/PF-UAE-MKT-INV-0001 origin/main
 git add 03_UAE 11_Data 13_Publications 14_Miscellaneous_Data README_GIT_HANDOFF.md
 git status --short
 git lfs status
-git commit -m "feat(uae): add government and institutional structure baseline"
-git push -u origin deliverable/PF-UAE-MKT-GOV-0001
+git commit -m "feat(uae): add infrastructure investment pipeline baseline"
+git push -u origin deliverable/PF-UAE-MKT-INV-0001
 ```
 
-Git LFS should capture the DOCX, PDF and XLSX files under the repository's existing `.gitattributes` rules. Review `git lfs status` before pushing.
+Git LFS should capture DOCX, PDF and XLSX files. Review `git lfs status` before pushing. Create a pull request to `main`, review and merge it, then update the local `main` branch.
