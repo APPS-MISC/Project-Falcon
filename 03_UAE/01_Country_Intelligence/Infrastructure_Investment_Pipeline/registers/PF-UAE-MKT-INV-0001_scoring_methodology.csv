@@ -1,0 +1,6 @@
+﻿criterion,weight,definition,scale
+strategic_fit,25%,Fit with Project Falcon priority sectors and establishment thesis,1=weak; 5=direct
+timing_accessibility,20%,Plausible access to a live or upcoming decision / package window,1=closed/remote; 5=near-term accessible
+engineering_relevance,25%,"Depth and breadth of engineering, PM, design, asset and delivery interfaces",1=limited; 5=high
+procurement_clarity,20%,"Clarity of owner, delivery model and procurement path",1=unclear; 5=explicit
+evidence_confidence,10%,"Authority, recency and specificity of evidence",1=weak; 5=current official

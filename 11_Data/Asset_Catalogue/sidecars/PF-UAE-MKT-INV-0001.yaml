@@ -1,0 +1,34 @@
+asset_id: PF-UAE-MKT-INV-0001
+schema_version: PF-META-1.0
+asset_class: market_intelligence_report
+title: UAE Infrastructure Investment Pipeline
+country_scope: [UAE]
+domain: [MKT, DAT]
+sector_scope: [GENERAL, CMR, INF, AP, RLT, DC, DCL, HC, IND]
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: 2026-07-19
+evidence_cutoff: 2026-07-19
+confidence: C3
+parent_assets:
+  - PF-GLB-PLN-MOB-0001
+  - PF-UAE-MKT-OVR-0001
+  - PF-UAE-MKT-ECO-0001
+  - PF-UAE-MKT-CON-0001
+  - PF-UAE-MKT-DEM-0001
+  - PF-UAE-MKT-GOV-0001
+downstream_assets:
+  - PF-UAE-MKT-OUT-0001
+  - PF-UAE-MKT-ENT-0001
+paths:
+  markdown: 03_UAE/01_Country_Intelligence/Infrastructure_Investment_Pipeline/source/PF-UAE-MKT-INV-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-INV-0001_UAE_Infrastructure_Investment_Pipeline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-INV-0001_UAE_Infrastructure_Investment_Pipeline_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Infrastructure_Investment_Pipeline/registers/PF-UAE-MKT-INV-0001_UAE_Infrastructure_Investment_Pipeline_Evidence_Register_Issue_0.1.xlsx
+control_note: >-
+  Screening and establishment-planning baseline only. Announced capital is not addressable revenue,
+  project availability or a tender invitation. Revalidate with the owner and procurement channel.

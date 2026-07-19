@@ -1,0 +1,9 @@
+﻿claim_id,claim,evidence,strength,use
+CLM-INV-001,"The controlled pipeline is an evidence-qualified research queue, not a revenue forecast or tender register.",S01|S03|S06|S08,High,Decision boundary
+CLM-INV-002,Near-term pursuit effort should concentrate on opportunities with visible pre-award or package-opening windows.,S01|S04|S08|S17|S25,Medium-High,Prioritisation
+CLM-INV-003,The largest disclosed values are programme-level and contain package overlap; they must not be added without de-duplication.,S01|S03|S04|S06|S07,High,Portfolio controls
+CLM-INV-004,"Airport, water, data-centre, district-cooling and social-infrastructure programmes create cross-sector engineering interfaces.",S04|S11|S13|S16|S20|S22,High,Capability mapping
+CLM-INV-005,Abu Dhabi's 2026-27 PPP launch is the strongest explicit programme-level market-entry signal in the current evidence cut.,S01|S02,High,Engagement sequencing
+CLM-INV-006,Awarded projects can support downstream specialist work and relationship intelligence but should not be treated as open prime contracts.,S05|S07|S09|S14|S23,High,Opportunity discipline
+CLM-INV-007,Data-centre and district-cooling announcements require early owner/developer engagement because detailed package structures are not yet public.,S15|S16|S17|S22|S25|S26,Medium-High,Relationship development
+CLM-INV-008,"Northern-emirate opportunities require their own owner, authority and procurement validation rather than copied Dubai/Abu Dhabi assumptions.",S12,High,Geographic control
