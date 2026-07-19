@@ -1,0 +1,10 @@
+﻿theme_code,theme,records,tier_a,unique_disclosed_aed_m,enterprise_fit,engineering_depth,access_readiness,evidence_confidence,synthesis_score,decision,representative_records
+INF,Resilient infrastructure and utilities,7,4,135593.0,5,5,4,5,95,Proceed to owner/package validation,PFINV-UAE-0005 | PFINV-UAE-0006 | PFINV-UAE-0007 | PFINV-UAE-0010
+DCL,District cooling and thermal infrastructure,3,3,1500.0,5,5,4,5,95,Proceed as focused near-term beachhead,PFINV-UAE-0021 | PFINV-UAE-0024 | PFINV-UAE-0025
+GENERAL,Multi-sector PPP portfolio,1,1,55000.0,5,5,4,5,95,Proceed to project-level decomposition,PFINV-UAE-0001
+AP,Aviation systems and airport expansion,2,2,128000.0,5,5,4,4,91,Proceed with package and qualification mapping,PFINV-UAE-0002 | PFINV-UAE-0003
+DC,AI-ready data centres and digital infrastructure,3,1,2000.0,5,5,3,4,86,"Proceed conditionally; validate power, cooling and delivery partners",PFINV-UAE-0014 | PFINV-UAE-0015 | PFINV-UAE-0016
+IND,"Ports, terminals and industrial logistics",2,1,4320.0,5,5,3,4,86,Proceed conditionally; map specialist partners and HSE credentials,PFINV-UAE-0017 | PFINV-UAE-0018
+HC,Specialist healthcare and commissioning,2,0,1300.0,4,5,3,3,76,Validate selectively; pursue only specialist-fit packages,PFINV-UAE-0019 | PFINV-UAE-0020
+RLT,Rail and mobility systems,2,1,20500.0,4,5,2,3,71,Monitor targeted downstream and assurance packages,PFINV-UAE-0004 | PFINV-UAE-0009
+CMR,Urban development and enabling infrastructure,3,0,6727.0,3,4,2,3,60,Monitor; avoid awarded prime scope,PFINV-UAE-0008 | PFINV-UAE-0022 | PFINV-UAE-0023

@@ -1,0 +1,10 @@
+asset_id: PF-UAE-MKT-OUT-0001
+title: UAE Market Outlook and Opportunity Synthesis
+issue: 0.1
+status: stakeholder_review
+classification: internal_strategic
+country_scope: UAE
+work_package_id: WP-P1-WS03-001
+parent_assets: ["PF-UAE-MKT-INV-0001"]
+downstream_assets: ["PF-UAE-MKT-ENT-0001"]
+evidence_cutoff: 2026-07-19
