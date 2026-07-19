@@ -1,0 +1,7 @@
+﻿risk_id,risk,likelihood,impact,rating,control,owner
+R-GOV-01,Wrong authority or plot jurisdiction assumed,High,High,Severe,No opportunity advances without an authority-owner-jurisdiction card,Market Intelligence Lead
+R-GOV-02,Strategy headline treated as funded pipeline,High,High,Severe,"Require named owner, budget signal, procurement route, stage and timing",Commercial Lead
+R-GOV-03,Federal and emirate procurement regimes conflated,Medium,High,High,Classify sovereign level and governing procurement framework,Legal / Commercial Lead
+R-GOV-04,Licensing or classification inferred from secondary material,Medium,High,High,Obtain live authority and legal confirmation before bid or establishment,Legal Lead
+R-GOV-05,PPP pipeline overstates near-term addressable work,High,Medium,High,Convert announcements into project-level qualification cards,PPP / Investment Lead
+R-GOV-06,Northern-emirate route copied from Dubai or Abu Dhabi,Medium,Medium,Medium,Build emirate-specific authority map before pursuit,Market Intelligence Lead

@@ -1,0 +1,9 @@
+﻿claim_id,claim,evidence,strength,use
+CLM-GOV-001,"The UAE must be approached as linked federal and emirate markets, not one approval market.",S01|S02,High,Market segmentation and governance model
+CLM-GOV-002,Federal procurement and federal PPPs have distinct statutory and platform pathways.,S03|S04|S05,High,Federal opportunity qualification
+CLM-GOV-003,"In Dubai, the competent building authority depends on plot jurisdiction.",S12|S13,High,Bid/no-bid and design mobilisation
+CLM-GOV-004,"Dubai technical approvals are distributed among municipal, zone, transport, utility and safety bodies.",S12|S13|S16|S17|S18,High,Approval pathway planning
+CLM-GOV-005,"Abu Dhabi separates strategic, municipal, portfolio-governance and PPP functions.",S19|S20|S21|S23,High,Client and authority mapping
+CLM-GOV-006,"The AED55bn Abu Dhabi PPP pipeline is a research queue, not a revenue forecast.",S24,High,Pipeline discipline
+CLM-GOV-007,"Strategic plans must be translated through owner, budget, project, procurement and timing checks.",S06|S07|S08|S10|S11,Medium-High,Opportunity qualification
+CLM-GOV-008,Northern-emirate authority routes require separate validation.,S02|S26,High,Geographic expansion controls
