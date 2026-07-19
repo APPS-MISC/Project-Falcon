@@ -1,0 +1,21 @@
+sequence,workstream,asset_id,title,geography,status,gate_or_phase,dependency,next_action
+10,Foundation,PF-GLB-GOV-MDR-0001,Master Document Register and Programme Governance Manual,Global,approved,F0,,Maintain
+20,Foundation,PF-GLB-EA-EOM-0001,Enterprise Ontology Manual,Global,approved,F0,PF-GLB-GOV-MDR-0001,Maintain
+30,Foundation,PF-GLB-EA-EKAM-0001,Enterprise Knowledge Architecture Manual,Global,approved,F0,PF-GLB-EA-EOM-0001,Maintain
+40,Foundation,PF-GLB-EA-EDSM-0001,Enterprise Data Schema Manual,Global,approved,F0,PF-GLB-EA-EKAM-0001,Maintain
+50,Foundation,PF-GLB-EA-PWBS-0001,Programme Work Breakdown Structure,Global,approved,F0,PF-GLB-EA-EDSM-0001,Maintain
+60,Foundation,PF-GLB-GOV-MDR-0002,Gate F0 Foundation Closure Package,Global,approved,F0,Foundation assets,F0 closed
+70,Mobilisation,PF-GLB-PLN-MOB-0001,Phase 1 Mobilisation and Intelligence Register,Global,published,P1,PF-GLB-GOV-MDR-0002,Maintain
+80,Data controls,PF-GLB-EA-DAT-0001,Metadata Implementation Pack,Global,stakeholder_review,P1,Foundation schemas,Complete review
+90,Data controls,PF-GLB-EA-DAT-0002,Controlled Metadata Catalogue,Global,published,P1,PF-GLB-EA-DAT-0001,Maintain
+100,UAE country intelligence,PF-UAE-MKT-OVR-0001,UAE Country and Market Overview,UAE,stakeholder_review,P1,Phase 1 mobilisation,Complete review
+110,UAE country intelligence,PF-UAE-MKT-ECO-0001,UAE Economy and Investment Outlook,UAE,stakeholder_review,P1,PF-UAE-MKT-OVR-0001,Complete review
+120,UAE country intelligence,PF-UAE-MKT-CON-0001,UAE Construction Market,UAE,stakeholder_review,P1,PF-UAE-MKT-OVR-0001,Complete review
+130,UAE country intelligence,PF-UAE-MKT-DEM-0001,UAE Demographics and Workforce Context,UAE,stakeholder_review,P1,PF-UAE-MKT-OVR-0001,Complete review
+140,UAE country intelligence,PF-UAE-MKT-GOV-0001,UAE Government and Institutional Structure,UAE,stakeholder_review,P1,PF-UAE-MKT-OVR-0001,Complete review
+150,UAE opportunity intelligence,PF-UAE-MKT-INV-0001,Infrastructure Investment Pipeline,UAE,next,P1,UAE evidence baseline,Prepare next
+160,UAE opportunity intelligence,PF-UAE-MKT-OUT-0001,Market Outlook and Opportunity Synthesis,UAE,planned,P1,PF-UAE-MKT-INV-0001,Await dependency
+170,UAE market entry,PF-UAE-MKT-ENT-0001,Market Entry and Relationship Package,UAE,planned,P1,PF-UAE-MKT-OUT-0001,Await dependency
+180,Gate readiness,,UAE Market Evidence Ready,UAE,future,M1,UAE controlled package,Validate for Gate M1
+190,KSA country intelligence,,KSA evidence package,KSA,deferred,Post-M1,UAE Gate M1 readiness,Do not activate before UAE review
+
