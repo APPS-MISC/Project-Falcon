@@ -1,0 +1,8 @@
+duplicate_group_id,canonical_source_id,member_source_ids,disposition
+PFDUPE-001,PFSRC-UAE-000001,PFSRC-UAE-000001,Canonical retained
+PFDUPE-002,PFSRC-UAE-000002,PFSRC-UAE-000002,Canonical retained
+PFDUPE-003,PFSRC-UAE-000003,PFSRC-UAE-000003,Canonical retained
+PFDUPE-004,PFSRC-UAE-000025,PFSRC-UAE-000025,Canonical retained
+PFDUPE-005,PFSRC-UAE-000027,PFSRC-UAE-000027,Canonical retained
+PFDUPE-006,PFSRC-UAE-000028,PFSRC-UAE-000028,Canonical retained
+PFDUPE-007,PFSRC-UAE-000036,PFSRC-UAE-000036,Canonical retained

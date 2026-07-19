@@ -1,0 +1,644 @@
+{
+  "asset_id": "PF-UAE-MKT-GOV-0001",
+  "issue": "0.1",
+  "evidence_cutoff": "2026-07-18",
+  "sources": [
+    {
+      "local_source_id": "S01",
+      "source_id": "PFSRC-UAE-000042",
+      "title": "Political system and government",
+      "publisher": "Official UAE Government Portal",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government",
+      "purpose": "Federal constitutional structure, federal institutions and distribution of authority.",
+      "claim": "The UAE combines federal institutions with substantial emirate-level authority."
+    },
+    {
+      "local_source_id": "S02",
+      "source_id": "PFSRC-UAE-000065",
+      "title": "The local governments of the seven emirates",
+      "publisher": "Official UAE Government Portal",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://u.ae/en/about-the-uae/the-uae-government/the-local-governments-of-the-seven-emirates",
+      "purpose": "Emirate-level government structure and local competences.",
+      "claim": "Each emirate has its own local government and administrative arrangements."
+    },
+    {
+      "local_source_id": "S03",
+      "source_id": "PFSRC-UAE-000066",
+      "title": "Federal Decree-Law No. 11 of 2023 Concerning Federal Government Procurement",
+      "publisher": "UAE Legislation",
+      "publication_date": "2023",
+      "source_tier": "S1",
+      "canonical_url": "https://uaelegislation.gov.ae/en/legislations/2165",
+      "purpose": "Federal procurement scope, principles and institutional responsibilities.",
+      "claim": "Federal procurement has a distinct statutory framework effective from 1 December 2023."
+    },
+    {
+      "local_source_id": "S04",
+      "source_id": "PFSRC-UAE-000067",
+      "title": "Federal Law No. 12 of 2023 Regulating Partnerships between the Federal Public and Private Sectors",
+      "publisher": "UAE Legislation",
+      "publication_date": "2023",
+      "source_tier": "S1",
+      "canonical_url": "https://uaelegislation.gov.ae/en/legislations/2189/download",
+      "purpose": "Federal PPP governance, roles, approvals and project-cycle controls.",
+      "claim": "Federal PPPs operate under a federal framework distinct from emirate PPP regimes."
+    },
+    {
+      "local_source_id": "S05",
+      "source_id": "PFSRC-UAE-000068",
+      "title": "Digital Procurement Platform",
+      "publisher": "UAE Ministry of Finance",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://mof.gov.ae/en/public-finance/government-procurement/digital-procurement-platform/",
+      "purpose": "Federal supplier and procurement-channel interface.",
+      "claim": "The federal Digital Procurement Platform is a principal channel for federal procurement participation."
+    },
+    {
+      "local_source_id": "S06",
+      "source_id": "PFSRC-UAE-000043",
+      "title": "We the UAE 2031 vision",
+      "publisher": "Official UAE Government Portal",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/we-the-uae-2031-vision",
+      "purpose": "National strategic outcomes and cross-government priorities.",
+      "claim": "We the UAE 2031 provides the national strategic frame, not an opportunity register."
+    },
+    {
+      "local_source_id": "S07",
+      "source_id": "PFSRC-UAE-000069",
+      "title": "UAE Net Zero 2050 Strategy",
+      "publisher": "Official UAE Government Portal",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/environment-and-energy/the-uae-net-zero-2050-strategy",
+      "purpose": "National decarbonisation direction and sectoral policy signal.",
+      "claim": "Net Zero 2050 is a demand-shaping policy signal requiring project-level validation."
+    },
+    {
+      "local_source_id": "S08",
+      "source_id": "PFSRC-UAE-000070",
+      "title": "Operation 300bn - UAE Industrial Strategy",
+      "publisher": "Official UAE Government Portal",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/industry-science-and-technology/the-uae-industrial-strategy",
+      "purpose": "National industrial-development objectives and investment direction.",
+      "claim": "Operation 300bn frames industrial growth priorities but does not itself identify procurements."
+    },
+    {
+      "local_source_id": "S09",
+      "source_id": "PFSRC-UAE-000071",
+      "title": "The Executive Council of Dubai",
+      "publisher": "The Executive Council of Dubai",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://tec.gov.ae/en/web/tec/executive-council",
+      "purpose": "Dubai strategic governance and policy-coordination role.",
+      "claim": "Dubai Executive Council is a strategic governance interface rather than the default operational permit counterparty."
+    },
+    {
+      "local_source_id": "S10",
+      "source_id": "PFSRC-UAE-000036",
+      "title": "Dubai Economic Agenda D33",
+      "publisher": "Government of Dubai",
+      "publication_date": "4 Jan 2023",
+      "source_tier": "S1",
+      "canonical_url": "https://www.protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-launches-dubai-economic-agenda-d33-with-total-economic-targets-of-aed-32-trillion-over-next-10-years/",
+      "purpose": "Dubai economic priorities and investment direction.",
+      "claim": "D33 sets Dubai's economic direction; it is not evidence of an addressable project by itself."
+    },
+    {
+      "local_source_id": "S11",
+      "source_id": "PFSRC-UAE-000062",
+      "title": "Dubai 2040 Urban Master Plan",
+      "publisher": "Government of Dubai Media Office",
+      "publication_date": "13 Mar 2021",
+      "source_tier": "S1",
+      "canonical_url": "https://www.mediaoffice.ae/en/news/2021/march/13-03/mohammed-bin-rashid",
+      "purpose": "Long-range Dubai spatial and infrastructure planning context.",
+      "claim": "Dubai 2040 indicates spatial priorities that must be translated into owner and project pipelines."
+    },
+    {
+      "local_source_id": "S12",
+      "source_id": "PFSRC-UAE-000072",
+      "title": "Building permit steps",
+      "publisher": "Dubai Municipality",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dm.gov.ae/municipality-business/building-permit-steps/",
+      "purpose": "Dubai Municipality building-permit process and interfaces.",
+      "claim": "Dubai Municipality is a principal building authority within its jurisdiction."
+    },
+    {
+      "local_source_id": "S13",
+      "source_id": "PFSRC-UAE-000073",
+      "title": "Construction permits and NOCs",
+      "publisher": "Dubai Development Authority",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+      "purpose": "DDA planning, permit and NOC interface.",
+      "claim": "Some Dubai plots sit within DDA jurisdiction, so plot jurisdiction must be identified before permitting."
+    },
+    {
+      "local_source_id": "S14",
+      "source_id": "PFSRC-UAE-000074",
+      "title": "eSupply - Government of Dubai procurement portal",
+      "publisher": "Government of Dubai",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://esupply.dubai.gov.ae/",
+      "purpose": "Dubai Government supplier and tender channel.",
+      "claim": "eSupply is a principal Dubai Government procurement interface, subject to entity-specific requirements."
+    },
+    {
+      "local_source_id": "S15",
+      "source_id": "PFSRC-UAE-000075",
+      "title": "About the Department of Economy and Tourism",
+      "publisher": "Dubai Department of Economy and Tourism",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dubaidet.gov.ae/en/about-det",
+      "purpose": "Dubai business-economy mandate and market-entry interface context.",
+      "claim": "DET is relevant to Dubai's economic and business environment, but technical approvals remain with sector authorities."
+    },
+    {
+      "local_source_id": "S16",
+      "source_id": "PFSRC-UAE-000076",
+      "title": "About Roads and Transport Authority",
+      "publisher": "Dubai Roads and Transport Authority",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.rta.ae/wps/portal/rta/ae/home/about-rta/explore-rta",
+      "purpose": "Dubai transport asset-owner and regulatory interface.",
+      "claim": "RTA is a key owner and approval interface for transport and road-related work."
+    },
+    {
+      "local_source_id": "S17",
+      "source_id": "PFSRC-UAE-000077",
+      "title": "About Dubai Electricity and Water Authority",
+      "publisher": "Dubai Electricity and Water Authority",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dewa.gov.ae/en/about-us/media-publications/about-dewa",
+      "purpose": "Dubai electricity and water utility mandate.",
+      "claim": "DEWA is a utility owner and service/NOC interface for electricity and water."
+    },
+    {
+      "local_source_id": "S18",
+      "source_id": "PFSRC-UAE-000078",
+      "title": "Dubai Civil Defence portal",
+      "publisher": "Dubai Civil Defence",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dcd.gov.ae/portal/",
+      "purpose": "Fire and life-safety authority interface.",
+      "claim": "Civil-defence approval is a distinct technical interface in relevant building pathways."
+    },
+    {
+      "local_source_id": "S19",
+      "source_id": "PFSRC-UAE-000079",
+      "title": "Abu Dhabi Executive Council",
+      "publisher": "Abu Dhabi Media Office",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.mediaoffice.abudhabi/en/topic/abu-dhabi-executive-council/",
+      "purpose": "Abu Dhabi strategic governance and executive decisions.",
+      "claim": "Abu Dhabi Executive Council is a strategic decision interface, not the sole operational project counterparty."
+    },
+    {
+      "local_source_id": "S20",
+      "source_id": "PFSRC-UAE-000080",
+      "title": "Department of Municipalities and Transport",
+      "publisher": "Abu Dhabi Department of Municipalities and Transport",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dmt.gov.ae/en",
+      "purpose": "Abu Dhabi municipal, transport and planning mandate.",
+      "claim": "DMT and the relevant municipality are core planning, permitting and municipal-service interfaces."
+    },
+    {
+      "local_source_id": "S21",
+      "source_id": "PFSRC-UAE-000081",
+      "title": "Establishment of Abu Dhabi Projects and Infrastructure Centre",
+      "publisher": "Abu Dhabi Media Office",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-executive-council-issues-decision-to-establish-abu-dhabi-centre-for-projects-and-infrastructure/",
+      "purpose": "ADPIC mandate and capital-project governance role.",
+      "claim": "ADPIC coordinates and governs Abu Dhabi capital-project and infrastructure delivery at portfolio level."
+    },
+    {
+      "local_source_id": "S22",
+      "source_id": "PFSRC-UAE-000003",
+      "title": "Updated Abu Dhabi capital-project contract models",
+      "publisher": "Abu Dhabi Media Office / ADPIC",
+      "publication_date": "1 Aug 2024",
+      "source_tier": "S1",
+      "canonical_url": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-projects-and-infrastructure-centre-implements-enhanced-construction-contract-models-for-capital-projects-in-the-emirate/",
+      "purpose": "Abu Dhabi contract-model and capital-project delivery governance signal.",
+      "claim": "Abu Dhabi has introduced updated contract models for capital projects, requiring tender-specific review."
+    },
+    {
+      "local_source_id": "S23",
+      "source_id": "PFSRC-UAE-000082",
+      "title": "Public-private partnerships",
+      "publisher": "Abu Dhabi Investment Office",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.investwithabudhabi.com/investment-opportunities/public-private-partnerships",
+      "purpose": "Abu Dhabi PPP programme and ADIO role.",
+      "claim": "ADIO is the Abu Dhabi PPP authority and market interface, while procuring entities retain project roles."
+    },
+    {
+      "local_source_id": "S24",
+      "source_id": "PFSRC-UAE-000001",
+      "title": "AED55 billion Abu Dhabi PPP pipeline",
+      "publisher": "Abu Dhabi Media Office / ADIO / ADPIC",
+      "publication_date": "11 May 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-abu-dhabi-projects-and-infrastructure-centre-launch-aed55bn-public-private-partnership-pipeline/",
+      "purpose": "Abu Dhabi PPP pipeline scale, timing and sector signal.",
+      "claim": "The announced AED55bn pipeline comprises 24 projects over 2026-27 and is a research queue, not booked revenue."
+    },
+    {
+      "local_source_id": "S25",
+      "source_id": "PFSRC-UAE-000083",
+      "title": "Legislative reforms to strengthen Abu Dhabi construction sector",
+      "publisher": "Abu Dhabi Department of Municipalities and Transport",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dmt.gov.ae/en/Media-Centre/News/Announces-Legislative-Reforms-to-Strengthen-Construction-Sector-and-Drive-Investment",
+      "purpose": "Current Abu Dhabi construction regulatory reform signal.",
+      "claim": "Construction-sector rules are changing and require live validation before reliance."
+    },
+    {
+      "local_source_id": "S26",
+      "source_id": "PFSRC-UAE-000084",
+      "title": "Building permit service card",
+      "publisher": "Ras Al Khaimah Municipality",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://sanad.mun.rak.ae/docs/en/services-card-english-temp-49",
+      "purpose": "Example of a northern-emirate municipal permit interface.",
+      "claim": "Northern-emirate pathways must be mapped separately; Dubai or Abu Dhabi procedures cannot be assumed."
+    },
+    {
+      "local_source_id": "S27",
+      "source_id": "PFSRC-UAE-000025",
+      "title": "Dubai Building Code",
+      "publisher": "Dubai Municipality",
+      "publication_date": "Accessed 18 Jul 2026",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dm.gov.ae/municipality-business/planning-and-construction/dubai-building-code-2/",
+      "purpose": "Dubai building-code framework.",
+      "claim": "Dubai technical compliance is governed by a local code framework."
+    },
+    {
+      "local_source_id": "S28",
+      "source_id": "PFSRC-UAE-000027",
+      "title": "Law No. 14 of 2025 regulating engineering consultancy practice",
+      "publisher": "Dubai Municipality",
+      "publication_date": "10 Nov 2025",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dm.gov.ae/documents/law-no-14-of-2025-regulating-engineering-consultancy-practice-in-the-emirate-of-dubai-municipality/",
+      "purpose": "Dubai engineering-consultancy regulatory signal.",
+      "claim": "Engineering-consultancy practice in Dubai is locally regulated and needs current legal verification."
+    },
+    {
+      "local_source_id": "S29",
+      "source_id": "PFSRC-UAE-000028",
+      "title": "Law No. 7 of 2025 regulating contracting activities",
+      "publisher": "Dubai Municipality",
+      "publication_date": "27 Aug 2025",
+      "source_tier": "S1",
+      "canonical_url": "https://www.dm.gov.ae/documents/law-no-7-of-2025-regulating-contracting-activities-in-the-emirate-of-dubai/",
+      "purpose": "Dubai contracting-activity regulatory signal.",
+      "claim": "Contracting activity in Dubai is locally regulated and classification requirements require live confirmation."
+    }
+  ],
+  "institutions": [
+    {
+      "institution_id": "PFINS-UAE-0001",
+      "level": "Federal",
+      "emirate": "UAE",
+      "institution": "Federal Cabinet / Council of Ministers",
+      "role": "Federal policy and executive authority",
+      "market_interface": "Policy and federal programmes",
+      "entry_relevance": "High for federal work; indirect for most local permits",
+      "sources": "S01|S03|S04"
+    },
+    {
+      "institution_id": "PFINS-UAE-0002",
+      "level": "Federal",
+      "emirate": "UAE",
+      "institution": "Ministry of Finance",
+      "role": "Federal procurement and PPP policy",
+      "market_interface": "Digital Procurement Platform; federal PPP framework",
+      "entry_relevance": "Supplier onboarding and framework verification",
+      "sources": "S03|S04|S05"
+    },
+    {
+      "institution_id": "PFINS-UAE-0003",
+      "level": "Emirate",
+      "emirate": "Dubai",
+      "institution": "The Executive Council of Dubai",
+      "role": "Strategic policy coordination and performance oversight",
+      "market_interface": "Policies, strategic programmes, executive decisions",
+      "entry_relevance": "Strategic context; not the default permit counterparty",
+      "sources": "S09|S10|S11"
+    },
+    {
+      "institution_id": "PFINS-UAE-0004",
+      "level": "Emirate",
+      "emirate": "Dubai",
+      "institution": "Dubai Department of Economy and Tourism",
+      "role": "Economic development and business environment",
+      "market_interface": "Business and sector ecosystem",
+      "entry_relevance": "Market-entry context; technical permits sit elsewhere",
+      "sources": "S15"
+    },
+    {
+      "institution_id": "PFINS-UAE-0005",
+      "level": "Municipal / zone",
+      "emirate": "Dubai",
+      "institution": "Dubai Municipality",
+      "role": "Planning, building regulation, permits and municipal services",
+      "market_interface": "Building permit and code pathways",
+      "entry_relevance": "Core authority where plot is within DM jurisdiction",
+      "sources": "S12|S27|S28|S29"
+    },
+    {
+      "institution_id": "PFINS-UAE-0006",
+      "level": "Zone",
+      "emirate": "Dubai",
+      "institution": "Dubai Development Authority",
+      "role": "Planning and construction authority in designated jurisdictions",
+      "market_interface": "Permits and NOCs",
+      "entry_relevance": "Plot-jurisdiction check before design or bid assumptions",
+      "sources": "S13"
+    },
+    {
+      "institution_id": "PFINS-UAE-0007",
+      "level": "Sector / owner",
+      "emirate": "Dubai",
+      "institution": "Roads and Transport Authority",
+      "role": "Transport authority and asset owner",
+      "market_interface": "Transport procurement, approvals and interfaces",
+      "entry_relevance": "Client and technical authority for road/rail work",
+      "sources": "S16"
+    },
+    {
+      "institution_id": "PFINS-UAE-0008",
+      "level": "Utility",
+      "emirate": "Dubai",
+      "institution": "Dubai Electricity and Water Authority",
+      "role": "Electricity and water utility",
+      "market_interface": "Utility connection, NOC and procurement",
+      "entry_relevance": "Design, service and interface constraint",
+      "sources": "S17"
+    },
+    {
+      "institution_id": "PFINS-UAE-0009",
+      "level": "Safety",
+      "emirate": "Dubai",
+      "institution": "Dubai Civil Defence",
+      "role": "Fire and life-safety approval",
+      "market_interface": "Technical review and approvals",
+      "entry_relevance": "Required for relevant building and occupancy pathways",
+      "sources": "S18"
+    },
+    {
+      "institution_id": "PFINS-UAE-0010",
+      "level": "Emirate",
+      "emirate": "Abu Dhabi",
+      "institution": "Abu Dhabi Executive Council",
+      "role": "Strategic governance and executive decisions",
+      "market_interface": "Policy, strategic portfolios and executive approvals",
+      "entry_relevance": "Strategic context; delivery interfaces are distributed",
+      "sources": "S19"
+    },
+    {
+      "institution_id": "PFINS-UAE-0011",
+      "level": "Emirate / municipal",
+      "emirate": "Abu Dhabi",
+      "institution": "Department of Municipalities and Transport",
+      "role": "Planning, municipalities, transport and regulation",
+      "market_interface": "Permits, planning, municipal and transport services",
+      "entry_relevance": "Core planning and approval interface",
+      "sources": "S20|S25"
+    },
+    {
+      "institution_id": "PFINS-UAE-0012",
+      "level": "Portfolio",
+      "emirate": "Abu Dhabi",
+      "institution": "Abu Dhabi Projects and Infrastructure Centre",
+      "role": "Capital project and infrastructure portfolio governance",
+      "market_interface": "Project governance, standards and contract models",
+      "entry_relevance": "Portfolio intelligence and delivery-model context",
+      "sources": "S21|S22|S24"
+    },
+    {
+      "institution_id": "PFINS-UAE-0013",
+      "level": "Investment / PPP",
+      "emirate": "Abu Dhabi",
+      "institution": "Abu Dhabi Investment Office",
+      "role": "Investment attraction and PPP programme authority",
+      "market_interface": "PPP project pipeline and private-sector engagement",
+      "entry_relevance": "PPP qualification and opportunity screening",
+      "sources": "S23|S24"
+    },
+    {
+      "institution_id": "PFINS-UAE-0014",
+      "level": "Municipal",
+      "emirate": "Ras Al Khaimah",
+      "institution": "Ras Al Khaimah Municipality",
+      "role": "Local municipal planning and permitting",
+      "market_interface": "Building permit services",
+      "entry_relevance": "Example of separate northern-emirate pathway",
+      "sources": "S02|S26"
+    }
+  ],
+  "strategies": [
+    {
+      "strategy_id": "PFSTR-UAE-0001",
+      "level": "Federal",
+      "strategy": "We the UAE 2031",
+      "horizon": "2031",
+      "signal": "National prosperity, society, diplomacy and forward ecosystem",
+      "opportunity_translation": "Map policy outcomes to funded owner programmes",
+      "misuse_warning": "Do not count vision targets as pipeline",
+      "sources": "S06"
+    },
+    {
+      "strategy_id": "PFSTR-UAE-0002",
+      "level": "Federal",
+      "strategy": "UAE Net Zero 2050 Strategy",
+      "horizon": "2050",
+      "signal": "Decarbonisation and energy-transition demand",
+      "opportunity_translation": "Find owner, asset, budget, procurement and delivery dates",
+      "misuse_warning": "Policy ambition is not a tender",
+      "sources": "S07"
+    },
+    {
+      "strategy_id": "PFSTR-UAE-0003",
+      "level": "Federal",
+      "strategy": "Operation 300bn",
+      "horizon": "2031",
+      "signal": "Industrial expansion and value-chain development",
+      "opportunity_translation": "Identify industrial zones, sponsors and enabling infrastructure",
+      "misuse_warning": "Economic target is not addressable revenue",
+      "sources": "S08"
+    },
+    {
+      "strategy_id": "PFSTR-UAE-0004",
+      "level": "Dubai",
+      "strategy": "Dubai Economic Agenda D33",
+      "horizon": "2033",
+      "signal": "Economic scale, trade, investment and innovation",
+      "opportunity_translation": "Trace initiatives to implementing entities and budgets",
+      "misuse_warning": "Agenda headline is not project qualification",
+      "sources": "S10"
+    },
+    {
+      "strategy_id": "PFSTR-UAE-0005",
+      "level": "Dubai",
+      "strategy": "Dubai 2040 Urban Master Plan",
+      "horizon": "2040",
+      "signal": "Spatial growth, mobility and liveability",
+      "opportunity_translation": "Locate owner-specific programmes and planning jurisdictions",
+      "misuse_warning": "Master-plan inclusion does not establish timing",
+      "sources": "S11"
+    },
+    {
+      "strategy_id": "PFSTR-UAE-0006",
+      "level": "Abu Dhabi",
+      "strategy": "AED55bn PPP programme",
+      "horizon": "2026-27",
+      "signal": "24 infrastructure and public-service PPP projects",
+      "opportunity_translation": "Create project cards and verify procuring entity, stage and model",
+      "misuse_warning": "Announced total is a research queue, not revenue",
+      "sources": "S23|S24"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-GOV-001",
+      "claim": "The UAE must be approached as linked federal and emirate markets, not one approval market.",
+      "evidence": "S01|S02",
+      "strength": "High",
+      "use": "Market segmentation and governance model"
+    },
+    {
+      "claim_id": "CLM-GOV-002",
+      "claim": "Federal procurement and federal PPPs have distinct statutory and platform pathways.",
+      "evidence": "S03|S04|S05",
+      "strength": "High",
+      "use": "Federal opportunity qualification"
+    },
+    {
+      "claim_id": "CLM-GOV-003",
+      "claim": "In Dubai, the competent building authority depends on plot jurisdiction.",
+      "evidence": "S12|S13",
+      "strength": "High",
+      "use": "Bid/no-bid and design mobilisation"
+    },
+    {
+      "claim_id": "CLM-GOV-004",
+      "claim": "Dubai technical approvals are distributed among municipal, zone, transport, utility and safety bodies.",
+      "evidence": "S12|S13|S16|S17|S18",
+      "strength": "High",
+      "use": "Approval pathway planning"
+    },
+    {
+      "claim_id": "CLM-GOV-005",
+      "claim": "Abu Dhabi separates strategic, municipal, portfolio-governance and PPP functions.",
+      "evidence": "S19|S20|S21|S23",
+      "strength": "High",
+      "use": "Client and authority mapping"
+    },
+    {
+      "claim_id": "CLM-GOV-006",
+      "claim": "The AED55bn Abu Dhabi PPP pipeline is a research queue, not a revenue forecast.",
+      "evidence": "S24",
+      "strength": "High",
+      "use": "Pipeline discipline"
+    },
+    {
+      "claim_id": "CLM-GOV-007",
+      "claim": "Strategic plans must be translated through owner, budget, project, procurement and timing checks.",
+      "evidence": "S06|S07|S08|S10|S11",
+      "strength": "Medium-High",
+      "use": "Opportunity qualification"
+    },
+    {
+      "claim_id": "CLM-GOV-008",
+      "claim": "Northern-emirate authority routes require separate validation.",
+      "evidence": "S02|S26",
+      "strength": "High",
+      "use": "Geographic expansion controls"
+    }
+  ],
+  "risks": [
+    {
+      "risk_id": "R-GOV-01",
+      "risk": "Wrong authority or plot jurisdiction assumed",
+      "likelihood": "High",
+      "impact": "High",
+      "rating": "Severe",
+      "control": "No opportunity advances without an authority-owner-jurisdiction card",
+      "owner": "Market Intelligence Lead"
+    },
+    {
+      "risk_id": "R-GOV-02",
+      "risk": "Strategy headline treated as funded pipeline",
+      "likelihood": "High",
+      "impact": "High",
+      "rating": "Severe",
+      "control": "Require named owner, budget signal, procurement route, stage and timing",
+      "owner": "Commercial Lead"
+    },
+    {
+      "risk_id": "R-GOV-03",
+      "risk": "Federal and emirate procurement regimes conflated",
+      "likelihood": "Medium",
+      "impact": "High",
+      "rating": "High",
+      "control": "Classify sovereign level and governing procurement framework",
+      "owner": "Legal / Commercial Lead"
+    },
+    {
+      "risk_id": "R-GOV-04",
+      "risk": "Licensing or classification inferred from secondary material",
+      "likelihood": "Medium",
+      "impact": "High",
+      "rating": "High",
+      "control": "Obtain live authority and legal confirmation before bid or establishment",
+      "owner": "Legal Lead"
+    },
+    {
+      "risk_id": "R-GOV-05",
+      "risk": "PPP pipeline overstates near-term addressable work",
+      "likelihood": "High",
+      "impact": "Medium",
+      "rating": "High",
+      "control": "Convert announcements into project-level qualification cards",
+      "owner": "PPP / Investment Lead"
+    },
+    {
+      "risk_id": "R-GOV-06",
+      "risk": "Northern-emirate route copied from Dubai or Abu Dhabi",
+      "likelihood": "Medium",
+      "impact": "Medium",
+      "rating": "Medium",
+      "control": "Build emirate-specific authority map before pursuit",
+      "owner": "Market Intelligence Lead"
+    }
+  ]
+}

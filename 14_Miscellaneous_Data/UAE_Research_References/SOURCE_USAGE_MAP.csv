@@ -1,7 +1,9 @@
 ﻿source_id,asset_id,local_source_id,title,canonical_url
+PFSRC-UAE-000001,PF-UAE-MKT-GOV-0001,S24,AED55 billion Abu Dhabi PPP pipeline,https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-abu-dhabi-projects-and-infrastructure-centre-launch-aed55bn-public-private-partnership-pipeline/
 PFSRC-UAE-000001,PF-UAE-MKT-OVR-0001,S08,AED55 billion Abu Dhabi PPP pipeline,https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-abu-dhabi-projects-and-infrastructure-centre-launch-aed55bn-public-private-partnership-pipeline/
 PFSRC-UAE-000002,PF-UAE-MKT-CON-0001,S18,Abu Dhabi Infrastructure Summit 2026,https://www.mediaoffice.abudhabi/en/infrastructure/abu-dhabi-projects-and-infrastructure-centre-launches-2nd-abu-dhabi-infrastructure-summit-to-advance-smart-sustainable-cities/
 PFSRC-UAE-000002,PF-UAE-MKT-OVR-0001,S07,Abu Dhabi Infrastructure Summit 2026,https://www.mediaoffice.abudhabi/en/infrastructure/abu-dhabi-projects-and-infrastructure-centre-launches-2nd-abu-dhabi-infrastructure-summit-to-advance-smart-sustainable-cities/
+PFSRC-UAE-000003,PF-UAE-MKT-GOV-0001,S22,Updated Abu Dhabi capital-project contract models,https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-projects-and-infrastructure-centre-implements-enhanced-construction-contract-models-for-capital-projects-in-the-emirate/
 PFSRC-UAE-000003,PF-UAE-MKT-OVR-0001,S21,Updated Abu Dhabi capital-project contract models,https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-projects-and-infrastructure-centre-implements-enhanced-construction-contract-models-for-capital-projects-in-the-emirate/
 PFSRC-UAE-000004,PF-UAE-MKT-ECO-0001,S04,Domestic Market Operations,https://www.centralbank.ae/en/our-operations/monetary-policy-and-domestic-markets/domestic-market-operations/
 PFSRC-UAE-000005,PF-UAE-MKT-CON-0001,S01,Quarterly Economic Review - June 2026,https://www.centralbank.ae/media/rafjunsc/qer_june_2026.pdf
@@ -29,9 +31,12 @@ PFSRC-UAE-000022,PF-UAE-MKT-CON-0001,S05,"25,000 construction site inspections i
 PFSRC-UAE-000023,PF-UAE-MKT-CON-0001,S12,Buildings Regulation and Permits Agency publications,https://www.dm.gov.ae/municipality-business/buildings-regulation-permits-agency/
 PFSRC-UAE-000024,PF-UAE-MKT-CON-0001,S14,Decree No. 19 of 2025 concerning construction safety,https://www.dm.gov.ae/documents/decree-no-19-of-2025-concerning-safety-in-construction-work-in-the-emirate-of-dubai/
 PFSRC-UAE-000025,PF-UAE-MKT-CON-0001,S11,Dubai Building Code,https://www.dm.gov.ae/municipality-business/planning-and-construction/dubai-building-code-2/
+PFSRC-UAE-000025,PF-UAE-MKT-GOV-0001,S27,Dubai Building Code,https://www.dm.gov.ae/municipality-business/planning-and-construction/dubai-building-code-2/
 PFSRC-UAE-000026,PF-UAE-MKT-CON-0001,S04,Dubai construction permits up 20% in H1 2025,https://www.dm.gov.ae/dubai-construction-permits-up-20-in-h1-2025/
 PFSRC-UAE-000027,PF-UAE-MKT-CON-0001,S15,Law No. 14 of 2025 regulating engineering consultancy practice,https://www.dm.gov.ae/documents/law-no-14-of-2025-regulating-engineering-consultancy-practice-in-the-emirate-of-dubai-municipality/
+PFSRC-UAE-000027,PF-UAE-MKT-GOV-0001,S28,Law No. 14 of 2025 regulating engineering consultancy practice,https://www.dm.gov.ae/documents/law-no-14-of-2025-regulating-engineering-consultancy-practice-in-the-emirate-of-dubai-municipality/
 PFSRC-UAE-000028,PF-UAE-MKT-CON-0001,S13,Law No. 7 of 2025 regulating contracting activities,https://www.dm.gov.ae/documents/law-no-7-of-2025-regulating-contracting-activities-in-the-emirate-of-dubai/
+PFSRC-UAE-000028,PF-UAE-MKT-GOV-0001,S29,Law No. 7 of 2025 regulating contracting activities,https://www.dm.gov.ae/documents/law-no-7-of-2025-regulating-contracting-activities-in-the-emirate-of-dubai/
 PFSRC-UAE-000029,PF-UAE-MKT-CON-0001,S03,Dubai records strong construction performance in Q1 2026,https://mediaoffice.ae/en/news/2026/march/25-03/dubai-records-strong-performance-in-the-construction-sector
 PFSRC-UAE-000030,PF-UAE-MKT-CON-0001,S08,Dubai Government budget cycle 2025-2027,https://www.protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-approves-dubai-government-s-general-budget-cycle-for-2025-2027/
 PFSRC-UAE-000031,PF-UAE-MKT-CON-0001,S10,Award of Dubai Metro Blue Line,https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/announcing-the-awarding-of-dubai-metro-blue-line-project
@@ -39,13 +44,16 @@ PFSRC-UAE-000032,PF-UAE-MKT-ECO-0001,S08,UAE FDI inflows in 2025,https://www.wam
 PFSRC-UAE-000033,PF-UAE-MKT-ECO-0001,S07,UAE FDI inflows in 2024,https://www.wam.ae/en/article/bk9kxbg-uae-cements-its-position-global-destination-for
 PFSRC-UAE-000034,PF-UAE-MKT-OVR-0001,S13,Q1 2025 earnings presentation,https://www.empower.ae/media/hqinjygk/earnings-call-presentation-q1-2025.pdf
 PFSRC-UAE-000035,PF-UAE-MKT-ECO-0001,S10,UAE.Stat national accounts,https://uaestat.fcsc.gov.ae/
+PFSRC-UAE-000036,PF-UAE-MKT-GOV-0001,S10,Dubai Economic Agenda D33,https://www.protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-launches-dubai-economic-agenda-d33-with-total-economic-targets-of-aed-32-trillion-over-next-10-years/
 PFSRC-UAE-000036,PF-UAE-MKT-OVR-0001,S19,Dubai Economic Agenda D33,https://www.protocol.dubai.ae/en/media-listing/news-events/mohammed-bin-rashid-launches-dubai-economic-agenda-d33-with-total-economic-targets-of-aed-32-trillion-over-next-10-years/
 PFSRC-UAE-000037,PF-UAE-MKT-ECO-0001,S06,UAE 2025 Article IV consultation,https://www.imf.org/en/Publications/CR/Issues/2025/12/08/United-Arab-Emirates-2025-Article-IV-Consultation-Press-Release-and-Staff-Report-572438
 PFSRC-UAE-000038,PF-UAE-MKT-ECO-0001,S05,United Arab Emirates country page,https://www.imf.org/en/countries/are
 PFSRC-UAE-000039,PF-UAE-MKT-OVR-0001,S18,Dubai investment and real-estate indicators,https://app.invest.dubai.ae/
 PFSRC-UAE-000040,PF-UAE-MKT-OVR-0001,S14,UAE portfolio overview,https://khaznadatacenters.com/
 PFSRC-UAE-000041,PF-UAE-MKT-CON-0001,S21,Projects in UAE - key trends and opportunities,https://www.meedprojects.com/digital-library/meed-report-projects-in-uae-key-trends-and-opportunities-july-2025/
+PFSRC-UAE-000042,PF-UAE-MKT-GOV-0001,S01,Political system and government,https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government
 PFSRC-UAE-000042,PF-UAE-MKT-OVR-0001,S23,Political system and government,https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government
+PFSRC-UAE-000043,PF-UAE-MKT-GOV-0001,S06,We the UAE 2031 vision,https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/we-the-uae-2031-vision
 PFSRC-UAE-000043,PF-UAE-MKT-OVR-0001,S22,We the UAE 2031 vision,https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/we-the-uae-2031-vision
 PFSRC-UAE-000044,PF-UAE-MKT-CON-0001,S16,Abu Dhabi GDP Q2 2025,https://scad.gov.ae/w/abu-dhabi-gdp-rises-3-8-in-q2-2025-driven-by-6-6-growth-of-non-oil-sectors
 PFSRC-UAE-000045,PF-UAE-MKT-CON-0001,S17,Abu Dhabi GDP Q3 2025,https://scad.gov.ae/w/abu-dhabi-s-gdp-expands-7-7-and-non-oil-economy-grows-7-6-in-q3-202
@@ -69,5 +77,26 @@ PFSRC-UAE-000059,PF-UAE-MKT-DEM-0001,S11,"More than 152,000 Emiratis employed in
 PFSRC-UAE-000060,PF-UAE-MKT-DEM-0001,S12,UAE Labour Market: social security and protecting workers’ entitlements,https://mohre.gov.ae/en/media-center/news/12/2/2026/uae-labour-market-a-pioneering-model-in-social-security-and-protecting-workers-entitlements
 PFSRC-UAE-000061,PF-UAE-MKT-DEM-0001,S13,Occupational Heat Stress Prevention Policy,https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break
 PFSRC-UAE-000062,PF-UAE-MKT-DEM-0001,S14,Dubai 2040 Urban Master Plan,https://www.mediaoffice.ae/en/news/2021/march/13-03/mohammed-bin-rashid
+PFSRC-UAE-000062,PF-UAE-MKT-GOV-0001,S11,Dubai 2040 Urban Master Plan,https://www.mediaoffice.ae/en/news/2021/march/13-03/mohammed-bin-rashid
 PFSRC-UAE-000063,PF-UAE-MKT-DEM-0001,S15,MoHESR updates registration and admissions platform,https://www.mohesr.gov.ae/En/MediaCenter/News/Pages/MoHESR-launches-updates-to-the-registration-and-admissions-platform-.aspx
 PFSRC-UAE-000064,PF-UAE-MKT-DEM-0001,S16,United Arab Emirates country page — migrant worker risks,https://www.hrw.org/middle-east/north-africa/united-arab-emirates
+PFSRC-UAE-000065,PF-UAE-MKT-GOV-0001,S02,The local governments of the seven emirates,https://u.ae/en/about-the-uae/the-uae-government/the-local-governments-of-the-seven-emirates
+PFSRC-UAE-000066,PF-UAE-MKT-GOV-0001,S03,Federal Decree-Law No. 11 of 2023 Concerning Federal Government Procurement,https://uaelegislation.gov.ae/en/legislations/2165
+PFSRC-UAE-000067,PF-UAE-MKT-GOV-0001,S04,Federal Law No. 12 of 2023 Regulating Partnerships between the Federal Public and Private Sectors,https://uaelegislation.gov.ae/en/legislations/2189/download
+PFSRC-UAE-000068,PF-UAE-MKT-GOV-0001,S05,Digital Procurement Platform,https://mof.gov.ae/en/public-finance/government-procurement/digital-procurement-platform/
+PFSRC-UAE-000069,PF-UAE-MKT-GOV-0001,S07,UAE Net Zero 2050 Strategy,https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/environment-and-energy/the-uae-net-zero-2050-strategy
+PFSRC-UAE-000070,PF-UAE-MKT-GOV-0001,S08,Operation 300bn - UAE Industrial Strategy,https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/industry-science-and-technology/the-uae-industrial-strategy
+PFSRC-UAE-000071,PF-UAE-MKT-GOV-0001,S09,The Executive Council of Dubai,https://tec.gov.ae/en/web/tec/executive-council
+PFSRC-UAE-000072,PF-UAE-MKT-GOV-0001,S12,Building permit steps,https://www.dm.gov.ae/municipality-business/building-permit-steps/
+PFSRC-UAE-000073,PF-UAE-MKT-GOV-0001,S13,Construction permits and NOCs,https://dda.gov.ae/en/planning-development/construction/permits-nocs
+PFSRC-UAE-000074,PF-UAE-MKT-GOV-0001,S14,eSupply - Government of Dubai procurement portal,https://esupply.dubai.gov.ae/
+PFSRC-UAE-000075,PF-UAE-MKT-GOV-0001,S15,About the Department of Economy and Tourism,https://www.dubaidet.gov.ae/en/about-det
+PFSRC-UAE-000076,PF-UAE-MKT-GOV-0001,S16,About Roads and Transport Authority,https://www.rta.ae/wps/portal/rta/ae/home/about-rta/explore-rta
+PFSRC-UAE-000077,PF-UAE-MKT-GOV-0001,S17,About Dubai Electricity and Water Authority,https://www.dewa.gov.ae/en/about-us/media-publications/about-dewa
+PFSRC-UAE-000078,PF-UAE-MKT-GOV-0001,S18,Dubai Civil Defence portal,https://www.dcd.gov.ae/portal/
+PFSRC-UAE-000079,PF-UAE-MKT-GOV-0001,S19,Abu Dhabi Executive Council,https://www.mediaoffice.abudhabi/en/topic/abu-dhabi-executive-council/
+PFSRC-UAE-000080,PF-UAE-MKT-GOV-0001,S20,Department of Municipalities and Transport,https://www.dmt.gov.ae/en
+PFSRC-UAE-000081,PF-UAE-MKT-GOV-0001,S21,Establishment of Abu Dhabi Projects and Infrastructure Centre,https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-executive-council-issues-decision-to-establish-abu-dhabi-centre-for-projects-and-infrastructure/
+PFSRC-UAE-000082,PF-UAE-MKT-GOV-0001,S23,Public-private partnerships,https://www.investwithabudhabi.com/investment-opportunities/public-private-partnerships
+PFSRC-UAE-000083,PF-UAE-MKT-GOV-0001,S25,Legislative reforms to strengthen Abu Dhabi construction sector,https://www.dmt.gov.ae/en/Media-Centre/News/Announces-Legislative-Reforms-to-Strengthen-Construction-Sector-and-Drive-Investment
+PFSRC-UAE-000084,PF-UAE-MKT-GOV-0001,S26,Building permit service card,https://sanad.mun.rak.ae/docs/en/services-card-english-temp-49

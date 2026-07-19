@@ -1,0 +1,7 @@
+﻿strategy_id,level,strategy,horizon,signal,opportunity_translation,misuse_warning,sources
+PFSTR-UAE-0001,Federal,We the UAE 2031,2031,"National prosperity, society, diplomacy and forward ecosystem",Map policy outcomes to funded owner programmes,Do not count vision targets as pipeline,S06
+PFSTR-UAE-0002,Federal,UAE Net Zero 2050 Strategy,2050,Decarbonisation and energy-transition demand,"Find owner, asset, budget, procurement and delivery dates",Policy ambition is not a tender,S07
+PFSTR-UAE-0003,Federal,Operation 300bn,2031,Industrial expansion and value-chain development,"Identify industrial zones, sponsors and enabling infrastructure",Economic target is not addressable revenue,S08
+PFSTR-UAE-0004,Dubai,Dubai Economic Agenda D33,2033,"Economic scale, trade, investment and innovation",Trace initiatives to implementing entities and budgets,Agenda headline is not project qualification,S10
+PFSTR-UAE-0005,Dubai,Dubai 2040 Urban Master Plan,2040,"Spatial growth, mobility and liveability",Locate owner-specific programmes and planning jurisdictions,Master-plan inclusion does not establish timing,S11
+PFSTR-UAE-0006,Abu Dhabi,AED55bn PPP programme,2026-27,24 infrastructure and public-service PPP projects,"Create project cards and verify procuring entity, stage and model","Announced total is a research queue, not revenue",S23|S24

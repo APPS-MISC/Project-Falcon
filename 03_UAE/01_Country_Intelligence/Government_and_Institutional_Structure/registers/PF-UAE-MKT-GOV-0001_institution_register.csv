@@ -1,0 +1,15 @@
+﻿institution_id,level,emirate,institution,role,market_interface,entry_relevance,sources
+PFINS-UAE-0001,Federal,UAE,Federal Cabinet / Council of Ministers,Federal policy and executive authority,Policy and federal programmes,High for federal work; indirect for most local permits,S01|S03|S04
+PFINS-UAE-0002,Federal,UAE,Ministry of Finance,Federal procurement and PPP policy,Digital Procurement Platform; federal PPP framework,Supplier onboarding and framework verification,S03|S04|S05
+PFINS-UAE-0003,Emirate,Dubai,The Executive Council of Dubai,Strategic policy coordination and performance oversight,"Policies, strategic programmes, executive decisions",Strategic context; not the default permit counterparty,S09|S10|S11
+PFINS-UAE-0004,Emirate,Dubai,Dubai Department of Economy and Tourism,Economic development and business environment,Business and sector ecosystem,Market-entry context; technical permits sit elsewhere,S15
+PFINS-UAE-0005,Municipal / zone,Dubai,Dubai Municipality,"Planning, building regulation, permits and municipal services",Building permit and code pathways,Core authority where plot is within DM jurisdiction,S12|S27|S28|S29
+PFINS-UAE-0006,Zone,Dubai,Dubai Development Authority,Planning and construction authority in designated jurisdictions,Permits and NOCs,Plot-jurisdiction check before design or bid assumptions,S13
+PFINS-UAE-0007,Sector / owner,Dubai,Roads and Transport Authority,Transport authority and asset owner,"Transport procurement, approvals and interfaces",Client and technical authority for road/rail work,S16
+PFINS-UAE-0008,Utility,Dubai,Dubai Electricity and Water Authority,Electricity and water utility,"Utility connection, NOC and procurement","Design, service and interface constraint",S17
+PFINS-UAE-0009,Safety,Dubai,Dubai Civil Defence,Fire and life-safety approval,Technical review and approvals,Required for relevant building and occupancy pathways,S18
+PFINS-UAE-0010,Emirate,Abu Dhabi,Abu Dhabi Executive Council,Strategic governance and executive decisions,"Policy, strategic portfolios and executive approvals",Strategic context; delivery interfaces are distributed,S19
+PFINS-UAE-0011,Emirate / municipal,Abu Dhabi,Department of Municipalities and Transport,"Planning, municipalities, transport and regulation","Permits, planning, municipal and transport services",Core planning and approval interface,S20|S25
+PFINS-UAE-0012,Portfolio,Abu Dhabi,Abu Dhabi Projects and Infrastructure Centre,Capital project and infrastructure portfolio governance,"Project governance, standards and contract models",Portfolio intelligence and delivery-model context,S21|S22|S24
+PFINS-UAE-0013,Investment / PPP,Abu Dhabi,Abu Dhabi Investment Office,Investment attraction and PPP programme authority,PPP project pipeline and private-sector engagement,PPP qualification and opportunity screening,S23|S24
+PFINS-UAE-0014,Municipal,Ras Al Khaimah,Ras Al Khaimah Municipality,Local municipal planning and permitting,Building permit services,Example of separate northern-emirate pathway,S02|S26
