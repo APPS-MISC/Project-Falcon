@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "as_of_date": "2026-07-19",
+  "classification": "Internal strategic programme material",
+  "programme": {
+    "name": "Project Falcon",
+    "purpose": "Create a governed, reusable enterprise market-intelligence and market-entry system.",
+    "foundation_gate": {
+      "id": "F0",
+      "status": "closed"
+    },
+    "active_phase": {
+      "id": "P1",
+      "name": "Country and Sector Evidence",
+      "status": "active",
+      "exit_gate": "M1 — Market Evidence Ready"
+    },
+    "active_geography": "UAE",
+    "deferred_geographies": [
+      {
+        "geography": "KSA",
+        "reason": "Deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks."
+      }
+    ]
+  },
+  "current_work": {
+    "activity": "Repository enablement and stakeholder portal",
+    "next_controlled_asset": {
+      "asset_id": "PF-UAE-MKT-INV-0001",
+      "title": "Infrastructure Investment Pipeline",
+      "status": "next"
+    }
+  },
+  "portfolio_snapshot": {
+    "controlled_assets": 14,
+    "asset_status": {
+      "approved": 6,
+      "published": 2,
+      "stakeholder_review": 6
+    },
+    "metadata_status": {
+      "valid": 4,
+      "sidecar_prepared": 8,
+      "prepared": 2
+    },
+    "evidence_sources": 84,
+    "source_relationships": 101,
+    "derived_figures": 36,
+    "source_preservation": {
+      "archived_originals": 4,
+      "link_and_metadata_only": 80,
+      "sources_with_review_triggers": 61,
+      "sources_without_review_triggers": 23
+    }
+  },
+  "readiness_assessment": {
+    "future_agent_can_continue": true,
+    "assessment": "Operational with controls. The repository contains strong programme context, controlled assets and lineage, but is not yet a complete raw-data archive.",
+    "priority_gaps": [
+      "Archive high-value, volatile and decision-critical original evidence where licensing permits.",
+      "Add review triggers to the remaining source records.",
+      "Complete metadata validation for prepared and sidecar-prepared assets.",
+      "Run the reusable acceptance checklist for every new controlled issue."
+    ]
+  },
+  "canonical_registers": {
+    "asset_manifest": "11_Data/Asset_Catalogue/manifest/project_falcon_asset_manifest.csv",
+    "source_manifest": "14_Miscellaneous_Data/UAE_Research_References/MASTER_SOURCE_MANIFEST.csv",
+    "source_usage_map": "14_Miscellaneous_Data/UAE_Research_References/SOURCE_USAGE_MAP.csv",
+    "figure_index": "14_Miscellaneous_Data/UAE_Research_References/DERIVED_FIGURE_INDEX.csv",
+    "roadmap": "00_Programme_Management/Programme_Control/ROADMAP.csv"
+  }
+}
+
