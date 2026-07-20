@@ -1,0 +1,71 @@
+asset_id: PF-UAE-MKT-ENT-0001
+asset_class: market_intelligence_report
+title: UAE Market Entry and Establishment Environment
+country_scope:
+- UAE
+domain:
+- MKT
+- LEG
+- TAX
+- HR
+- COM
+sector_scope:
+- GENERAL
+- CMR
+- INF
+- AP
+- RLT
+- DC
+- DCL
+- HC
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Entry / Legal Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS04-001
+issue_date: '2026-07-20'
+effective_date: null
+evidence_cutoff: '2026-07-20'
+review_due: '2026-10-20'
+language: en-AU
+source_register: 03_UAE/01_Country_Intelligence/Market_Entry_and_Establishment_Environment/registers/PF-UAE-MKT-ENT-0001_UAE_Market_Entry_and_Establishment_Environment_Register_Issue_0.1.xlsx
+parent_assets:
+- PF-GLB-PLN-MOB-0001
+- PF-UAE-MKT-OVR-0001
+- PF-UAE-MKT-ECO-0001
+- PF-UAE-MKT-CON-0001
+- PF-UAE-MKT-DEM-0001
+- PF-UAE-MKT-GOV-0001
+- PF-UAE-MKT-INV-0001
+- PF-UAE-MKT-OUT-0001
+downstream_assets:
+- PF-UAE-MKT-CLI-0001
+- PF-UAE-REG-AUT-0001
+- PF-UAE-COM-ENV-0001
+- PF-UAE-DC-MKT-0001
+supersedes: []
+keywords:
+- UAE market entry
+- business establishment
+- engineering consultancy licensing
+- Dubai Municipality
+- Abu Dhabi DMT
+- corporate tax
+- Emiratisation
+- procurement
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Market_Entry_and_Establishment_Environment/source/PF-UAE-MKT-ENT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-ENT-0001_UAE_Market_Entry_and_Establishment_Environment_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-ENT-0001_UAE_Market_Entry_and_Establishment_Environment_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Market_Entry_and_Establishment_Environment/registers/PF-UAE-MKT-ENT-0001_UAE_Market_Entry_and_Establishment_Environment_Register_Issue_0.1.xlsx
+  csv: 03_UAE/01_Country_Intelligence/Market_Entry_and_Establishment_Environment/registers/PF-UAE-MKT-ENT-0001_Source_Register_Issue_0.1.csv
+  figures: 03_UAE/01_Country_Intelligence/Market_Entry_and_Establishment_Environment/figures
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-ENT-0001.yaml
+control_notes:
+- Strategic planning intelligence only; final structure requires UAE legal, tax and authority confirmation.
+- Turnkey contracting remains on hold.

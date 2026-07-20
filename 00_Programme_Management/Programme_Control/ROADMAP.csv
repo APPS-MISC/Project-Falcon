@@ -1,4 +1,4 @@
-sequence,workstream,asset_id,title,geography,status,gate_or_phase,dependency,next_action
+﻿sequence,workstream,asset_id,title,geography,status,gate_or_phase,dependency,next_action
 10,Foundation,PF-GLB-GOV-MDR-0001,Master Document Register and Programme Governance Manual,Global,approved,F0,,Maintain
 20,Foundation,PF-GLB-EA-EOM-0001,Enterprise Ontology Manual,Global,approved,F0,PF-GLB-GOV-MDR-0001,Maintain
 30,Foundation,PF-GLB-EA-EKAM-0001,Enterprise Knowledge Architecture Manual,Global,approved,F0,PF-GLB-EA-EOM-0001,Maintain
@@ -15,8 +15,8 @@ sequence,workstream,asset_id,title,geography,status,gate_or_phase,dependency,nex
 140,UAE country intelligence,PF-UAE-MKT-GOV-0001,UAE Government and Institutional Structure,UAE,stakeholder_review,P1,PF-UAE-MKT-OVR-0001,Complete review
 150,UAE opportunity intelligence,PF-UAE-MKT-INV-0001,UAE Infrastructure Investment Pipeline,UAE,stakeholder_review,P1,UAE evidence baseline,Complete review and refresh
 160,UAE opportunity intelligence,PF-UAE-MKT-OUT-0001,UAE Market Outlook and Opportunity Synthesis,UAE,stakeholder_review,P1,PF-UAE-MKT-INV-0001,Complete review
-170,UAE market entry,PF-UAE-MKT-ENT-0001,UAE Market Entry and Establishment Environment,UAE,next,P1,PF-UAE-MKT-OUT-0001,Prepare next controlled asset
-180,UAE clients and projects,PF-UAE-MKT-CLI-0001,UAE Client Developer and Opportunity Register,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
+170,UAE market entry,PF-UAE-MKT-ENT-0001,UAE Market Entry and Establishment Environment,UAE,stakeholder_review,P1,PF-UAE-MKT-OUT-0001,Complete review and authority validation
+180,UAE clients and projects,PF-UAE-MKT-CLI-0001,UAE Client Developer and Opportunity Register,UAE,next,P1,PF-UAE-MKT-ENT-0001,Prepare next controlled asset
 190,UAE regulatory,PF-UAE-REG-AUT-0001,UAE Authority Code and Approval Pathway,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
 200,UAE commercial,PF-UAE-COM-ENV-0001,UAE Commercial Contract and Payment Environment,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
 210,UAE sector intelligence,PF-UAE-DC-MKT-0001,UAE Data Centre Market and Technical Baseline,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
