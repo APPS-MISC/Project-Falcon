@@ -1,10 +1,55 @@
 asset_id: PF-UAE-MKT-OUT-0001
+asset_class: market_intelligence_report
 title: UAE Market Outlook and Opportunity Synthesis
-issue: 0.1
+country_scope:
+- UAE
+domain:
+- MKT
+- DAT
+sector_scope:
+- GENERAL
+- CMR
+- INF
+- AP
+- RLT
+- DC
+- DCL
+- HC
+- IND
+revision: Issue 0.1
 status: stakeholder_review
 classification: internal_strategic
-country_scope: UAE
+owner_role: Market Intelligence Lead
+custodian_role: Enterprise Knowledge Lead
 work_package_id: WP-P1-WS03-001
-parent_assets: ["PF-UAE-MKT-INV-0001"]
-downstream_assets: ["PF-UAE-MKT-ENT-0001"]
-evidence_cutoff: 2026-07-19
+issue_date: '2026-07-19'
+effective_date: null
+evidence_cutoff: '2026-07-19'
+review_due: null
+language: en-AU
+source_register: PF-UAE-MKT-OUT-0001
+parent_assets:
+- PF-UAE-MKT-INV-0001
+downstream_assets:
+- PF-UAE-MKT-ENT-0001
+supersedes: []
+keywords:
+- UAE
+- market outlook
+- opportunity synthesis
+- prioritisation
+- Gate M1
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Market_Outlook_and_Opportunity_Synthesis/source/PF-UAE-MKT-OUT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-OUT-0001_UAE_Market_Outlook_and_Opportunity_Synthesis_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-OUT-0001_UAE_Market_Outlook_and_Opportunity_Synthesis_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Market_Outlook_and_Opportunity_Synthesis/registers/PF-UAE-MKT-OUT-0001_UAE_Market_Outlook_and_Opportunity_Synthesis_Register_Issue_0.1.xlsx
+  csv: 03_UAE/01_Country_Intelligence/Market_Outlook_and_Opportunity_Synthesis/registers/PF-UAE-MKT-OUT-0001_opportunity_decision_register.csv
+  figures: 03_UAE/01_Country_Intelligence/Market_Outlook_and_Opportunity_Synthesis/figures
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-OUT-0001.yaml
+control_note: >-
+  This synthesis prioritises evidence for further validation. It does not authorise pursuit, bidding,
+  legal establishment, capital commitment or treatment of announced capital as addressable revenue.
