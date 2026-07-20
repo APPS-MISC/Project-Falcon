@@ -52,9 +52,9 @@
       "sidecar_prepared": 8,
       "prepared": 2
     },
-    "evidence_sources": 84,
-    "source_relationships": 101,
-    "derived_figures": 36
+    "evidence_sources": 104,
+    "source_relationships": 127,
+    "derived_figures": 42
   },
   "repository_controls": {
     "integration_branch": "main",
