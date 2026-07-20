@@ -32,8 +32,9 @@ keywords:
 - Gate F0
 - foundation closure
 - approval
+- operative decision
 schema_version: PF-META-1.0
-approval_reference: Gate F0
+approval_reference: Gate F0 operative closure decision recorded in repository source
 confidence: null
 file_paths:
   markdown: 00_Programme_Management/Gates/F0_Foundation_Ready/source/PF-GLB-GOV-MDR-0002_Gate_F0_Foundation_Closure_Package_Rev0.md
@@ -43,3 +44,6 @@ file_paths:
   csv: null
   figures: null
   sidecar: 11_Data/Asset_Catalogue/sidecars/PF-GLB-GOV-MDR-0002.yaml
+control_note: >-
+  The retained DOCX/PDF are pre-closure Gate Review Draft evidence and contain the former HOLD recommendation.
+  The operative current closure decision is the canonical Markdown source referenced above.

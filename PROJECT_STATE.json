@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.1",
+  "as_of_date": "2026-07-20",
+  "classification": "Internal Strategic",
+  "programme": {
+    "name": "Project Falcon",
+    "operating_system": "Enterprise Engineering Operating System (EEOS)",
+    "purpose": "Establish and grow a technically credible UAE/KSA engineering business using governed knowledge, disciplined programme control and responsible AI.",
+    "foundation_gate": {
+      "id": "F0",
+      "status": "closed",
+      "decision_basis": "Operative repository closure record under PF-GLB-GOV-MDR-0002",
+      "control_note": "The original Gate Review Draft PDF is retained as historical evidence of the pre-closure HOLD recommendation; the operative closure record documents the subsequently completed controls."
+    },
+    "active_phase": {
+      "id": "P1",
+      "name": "Country and Sector Evidence",
+      "status": "active",
+      "exit_gate": "M1 - Market Evidence Ready"
+    },
+    "active_geography": "UAE",
+    "deferred_geographies": [
+      {
+        "geography": "KSA",
+        "status": "deferred",
+        "reason": "Deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks."
+      }
+    ]
+  },
+  "current_work": {
+    "activity": "Repository control reconciliation followed by UAE market-entry evidence",
+    "latest_controlled_asset": {
+      "asset_id": "PF-UAE-MKT-OUT-0001",
+      "title": "UAE Market Outlook and Opportunity Synthesis",
+      "status": "stakeholder_review"
+    },
+    "next_controlled_asset": {
+      "asset_id": "PF-UAE-MKT-ENT-0001",
+      "title": "UAE Market Entry and Establishment Environment",
+      "status": "next"
+    }
+  },
+  "portfolio_snapshot": {
+    "controlled_assets": 16,
+    "asset_status": {
+      "approved": 6,
+      "published": 2,
+      "stakeholder_review": 8
+    },
+    "metadata_status": {
+      "valid": 6,
+      "sidecar_prepared": 8,
+      "prepared": 2
+    },
+    "evidence_sources": 104,
+    "source_relationships": 127,
+    "derived_figures": 42
+  },
+  "repository_controls": {
+    "integration_branch": "main",
+    "required_release_path": "focused branch -> validation -> pull request -> review -> merge",
+    "validator": "tools/validate_project_falcon.py",
+    "workflow": ".github/workflows/validate-project-falcon.yml",
+    "stakeholder_portal": "13_Publications/HTML/Project_Falcon_Stakeholder_Portal.html",
+    "agent_instructions": "AGENTS.md"
+  },
+  "readiness_assessment": {
+    "future_agent_can_continue": true,
+    "assessment": "Operational with controlled programme state, roadmap, metadata profile, evidence registers and repository validation. Human approval remains mandatory for controlled decisions.",
+    "priority_gaps": [
+      "Complete stakeholder review of all current UAE Issue 0.1 assets.",
+      "Archive additional decision-critical and volatile source originals where licensing permits.",
+      "Complete metadata validation and checksum refresh for legacy sidecar-prepared assets.",
+      "Develop PF-UAE-MKT-ENT-0001 and then assess UAE Gate M1 readiness."
+    ]
+  },
+  "canonical_registers": {
+    "asset_manifest": "11_Data/Asset_Catalogue/manifest/project_falcon_asset_manifest.csv",
+    "source_manifest": "14_Miscellaneous_Data/UAE_Research_References/MASTER_SOURCE_MANIFEST.csv",
+    "source_usage_map": "14_Miscellaneous_Data/UAE_Research_References/SOURCE_USAGE_MAP.csv",
+    "figure_index": "14_Miscellaneous_Data/UAE_Research_References/DERIVED_FIGURE_INDEX.csv",
+    "roadmap": "00_Programme_Management/Programme_Control/ROADMAP.csv"
+  }
+}
