@@ -1,0 +1,13 @@
+﻿Hold Point,Control,Requirement,Owner Role,Criticality,Status,Closure Evidence
+HP-01,Anchor opportunity,No incorporation until one or more credible anchor clients/packages justify a presence.,Programme Director,Blocking,Open,PF-UAE-MKT-CLI-0001
+HP-02,Emirate selection,"Select Dubai, Abu Dhabi or phased dual presence based on opportunity concentration and regulator access.",Programme Director,Blocking,Open,Authority pre-application meetings
+HP-03,Licensed activities,Obtain written activity-code and permitted-scope confirmation from the economic and engineering regulators.,Legal / Licensing Lead,Blocking,Open,DET/DM or ADDED/DMT
+HP-04,Legal form,"Validate branch versus LLC treatment, liability, parent guarantees, experience recognition and corporate tax.",Legal / Tax Lead,Blocking,Open,External UAE legal/tax advice
+HP-05,Credential recognition,"Confirm whether parent company projects, staff and certifications satisfy classification and prequalification rules.",Engineering Director,Blocking,Open,Regulator and target-client confirmation
+HP-06,Technical staffing,Identify eligible technical manager and engineers who can be registered before relying on delivery capability.,Engineering Director,Blocking,Open,Engineer qualification matrix
+HP-07,Premises and labour file,"Confirm premises, establishment card, ICP file, quotas and WPS arrangements.",Operations Lead,Conditional,Open,Mobilisation plan
+HP-08,Tax and banking,"Complete CT/VAT, transfer-pricing, permanent-establishment, bank-account and repatriation review.",Finance Lead,Blocking,Open,Tax model and banking term sheet
+HP-09,Insurance and bonding,"Obtain indicative PI, public liability, workers compensation, tender bond and performance bond capacity.",Commercial Lead,Blocking,Open,Broker and bank evidence
+HP-10,Procurement access,Complete applicable supplier portals and client-specific registration; registration is not equivalent to qualification.,Business Development Lead,Conditional,Open,Vendor registration pack
+HP-11,Bid authority,"No bid without contract risk review, payment security, scope capability and approved bid authority.",Programme Sponsor,Blocking,Open,Bid/no-bid governance
+HP-12,Gate M1,Proceed only when an executable opportunity and defensible route to market are evidenced.,Programme Sponsor,Blocking,Open,Gate M1 decision package

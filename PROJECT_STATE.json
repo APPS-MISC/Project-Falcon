@@ -28,33 +28,33 @@
     ]
   },
   "current_work": {
-    "activity": "Repository control reconciliation followed by UAE market-entry evidence",
+    "activity": "UAE client, developer and opportunity validation following establishment-pathway completion",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-OUT-0001",
-      "title": "UAE Market Outlook and Opportunity Synthesis",
+      "asset_id": "PF-UAE-MKT-ENT-0001",
+      "title": "UAE Market Entry and Establishment Environment",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-ENT-0001",
-      "title": "UAE Market Entry and Establishment Environment",
+      "asset_id": "PF-UAE-MKT-CLI-0001",
+      "title": "UAE Client Developer and Opportunity Register",
       "status": "next"
     }
   },
   "portfolio_snapshot": {
-    "controlled_assets": 16,
+    "controlled_assets": 17,
     "asset_status": {
       "approved": 6,
       "published": 2,
-      "stakeholder_review": 8
+      "stakeholder_review": 9
     },
     "metadata_status": {
-      "valid": 6,
+      "valid": 7,
       "sidecar_prepared": 8,
       "prepared": 2
     },
-    "evidence_sources": 104,
-    "source_relationships": 127,
-    "derived_figures": 42
+    "evidence_sources": 127,
+    "source_relationships": 153,
+    "derived_figures": 45
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -68,10 +68,11 @@
     "future_agent_can_continue": true,
     "assessment": "Operational with controlled programme state, roadmap, metadata profile, evidence registers and repository validation. Human approval remains mandatory for controlled decisions.",
     "priority_gaps": [
-      "Complete stakeholder review of all current UAE Issue 0.1 assets.",
-      "Archive additional decision-critical and volatile source originals where licensing permits.",
-      "Complete metadata validation and checksum refresh for legacy sidecar-prepared assets.",
-      "Develop PF-UAE-MKT-ENT-0001 and then assess UAE Gate M1 readiness."
+      "Complete stakeholder review of current UAE Issue 0.1 assets.",
+      "Validate anchor clients and packages through PF-UAE-MKT-CLI-0001.",
+      "Hold regulator pre-application meetings for Dubai and Abu Dhabi establishment routes.",
+      "Complete metadata validation and checksum refresh for legacy assets.",
+      "Assess UAE Gate M1 readiness after client, authority and commercial controls are complete."
     ]
   },
   "canonical_registers": {

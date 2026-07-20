@@ -1,0 +1,12 @@
+﻿Jurisdiction,Control Area,Authority / Platform,Required Confirmation,Evidence,Timing
+Federal,Corporate form and ownership,UAE Ministry of Economy and Tourism,"Confirm activity eligibility, legal form and branch documentation",S01|S02,Before entity selection
+Federal,Corporate tax,Federal Tax Authority / Ministry of Finance,"Model mainland, branch and free-zone tax treatment; register on time",S15|S16,Before incorporation and first tax period
+Federal,VAT,Federal Tax Authority,Assess resident/non-resident VAT registration and invoicing flows,S17,Before first taxable supply
+Federal,Labour establishment and work permits,MOHRE / ICP,"Open establishment file, secure quotas, work permits and WPS",S18|S19|S20|S21|S22,Before staff mobilisation
+Abu Dhabi,Economic licence,ADDED / TAMM,"Confirm engineering activity code, legal form, premises and approvals",S03|S04|S05,Pre-application
+Abu Dhabi,Engineering firm classification,DMT / TAMM,"Confirm classification category, technical manager, engineer registration and parent experience recognition",S07|S08|S09,Pre-application and before tender
+Abu Dhabi,Government procurement,ADGPG / relevant entity,Register supplier or obtain entity invitation; pass tender-specific qualification,S23,Before public-sector pursuit
+Dubai,Economic licence / free-zone onshore route,DET / free-zone authority,"Confirm activity, branch/permit eligibility, premises and regulator NOCs",S13,Pre-application
+Dubai,Engineering consultancy authorisation,Dubai Municipality / DEQ,"Confirm firm category, practice permit, activity classification and engineer accreditation",S10|S11|S12|S14,Pre-application and before tender
+Dubai,Government procurement,eSupply / relevant entity,Register supplier and complete entity-specific technical qualification,S24,Before public-sector pursuit
+Federal,Federal procurement,Ministry of Finance Digital Procurement Platform,"Select supplier category, upload documents and complete qualification",S25|S26,Before federal pursuit

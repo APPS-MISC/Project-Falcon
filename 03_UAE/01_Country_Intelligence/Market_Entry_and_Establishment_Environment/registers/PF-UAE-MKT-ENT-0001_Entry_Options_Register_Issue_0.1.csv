@@ -1,0 +1,7 @@
+﻿Option Code,Option,Regulated Engineering Fit,Local Market Access,Parent Credential Continuity,Liability Ring-fence,Speed / Cost,Tax Administration,Procurement Access,Scalability,Weighted Score /100,Gate,Decision
+EO-01,No UAE entity / cross-border pre-entry,1,1,4,2,5,2,1,1,41.0,Pre-entry only,"Use for intelligence, introductions and permitted foreign-supplier registration only."
+EO-02,Free-zone entity only,2,2,3,4,4,3,2,3,55.0,Conditional,Suitable as regional/advisory hub; not the default vehicle for regulated onshore engineering.
+EO-03,Free-zone entity plus dual licence / onshore permit,3,3,3,4,3,3,3,3,62.0,Conditional,Potential interim route for eligible activities after DET/ADDED and engineering-regulator confirmation.
+EO-04,100%-owned mainland LLC / single-owner company,5,5,2,5,3,4,5,5,85.0,Preferred candidate,Strong risk-ring-fenced platform; confirm whether parent experience and classifications transfer.
+EO-05,Branch of foreign engineering consultancy,5,5,5,2,2,3,5,4,82.0,Preferred candidate,Strong where parent credentials are recognised; validate parent liability and regulator branch requirements.
+EO-06,Turnkey contracting entity,4,5,3,4,1,3,4,3,70.0,HOLD,"Do not mobilise until contract, bonding, capital, technical staff and delivery-risk controls are proven."
