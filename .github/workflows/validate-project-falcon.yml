@@ -1,0 +1,42 @@
+name: Validate Project Falcon
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-controls:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate repository controls
+        run: python tools/validate_project_falcon.py
+
+      - name: Check Git LFS pointers
+        run: |
+          git lfs install --local
+          git lfs ls-files
+
+      - name: Reject unresolved package handoff root files
+        shell: bash
+        run: |
+          if [[ -f README_GIT_HANDOFF.md || -f PACKAGE_MANIFEST.json ]]; then
+            echo "Package handoff files remain at repository root. Relocate or remove them before merge."
+            exit 1
+          fi
