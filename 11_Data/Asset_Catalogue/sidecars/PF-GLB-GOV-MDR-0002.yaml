@@ -47,3 +47,5 @@ file_paths:
 control_note: >-
   The retained DOCX/PDF are pre-closure Gate Review Draft evidence and contain the former HOLD recommendation.
   The operative current closure decision is the canonical Markdown source referenced above.
+  The restored closure register records the operative PROCEED decision, role-based approvals and
+  carried-forward per-asset actions; its SHA-256 is recorded in the canonical manifest.

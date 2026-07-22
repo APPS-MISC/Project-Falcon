@@ -2,3 +2,4 @@
 *.docx filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
 *.pptx filter=lfs diff=lfs merge=lfs -text
+/00_Programme_Management/Gates/F0_Foundation_Ready/registers/PF-GLB-GOV-MDR-0002_Gate_F0_Closure_Register_Rev0.xlsx -filter -diff -merge -text
