@@ -1,29 +1,18 @@
-Project Falcon UAE OVR Controlled Correction Package - QA
+PF-UAE-MKT-CLI-0001 QA REPORT
+Status: PASS
 
-OVR DOCX pages: 19
-Metadata Pack DOCX pages: 14
-OVR PDF pages: 19
-Metadata Pack PDF pages: 14
-
-OVR DOCX accessibility: zero findings
-Metadata Pack DOCX accessibility: zero findings
-
-OVR PDF preflight:
-PDF: /mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/13_Publications/PDF/PF-UAE-MKT-OVR-0001_UAE_Country_and_Market_Overview_Issue_0.1.pdf
-Pages: 19
-Encrypted: False
-Openable (PyMuPDF): True
-Likely scanned: False
-XFA present: False
-
-Metadata Pack PDF preflight:
-PDF: /mnt/data/Project_Falcon_UAE_OVR_Controlled_Correction_Package/13_Publications/PDF/PF-GLB-EA-DAT-0001_Project_Falcon_Metadata_Implementation_Pack_Issue_0.1.pdf
-Pages: 14
-Encrypted: False
-Openable (PyMuPDF): True
-Likely scanned: False
-XFA present: False
-
-Sidecars validated: PF-UAE-MKT-OVR-0001, PF-GLB-PLN-MOB-0001, PF-GLB-EA-DAT-0001, PF-GLB-EA-DAT-0002
-Migration utility: dry-run and apply modes tested against a representative repository.
-Asset catalogue: 10 controlled assets; no obsolete GEN identifiers; no formula errors in inspected ranges.
+PASS: unique organisation IDs - 79 rows
+PASS: unique opportunity IDs - 42 rows
+PASS: account scores - 100-point formula reconciles
+PASS: opportunity scores - 100-point formula reconciles
+PASS: qualification boundary - zero Qualified records
+PASS: source references - 109 referenced IDs resolve
+PASS: source count - 46 reused + 67 new
+PASS: programme counts - sources=194, usage=266, figures=51, assets=18
+PASS: review triggers - all 194 source records carry a trigger
+PASS: workbook structure - 15 sheets
+PASS: workbook formulas - 284 controlled formulas
+PASS: publication pages - 60 Letter pages
+PASS: publication source links - 194 PDF annotations
+PASS: figure hashes - 6 CLI figures
+PASS: payload files - 238 files before package manifests

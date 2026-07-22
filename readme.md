@@ -13,8 +13,8 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled asset | `PF-UAE-MKT-OUT-0001` - UAE Market Outlook and Opportunity Synthesis |
-| Next controlled asset | `PF-UAE-MKT-ENT-0001` - UAE Market Entry and Establishment Environment |
+| Latest controlled asset | `PF-UAE-MKT-CLI-0001` - UAE Client, Developer, Consultant and Opportunity Register |
+| Next controlled asset | `PF-UAE-REG-AUT-0001` - UAE Authority Code and Approval Pathway |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
 
@@ -26,7 +26,7 @@ Project Falcon is not only a set of market reports. It is an enterprise backbone
 
 `authoritative source -> evidence -> assertion -> knowledge asset -> controlled publication -> decision -> review trigger`
 
-The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history.
+The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The client/opportunity register adds stable account, opportunity, relationship, action and claim IDs with human-controlled qualification gates.
 
 ## Repository map
 
@@ -79,3 +79,4 @@ Agents may assist with discovery, extraction, comparison, drafting, validation a
 ## Control rule
 
 A PDF or DOCX by itself is not a complete Project Falcon deliverable. A controlled asset includes its source, evidence, metadata, lineage, validation and programme-state update.
+

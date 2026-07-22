@@ -23,10 +23,12 @@ Where controlled sources conflict, stop and record the conflict. Do not silently
 - Phase `P1 - Country and Sector Evidence` is active.
 - UAE is the active geography.
 - KSA is deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks.
-- `PF-UAE-MKT-OUT-0001` is the latest controlled UAE asset.
-- The next controlled asset is `PF-UAE-MKT-ENT-0001 - UAE Market Entry and Establishment Environment`.
+- `PF-UAE-MKT-CLI-0001` is the latest controlled UAE asset.
+- The next controlled asset is `PF-UAE-REG-AUT-0001 - UAE Authority Code and Approval Pathway`.
 - Work on one controlled asset at a time unless the programme owner explicitly approves parallel delivery.
 - The repository and stakeholder portal remain private Internal Strategic material.
+- Consultancy-led delivery is the active launch model; turnkey delivery remains on HOLD.
+- Opportunity qualification, outreach, credential commitment, registration acceptance and bid/no-bid decisions require accountable human approval.
 
 ## Delivery contract
 
@@ -77,3 +79,4 @@ A controlled asset is ready only when:
 5. publications open and have been visually checked;
 6. the branch contains only the intended scope; and
 7. the pull request records the decision use, evidence basis, limitations and validation performed.
+

@@ -1,5 +1,23 @@
 # Project Falcon Change Log
 
+## 2026-07-22 - PF-UAE-MKT-CLI-0001 controlled client and opportunity baseline
+
+### Added
+
+- 60-page controlled report, formula-driven operational register and CSV exports.
+- 79-organisation full-ecosystem baseline, 42 opportunity signals, 17 procurement/access pathways and 20 account briefs.
+- 67 new official-source records and canonical source folders; 46 controlled sources reused.
+- Six controlled figures, 0-24 month mobilisation plan, credential rules and agent-operating controls.
+
+### Updated
+
+- Asset catalogue, roadmap, programme state, source usage, derived-figure index, repository guidance and stakeholder portal.
+- Legacy source records missing review triggers were assigned a conservative scheduled/material-change trigger.
+
+### Control note
+
+Issue 0.1 contains no qualified opportunity and no private contact data. Consultancy-led services are active; turnkey delivery remains on HOLD. Private relationship and credential evidence may be annexed in a controlled revision.
+
 ## 2026-07-20 - Repository control reconciliation
 
 ### Added
@@ -30,3 +48,4 @@
 ### Control note
 
 The original Gate F0 DOCX/PDF remains retained as historical gate-review evidence and contains the former HOLD recommendation. The operative current status is recorded in the canonical Markdown decision source, metadata sidecar, programme state and roadmap.
+

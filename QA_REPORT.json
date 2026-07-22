@@ -1,12 +1,83 @@
 {
-  "document_pages": 20,
-  "docx_accessibility": {
-    "high": 0,
-    "medium": 0,
-    "low": 0
-  },
-  "pdf_preflight": "passed",
-  "figures": 8,
-  "spreadsheet_formula_errors": 0,
-  "visual_review": "all 20 pages reviewed at publication size"
+  "asset_id": "PF-UAE-MKT-CLI-0001",
+  "issue": "Issue 0.1",
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "unique organisation IDs",
+      "status": "PASS",
+      "detail": "79 rows"
+    },
+    {
+      "check": "unique opportunity IDs",
+      "status": "PASS",
+      "detail": "42 rows"
+    },
+    {
+      "check": "account scores",
+      "status": "PASS",
+      "detail": "100-point formula reconciles"
+    },
+    {
+      "check": "opportunity scores",
+      "status": "PASS",
+      "detail": "100-point formula reconciles"
+    },
+    {
+      "check": "qualification boundary",
+      "status": "PASS",
+      "detail": "zero Qualified records"
+    },
+    {
+      "check": "source references",
+      "status": "PASS",
+      "detail": "109 referenced IDs resolve"
+    },
+    {
+      "check": "source count",
+      "status": "PASS",
+      "detail": "46 reused + 67 new"
+    },
+    {
+      "check": "programme counts",
+      "status": "PASS",
+      "detail": "sources=194, usage=266, figures=51, assets=18"
+    },
+    {
+      "check": "review triggers",
+      "status": "PASS",
+      "detail": "all 194 source records carry a trigger"
+    },
+    {
+      "check": "workbook structure",
+      "status": "PASS",
+      "detail": "15 sheets"
+    },
+    {
+      "check": "workbook formulas",
+      "status": "PASS",
+      "detail": "284 controlled formulas"
+    },
+    {
+      "check": "publication pages",
+      "status": "PASS",
+      "detail": "60 Letter pages"
+    },
+    {
+      "check": "publication source links",
+      "status": "PASS",
+      "detail": "194 PDF annotations"
+    },
+    {
+      "check": "figure hashes",
+      "status": "PASS",
+      "detail": "6 CLI figures"
+    },
+    {
+      "check": "payload files",
+      "status": "PASS",
+      "detail": "238 files before package manifests"
+    }
+  ],
+  "errors": []
 }

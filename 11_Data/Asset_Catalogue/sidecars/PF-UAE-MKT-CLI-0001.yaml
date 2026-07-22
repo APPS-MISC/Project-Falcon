@@ -1,0 +1,65 @@
+asset_id: PF-UAE-MKT-CLI-0001
+asset_class: market_intelligence_report
+title: UAE Client, Developer, Consultant and Opportunity Register
+country_scope:
+- UAE
+domain:
+- MKT
+- DAT
+- COM
+sector_scope:
+- GENERAL
+- CMR
+- INF
+- AP
+- RLT
+- DC
+- DCL
+- HC
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence / Client Development Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-001
+issue_date: '2026-07-22'
+effective_date: null
+evidence_cutoff: '2026-07-22'
+review_due: '2026-10-22'
+language: en-AU
+source_register: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.xlsx
+parent_assets:
+- PF-UAE-MKT-INV-0001
+- PF-UAE-MKT-OUT-0001
+- PF-UAE-MKT-ENT-0001
+downstream_assets:
+- PF-UAE-REG-AUT-0001
+- PF-UAE-COM-ENV-0001
+- PF-UAE-DC-MKT-0001
+supersedes: []
+keywords:
+- UAE clients
+- developers
+- consultants and PMCs
+- contractors and partners
+- procurement access
+- opportunity qualification
+- AI-ready pursuit system
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/source/PF-UAE-MKT-CLI-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.pdf
+  xlsx: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.xlsx
+  csv: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/csv/source_register.csv
+  figures: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/figures
+  evidence: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/evidence
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-CLI-0001.yaml
+control_notes:
+- Consultancy-led launch; turnkey and principal-contractor delivery remain on hold.
+- Public-source baseline only; private contact and relationship annex deferred to a controlled revision.
+- Individual and affiliated-company credentials require evidence, permission, exact attribution and tender acceptance.
+- Announced capital values are not addressable revenue and registration is not prequalification.

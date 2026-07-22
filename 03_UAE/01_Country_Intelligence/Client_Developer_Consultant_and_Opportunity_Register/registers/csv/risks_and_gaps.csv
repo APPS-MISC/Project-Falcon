@@ -1,0 +1,15 @@
+﻿risk_id,risk_gap,likelihood,impact,rating,control
+R-CLI-01,Public project signal treated as open tender,High,High,Severe,Require live procurement evidence and package owner before qualification.
+R-CLI-02,Announced value treated as addressable revenue,High,High,Severe,"Keep programme capex, open package value and addressable fee separate."
+R-CLI-03,Corporate backlog double-counted with named projects,High,High,Severe,Use overlap groups; do not aggregate the CLI register as market size.
+R-CLI-04,Affiliate experience misrepresented as bidding-entity experience,Medium,High,High,Apply credential eligibility matrix and written permissions.
+R-CLI-05,Individual experience overstated or confidentiality breached,Medium,High,High,"Require attributable role, verification, consent and disclosure review."
+R-CLI-06,Supplier registration mistaken for prequalification,High,High,Severe,"Track registration, qualification and invitation as separate states."
+R-CLI-07,Late approach after specialist packages are placed,High,Medium,High,Use package-stage field and 30-day refresh for P1/P2 records.
+R-CLI-08,"Owner, developer, operator and procuring entity conflated",Medium,High,High,Maintain relationship graph and project-specific buyer field.
+R-CLI-09,Consultant conflict or exclusivity blocks future routes,Medium,High,High,Run conflict/exclusivity review before teaming.
+R-CLI-10,Private contact data exposed in public repository,Medium,High,High,"Keep private annex separate, access-controlled and revision-governed."
+R-CLI-11,Priority scores create false precision,Medium,Medium,Medium,Use scores for sequencing only and retain evidence/judgement fields.
+R-CLI-12,Project status becomes stale,High,High,Severe,"Refresh P1 monthly, P2 quarterly and before external reliance."
+R-CLI-13,Consultancy-led entity drifts into unapproved turnkey exposure,Medium,High,High,Maintain turnkey HOLD and bid/no-bid authority gate.
+R-CLI-14,"Agent autonomously contacts, bids or changes qualification status",Medium,High,High,"Limit agents to research, draft, monitor and flag; require human approval."
