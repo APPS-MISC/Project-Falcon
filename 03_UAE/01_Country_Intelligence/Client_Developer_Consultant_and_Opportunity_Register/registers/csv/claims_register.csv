@@ -1,0 +1,11 @@
+﻿claim_id,controlled_claim,source_ids,confidence,use_boundary
+CLM-CLI-001,"The register is a governed pursuit system, not a contact list or sales forecast.",PFSRC-UAE-000001|PFSRC-UAE-000150,High,Decision boundary
+CLM-CLI-002,"No public-source record qualifies as a bid-ready opportunity without a confirmed contact, live procurement evidence and credential eligibility.",PFSRC-UAE-000149|PFSRC-UAE-000150|PFSRC-UAE-000152,High,Qualification control
+CLM-CLI-003,"District cooling, data centres, aviation and specialist healthcare provide the strongest consultancy-led mechanical alignment.",PFSRC-UAE-000048|PFSRC-UAE-000086|PFSRC-UAE-000100|PFSRC-UAE-000103|PFSRC-UAE-000159|PFSRC-UAE-000161,High,Portfolio prioritisation
+CLM-CLI-004,Registration is necessary but is repeatedly distinguished from prequalification or invitation to tender.,PFSRC-UAE-000130|PFSRC-UAE-000149|PFSRC-UAE-000150|PFSRC-UAE-000152|PFSRC-UAE-000154,High,Access control
+CLM-CLI-005,"Awarded prime contracts should be used to identify delivery partners and downstream interfaces, not represented as open prime work.",PFSRC-UAE-000031|PFSRC-UAE-000133|PFSRC-UAE-000135|PFSRC-UAE-000143,High,Opportunity discipline
+CLM-CLI-006,A consultant/PMC influence lane is required because technical acceptance and bidder lists may be shaped before construction procurement.,PFSRC-UAE-000170|PFSRC-UAE-000171|PFSRC-UAE-000172,Medium-high,Route to market
+CLM-CLI-007,"Corporate backlogs and announced capital values indicate workload, not addressable revenue.",PFSRC-UAE-000129|PFSRC-UAE-000139|PFSRC-UAE-000141,High,Commercial boundary
+CLM-CLI-008,"The launch entity should remain consultancy-led until classification, insurance, bonding, staffing and opportunity evidence support broader delivery exposure.",PFSRC-UAE-000111|PFSRC-UAE-000114|PFSRC-UAE-000116,High,Operating model
+CLM-CLI-009,"Affiliate and individual credentials can be used only with correct attribution, permission and tender acceptance.",PFSRC-UAE-000152|PFSRC-UAE-000154,Medium-high,Credential control
+CLM-CLI-010,"A private relationship annex is a future controlled revision, not part of the public-source Issue 0.1 baseline.",PFSRC-UAE-000066,High,Information governance

@@ -1,0 +1,28 @@
+﻿relationship_id,from_organisation_id,relationship_type,to_organisation_id,evidence_summary,source_id
+REL-001,ORG-UAE-028,group platform / ownership,ORG-UAE-029,Dubai Holding Real Estate and Nakheel,PFSRC-UAE-000132
+REL-002,ORG-UAE-028,group platform / ownership,ORG-UAE-030,Dubai Holding Real Estate and Meraas,PFSRC-UAE-000132
+REL-003,ORG-UAE-028,group platform / ownership,ORG-UAE-031,Dubai Holding Real Estate and Dubai Properties,PFSRC-UAE-000132
+REL-004,ORG-UAE-030,awarded main contract,ORG-UAE-070,The Acres,PFSRC-UAE-000133
+REL-005,ORG-UAE-030,awarded main contract,ORG-UAE-073,The Acres Estates,PFSRC-UAE-000133
+REL-006,ORG-UAE-031,awarded main contract,ORG-UAE-074,Villanova new phases,PFSRC-UAE-000134
+REL-007,ORG-UAE-029,awarded main contract,ORG-UAE-071,Palm Jebel Ali Fronds A-D,PFSRC-UAE-000135
+REL-008,ORG-UAE-029,awarded main contract,ORG-UAE-070,Palm Jebel Ali Fronds E-F,PFSRC-UAE-000135
+REL-009,ORG-UAE-029,awarded main contract,ORG-UAE-072,Dubai Islands Bay Villas,PFSRC-UAE-000136
+REL-010,ORG-UAE-029,awarded infrastructure contract,ORG-UAE-075,Dubai Islands Island B,PFSRC-UAE-000101
+REL-011,ORG-UAE-026,awarded main contract,ORG-UAE-066,"Maysan, Reem Island",PFSRC-UAE-000143
+REL-012,ORG-UAE-027,development / operating partnership,The Walt Disney Company,"Disney Theme Park Resort, Yas Island",PFSRC-UAE-000146
+REL-013,ORG-UAE-039,technology partnership,Toshiba ESS,Heavy-ion therapy facility,PFSRC-UAE-000161
+REL-014,ORG-UAE-037,group operating relationship,ORG-UAE-038,SEHA within PureHealth ecosystem,PFSRC-UAE-000163
+REL-015,ORG-UAE-037,central procurement / logistics,Rafed,PureHealth healthcare ecosystem,PFSRC-UAE-000163
+REL-016,ORG-UAE-004,digital subsidiary relationship,ORG-UAE-021,Moro Hub / Digital DEWA,PFSRC-UAE-000160
+REL-017,ORG-UAE-022,hyperscale tenant partnership,Microsoft,AED2bn data-centre programme,PFSRC-UAE-000159
+REL-018,ORG-UAE-020,AI infrastructure collaboration,NVIDIA,AI-factory programme,PFSRC-UAE-000158
+REL-019,ORG-UAE-001,Musataha / development agreement,ORG-UAE-020,Mafraq advanced data centre,PFSRC-UAE-000096
+REL-020,ORG-UAE-018,district-cooling concession / JV interface,ORG-UAE-028,Palm Jebel Ali district cooling,PFSRC-UAE-000100
+REL-021,ORG-UAE-018,technology framework,ORG-UAE-076,Optimisation and technology framework,PFSRC-UAE-000191
+REL-022,ORG-UAE-009,terminal development agreement,Nimex Terminals,Khalifa Port LNG/LPG hubs,PFSRC-UAE-000097
+REL-023,ORG-UAE-009,terminal expansion agreement,CMA CGM / CMA Terminals,Khalifa Port expansion,PFSRC-UAE-000098
+REL-024,ORG-UAE-009,infrastructure development relationship,ORG-UAE-013,Khalifa Port infrastructure,PFSRC-UAE-000168
+REL-025,ORG-UAE-003,awarded design-build contract,MAPA / LIMAK / CRRC consortium,Dubai Metro Blue Line,PFSRC-UAE-000031
+REL-026,ORG-UAE-019,plant/network developer,Business Bay project team,Fifth district-cooling plant,PFSRC-UAE-000103
+REL-027,ORG-UAE-019,design appointment,Dubai Science Park project team,District-cooling plant,PFSRC-UAE-000104
