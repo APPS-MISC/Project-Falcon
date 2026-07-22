@@ -6,6 +6,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -37,6 +38,34 @@ def fail(message: str) -> None:
 
 def warn(message: str) -> None:
     WARNINGS.append(message)
+
+
+def validate_case_insensitive_paths() -> None:
+    """Reject tracked paths that collide on Windows or default macOS filesystems."""
+    try:
+        result = subprocess.run(
+            ["git", "ls-files", "-z"],
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        paths = [item for item in result.stdout.split("\0") if item]
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        paths = [
+            path.relative_to(ROOT).as_posix()
+            for path in ROOT.rglob("*")
+            if path.is_file() and ".git" not in path.relative_to(ROOT).parts
+        ]
+
+    seen: dict[str, str] = {}
+    for path in sorted(paths):
+        folded = path.casefold()
+        previous = seen.get(folded)
+        if previous is not None and previous != path:
+            fail(f"Case-insensitive path collision: {previous} <-> {path}")
+        else:
+            seen[folded] = path
 
 
 def read_csv(path: Path, required: set[str]) -> list[dict[str, str]]:
@@ -108,6 +137,8 @@ def validate_sidecar(path: Path, manifest_row: dict[str, str]) -> None:
 
 
 def main() -> int:
+    validate_case_insensitive_paths()
+
     if not STATE.is_file():
         fail("Missing PROJECT_STATE.json")
         state: dict = {}
