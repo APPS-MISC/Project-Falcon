@@ -19,6 +19,9 @@ Desktop.ini
 # Generated working files
 98_Working/*
 !98_Working/.gitkeep
+# Agent-01 is an explicitly retained evidence-capture workspace.
+!98_Working/Agent-01_Market_Discovery_and_Reporting/
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**
 
 # Archive contents are not actively versioned
 99_Archive/*
