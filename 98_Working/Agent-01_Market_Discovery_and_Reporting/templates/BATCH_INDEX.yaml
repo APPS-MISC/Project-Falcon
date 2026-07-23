@@ -1,0 +1,39 @@
+batch_id: A01-YYYYMMDD
+batch_date: YYYY-MM-DD
+timezone: Australia/Sydney
+geography: UAE
+agent: Agent-01
+status: draft
+sectors:
+  - DC
+  - DCL
+  - AP
+  - RLT
+  - HC
+  - CMR
+  - INF
+  - IND
+scope:
+  primary_focus: UAE market discovery and business-report inputs
+  enhanced_focus: DC
+  cross_sector_topics:
+    - policy_and_regulation
+    - investment_and_economy
+    - procurement_and_pipeline
+    - technical_and_energy
+    - commercial_models
+    - competitors_and_supply_chain
+    - risks_and_disconfirming_evidence
+coverage:
+  search_start: null
+  search_end: null
+  sources_captured: 0
+  claims_captured: 0
+  opportunities_captured: 0
+  sector_notes_complete: false
+controls:
+  controlled_asset_modified: false
+  human_approval_obtained: false
+  repository_validator_run: false
+  known_conflicts: []
+  limitations: []
