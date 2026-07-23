@@ -13,8 +13,8 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled asset | `PF-UAE-REG-AUT-0001` - UAE Authority Code and Approval Pathway |
-| Next controlled asset | `PF-UAE-COM-ENV-0001` - UAE Commercial Contract and Payment Environment |
+| Latest controlled asset | `PF-UAE-DC-MKT-0001` - UAE Data Centre Market and Technical Baseline |
+| Next controlled activity | UAE Data-Centre Opportunity Validation and Business-Plan Pre-Feasibility (no new controlled asset ID assigned) |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
 
@@ -26,7 +26,7 @@ Project Falcon is not only a set of market reports. It is an enterprise backbone
 
 `authoritative source -> evidence -> assertion -> knowledge asset -> controlled publication -> decision -> review trigger`
 
-The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The authority/code pathway adds stable authority, code, stage, NOC, professional-control and hold-point IDs with human-controlled release gates.
+The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The data-centre sector baseline adds capacity-benchmark, project-signal, technical, standard, capability, service-package, scenario, risk and action records with human-controlled decision gates.
 
 ## Repository map
 
@@ -50,6 +50,12 @@ The programme combines governance, ontology, knowledge architecture, structured 
 | `98_Working` | Local/generated working material excluded from controlled release |
 | `99_Archive` | Controlled archive boundary |
 | `tools` | Repository validation and stakeholder-portal generation |
+
+## Controlled sector abbreviations
+
+- `DC` - data centres and mission-critical facilities.
+- `DCL` - district cooling and central energy.
+- `GWdc` - photovoltaic direct-current nameplate capacity; never a sector code.
 
 ## Starting or updating a controlled deliverable
 
@@ -79,5 +85,3 @@ Agents may assist with discovery, extraction, comparison, drafting, validation a
 ## Control rule
 
 A PDF or DOCX by itself is not a complete Project Falcon deliverable. A controlled asset includes its source, evidence, metadata, lineage, validation and programme-state update.
-
-

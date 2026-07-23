@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000251
+title: "ISO/IEC 22237-1:2021 Data centre facilities and infrastructures - General concepts"
+publisher: "International Organization for Standardization"
+publication_date: "2021"
+source_tier: S3
+canonical_url: "https://www.iso.org/standard/78550.html"
+country_scope: UAE
+domain: "Data-centre facilities and infrastructure"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "On standard revision"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S035]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms the general-concepts standard and series context; licensed text is required for detailed compliance."

@@ -1,5 +1,43 @@
 # Project Falcon Change Log
 
+## 2026-07-23 - PF-UAE-DC-MKT-0001 controlled data-centre sector baseline
+
+### Added
+
+- Controlled UAE data-centre market and technical report in Markdown, DOCX, PDF and portable HTML.
+- Formula-driven operational workbook with capacity, pipeline, technical, standards, ecosystem, capability, service-package, scenario, risk, action, source and claim registers.
+- Six controlled figures and 27 new link-and-metadata source records.
+- Explicit `DC` data-centre and `DCL` district-cooling abbreviation control.
+
+### Updated
+
+- Asset catalogue, source manifest, usage map, figure index, programme state, roadmap, repository guidance and stakeholder portal.
+- Delivery sequence revised: data-centre validation/business-plan pre-feasibility is next; commercial contract/payment study is deferred pending a viable target package.
+
+### Decision
+
+- UAE data centres are conditionally attractive. Proceed to a 90-day specialist consultancy validation sprint.
+- Full data-centre turnkey MEP delivery remains on HOLD.
+
+## 2026-07-23 - PF-UAE-DC-MKT-0001 controlled data-centre sector baseline
+
+### Added
+
+- Controlled UAE data-centre market and technical report in Markdown, DOCX, PDF and portable HTML.
+- Formula-driven operational workbook with capacity, pipeline, technical, standards, ecosystem, capability, service-package, scenario, risk, action, source and claim registers.
+- Six controlled figures and 27 new link-and-metadata source records.
+- Explicit `DC` data-centre and `DCL` district-cooling abbreviation control.
+
+### Updated
+
+- Asset catalogue, source manifest, usage map, figure index, programme state, roadmap, repository guidance and stakeholder portal.
+- Delivery sequence revised: data-centre validation/business-plan pre-feasibility is next; commercial contract/payment study is deferred pending a viable target package.
+
+### Decision
+
+- UAE data centres are conditionally attractive. Proceed to a 90-day specialist consultancy validation sprint.
+- Full data-centre turnkey MEP delivery remains on HOLD.
+
 ## 2026-07-22 - PF-UAE-REG-AUT-0001 controlled authority, code and approval baseline
 
 ### Added
@@ -64,5 +102,3 @@ Issue 0.1 contains no qualified opportunity and no private contact data. Consult
 ### Control note
 
 The original Gate F0 DOCX/PDF remains retained as historical gate-review evidence and contains the former HOLD recommendation. The operative current status is recorded in the canonical Markdown decision source, metadata sidecar, programme state and roadmap.
-
-

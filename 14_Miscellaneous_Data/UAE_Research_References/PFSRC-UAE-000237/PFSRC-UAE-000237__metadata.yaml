@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000237
+title: "UAE Data Center Capacity to Surge 165% by 2028"
+publisher: "Emirates NBD Research"
+publication_date: "14 Oct 2025"
+source_tier: S2
+canonical_url: "https://www.emiratesnbdresearch.com/-/media/emirates_nbd_research_-_macro_economics_10142025.pdf"
+country_scope: UAE
+domain: "UAE data-centre capacity, energy and pipeline"
+status: "Validated - use restricted"
+confidence: C2
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Quarterly; earlier on updated source methodology or material market change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S021]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Secondary benchmark only: reports 358 MW current capacity and approximately 950 MW by 2028. No copy is archived and no chart is reproduced; definitions and third-party inputs require independent validation."

@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000250
+title: "ANSI/TIA-942 Standard"
+publisher: "Telecommunications Industry Association"
+publication_date: "Accessed 23 Jul 2026"
+source_tier: S3
+canonical_url: "https://tiaonline.org/products-and-services/tia942certification/ansi-tia-942-standard/"
+country_scope: UAE
+domain: "Data-centre infrastructure standard"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "On standard edition or certification-scheme update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S034]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms the standard's multidisciplinary infrastructure scope; the licensed standard and project brief govern design."

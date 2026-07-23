@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000258
+title: "Data centre construction cost index 2025-2026"
+publisher: "Turner & Townsend"
+publication_date: "2025"
+source_tier: S2
+canonical_url: "https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2025-2026/"
+country_scope: UAE
+domain: "Data-centre construction cost and supply chain"
+status: "Validated"
+confidence: C3
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual on new index; earlier on methodology revision"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S042]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Provides global cost and supply-chain context. Project Falcon's USD-per-MW scenario inputs are explicit planning assumptions, not Turner & Townsend quoted UAE rates."

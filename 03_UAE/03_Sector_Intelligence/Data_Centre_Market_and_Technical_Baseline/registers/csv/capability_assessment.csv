@@ -1,0 +1,11 @@
+﻿capability_id,capability,adjacent_strength,data_centre_evidence,partner_dependency,readiness_score,position,gap,action
+DC-CAPAB-001,Cooling architecture and mechanical design,5,2,2,3.6,Develop now,Mission-critical references and owner-specific design criteria,Build credential matrix and obtain peer-review/owner-engineer partner.
+DC-CAPAB-002,Heat rejection and water strategy,5,2,2,3.6,Develop now,Local annual water/energy benchmark evidence,Create climate-specific option model and validate with operators.
+DC-CAPAB-003,Controls/BMS and energy optimisation,4,2,3,3.0,Partner-led,DCIM/EPMS integration and hyperscale cyber requirements,"Define partner roles with Schneider, Honeywell or equivalent platform specialists."
+DC-CAPAB-004,Mechanical commissioning and IST,4,2,3,3.0,Partner-led,Independent commissioning authority and live IST references,Partner with mission-critical commissioning specialist; prepare sample scripts.
+DC-CAPAB-005,Liquid cooling and CDU systems,3,1,5,1.9,Capability gap,"OEM-specific design, controls, fluids, water quality and warranties",Secure OEM/design partner and formal training before fee commitment.
+DC-CAPAB-006,"MV/LV, UPS, generation and power quality",2,1,5,1.5,Partner required,Electrical mission-critical design and authorised signing capacity,Name electrical design and testing partner; do not self-perform unsupported scope.
+DC-CAPAB-007,"ICT, telecom and physical security",1,1,5,1.1,Partner required,Specialist ICT/security design and sovereign workload requirements,Exclude or partner; define interfaces and accountability.
+DC-CAPAB-008,Owner's engineer / mechanical peer review,4,2,2,3.2,Develop now,Recognised mission-critical references,"Package senior review method, design checklists and reference-equivalence evidence."
+DC-CAPAB-009,Project controls and cost management,3,1,4,2.1,Partner-led,Current UAE data-centre cost database and schedule benchmarks,Use specialist cost/PMC partner; retain assumptions register.
+DC-CAPAB-010,Principal contractor / full turnkey MEP,2,1,5,1.5,HOLD,"References, electrical/ICT, bonding, working capital, QA, supply chain and integration",Do not offer until a separate investment and delivery-risk gate is approved.

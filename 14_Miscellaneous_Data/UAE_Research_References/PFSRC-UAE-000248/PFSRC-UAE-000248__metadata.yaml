@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000248
+title: "Emergence and expansion of liquid cooling in mainstream data centers"
+publisher: "ASHRAE"
+publication_date: "Technical white paper"
+source_tier: S3
+canonical_url: "https://www.ashrae.org/file%20library/technical%20resources/bookstore/emergence-and-expansion-of-liquid-cooling-in-mainstream-data-centers_wp.pdf"
+country_scope: UAE
+domain: "Liquid cooling"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "On ASHRAE revision or material technology change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S032]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports planning for liquid-cooling capability as high-density workloads expand; no proprietary diagram or table is reproduced."

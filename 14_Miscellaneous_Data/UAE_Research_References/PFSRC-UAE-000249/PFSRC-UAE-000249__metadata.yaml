@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000249
+title: "AI Data Center Framework - Energy and Thermal Efficiency"
+publisher: "ASHRAE"
+publication_date: "Accessed 23 Jul 2026"
+source_tier: S3
+canonical_url: "https://www.ashrae.org/technical-resources/ai-data-center-framework/energy-and-thermal-efficiency"
+country_scope: UAE
+domain: "AI data-centre energy, water and thermal design"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Semi-annual; earlier on framework revision"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S033]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports total-system energy/water metrics and climate-appropriate heat-rejection evaluation."

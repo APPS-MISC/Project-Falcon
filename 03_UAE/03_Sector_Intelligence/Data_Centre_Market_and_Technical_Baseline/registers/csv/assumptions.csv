@@ -1,0 +1,9 @@
+﻿assumption_id,category,assumption,basis,sensitivity,validation
+DC-ASM-001,Market sizing,Qualified capacity envelope of 100/250/400 MW for low/base/upside scenarios.,Planning range informed by named projects after excluding any headline sum.,High,"Resolve project identity, status, overlap and package access."
+DC-ASM-002,Market sizing,Construction cost of USD8/9/10 million per MW.,Project Falcon planning input; not a sourced UAE market quotation.,High,Obtain current UAE cost-plan evidence from a qualified data-centre cost manager.
+DC-ASM-003,Serviceable share,Target packages equal 0.5%/1.0%/1.5% of qualified capex.,Illustrative specialist fee-pool hypothesis.,High,Benchmark real fees and package boundaries with operators/consultants.
+DC-ASM-004,Capture,Climatech captures 5%/10%/20% of the serviceable fee pool.,Illustrative entry/maturity scenarios; no current awards or relationships assumed.,Very high,"Validate credentials, access, partners, win rate and resourcing."
+DC-ASM-005,Currency,USD/AED conversion at 3.6725.,UAE dirham peg planning conversion.,Low,Confirm finance convention at business-plan issue.
+DC-ASM-006,Delivery model,Consultancy-led specialist entry precedes turnkey delivery.,Controlled market-entry decision and current capability evidence.,Medium,"Reassess after reference, partner, capital and commercial gates."
+DC-ASM-007,Pipeline,Named Khazna developments and Microsoft/G42 expansion may overlap.,Public releases do not provide a complete project-to-programme reconciliation.,High,Obtain owner-confirmed project mapping.
+DC-ASM-008,Technical,Future target projects require mixed air/liquid-ready design capability.,AI-density direction and ASHRAE liquid-cooling guidance.,Medium,Obtain rack-density and cooling-distribution briefs by target account.

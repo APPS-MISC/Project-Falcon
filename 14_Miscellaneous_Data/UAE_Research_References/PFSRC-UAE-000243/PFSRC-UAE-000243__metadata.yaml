@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000243
+title: "United Arab Emirates data centers"
+publisher: "Equinix"
+publication_date: "Accessed 23 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.equinix.com/data-centers/emea-colocation/united-arab-emirates-colocation"
+country_scope: UAE
+domain: "Equinix UAE operating footprint"
+status: "Validated"
+confidence: C3
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Quarterly; earlier on facility-list change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S027]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Current operator location check for the UAE footprint; use facility-specific technical evidence for project decisions."

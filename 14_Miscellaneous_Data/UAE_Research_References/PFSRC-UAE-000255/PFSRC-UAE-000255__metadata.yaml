@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000255
+title: "Uptime Institute Global Data Center Survey 2025"
+publisher: "Uptime Institute"
+publication_date: "2025"
+source_tier: S2
+canonical_url: "https://uptimeinstitute.com/resources/research-and-reports/uptime-institute-global-data-center-survey-results-2025"
+country_scope: UAE
+domain: "Data-centre operational constraints"
+status: "Validated"
+confidence: C3
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual on new survey"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S039]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports the watchlist for power constraints, AI density, supply chains and staffing; survey results are contextual, not UAE-specific."

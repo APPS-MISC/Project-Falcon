@@ -1,0 +1,11 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+DC-RSK-001,Capacity definitions are inconsistent across market sources.,5,4,20,Maintain benchmark reconciliation; prohibit averaging or summing unlike measures.,New market report or owner-confirmed capacity taxonomy,Sector Intelligence Lead
+DC-RSK-002,Announced projects and portfolio programmes overlap.,5,4,20,Use overlap groups; obtain owner-confirmed project mapping before sizing.,"Capacity roll-up, fee model or pursuit decision",Opportunity Lead
+DC-RSK-003,"Procurement, delivery teams and residual packages are not public.",5,5,25,Run account discovery; no opportunity qualification without package and access evidence.,Bid/no-bid or mobilisation request,Client Development Lead
+DC-RSK-004,Climatech lacks recognised mission-critical references.,4,5,20,Build reference-equivalence dossier and enter through qualified partners/subconsultancy.,Prequalification or proposal,Technical Director
+DC-RSK-005,"Electrical, ICT, security and liquid-cooling gaps undermine integrated delivery.",4,5,20,Name partners and interfaces; exclude unsupported scope; retain turnkey HOLD.,Integrated design or EPC scope request,Technical Director
+DC-RSK-006,Power availability and energisation timing constrain projects.,4,5,20,Require utility evidence and power strategy before schedule or revenue reliance.,Site shortlist or programme commitment,Owner's Engineer Lead
+DC-RSK-007,Extreme climate and water constraints impair efficiency or capacity.,4,4,16,Run annual climate/water option model with peak-day resilience and WUE/PUE boundaries.,Concept design,Mechanical Lead
+DC-RSK-008,"Regional security and airspace disruption affects travel, logistics or insurance.",3,4,12,"Maintain dated watch, remote-working plan, logistics float and insurance review.","Advisory, airspace or insurer change",Programme Director
+DC-RSK-009,"Commercial terms, liability, bonds and working capital are untested.",4,5,20,"Validate only against a real target package; do not defer before market fit, do not omit before commitment.","Proposal, contract or turnkey option",Commercial Lead
+DC-RSK-010,AI/project timelines slip or announced capacity is revised.,4,3,12,Use milestone-based confidence; refresh monthly for P1/P2 projects.,Missed published milestone or project update,Sector Intelligence Lead

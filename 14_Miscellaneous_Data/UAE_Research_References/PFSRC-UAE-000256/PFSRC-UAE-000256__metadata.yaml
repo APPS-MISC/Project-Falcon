@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000256
+title: "Energy and AI - Energy demand from AI"
+publisher: "International Energy Agency"
+publication_date: "2025"
+source_tier: S2
+canonical_url: "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+country_scope: UAE
+domain: "Global data-centre energy demand"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual; earlier on IEA revision"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S040]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Provides the global data-centre electricity demand context to 2030; no UAE capacity is inferred."
