@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000205
+title: "Infrastructure Projects NOC Application"
+publisher: "Dubai Electricity and Water Authority"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.dewa.gov.ae/en/builder/master-plan-noc/infrastructure-noc-application"
+country_scope: UAE
+domain: "Dubai utility NOC"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "DEWA NOC service change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S025]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the DEWA infrastructure NOC application route."

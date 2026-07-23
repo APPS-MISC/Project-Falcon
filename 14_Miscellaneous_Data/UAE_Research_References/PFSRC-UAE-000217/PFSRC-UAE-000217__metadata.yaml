@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000217
+title: "Abu Dhabi City Municipality confirms Estidama Pearl requirements"
+publisher: "Abu Dhabi Department of Municipalities and Transport"
+publication_date: "8 Jan 2025"
+source_tier: S1
+canonical_url: "https://www.dmt.gov.ae/en/adm/Media-Centre/News/08Jan2025"
+country_scope: UAE
+domain: "Abu Dhabi Estidama"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Pearl requirement change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S037]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms stated minimum Pearl levels for government and private projects and permit relevance."

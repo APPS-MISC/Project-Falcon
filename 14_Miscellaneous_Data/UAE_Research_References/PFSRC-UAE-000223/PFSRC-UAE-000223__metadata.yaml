@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000223
+title: "Extension and Connection of Electricity Services"
+publisher: "TAQA Distribution"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://taqadistribution.com/addc/en-us/residential/help-and-support/extension-and-connection-of-electricity-services"
+country_scope: UAE
+domain: "Abu Dhabi electricity connection"
+status: "Validated - service overview"
+confidence: C3
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Connection route or company arrangement change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S043]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the electricity connection service context; business-project requirements must be confirmed directly."

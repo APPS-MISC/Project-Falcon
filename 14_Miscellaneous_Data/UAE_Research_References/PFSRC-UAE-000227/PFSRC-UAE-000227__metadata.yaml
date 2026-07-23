@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000227
+title: "Executive Regulation for Environmental Assessment and Licensing"
+publisher: "Environment Agency - Abu Dhabi"
+publication_date: "8 Dec 2022"
+source_tier: S1
+canonical_url: "https://www.ead.gov.ae/en/Media-Centre/News/Executive-Regulations-for-Environmental-Assessment"
+country_scope: UAE
+domain: "Abu Dhabi environmental licensing"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Regulation or licensing-process update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S047]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms assessment and environmental-licensing controls during construction and operation."

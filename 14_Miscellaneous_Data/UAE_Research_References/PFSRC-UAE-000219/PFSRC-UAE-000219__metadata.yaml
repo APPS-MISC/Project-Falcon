@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000219
+title: "Administrative Decision No. 1 of 2024 - Occupancy Certificate System"
+publisher: "Abu Dhabi Department of Municipalities and Transport"
+publication_date: "2 Jan 2024"
+source_tier: S1
+canonical_url: "https://pages.dmt.gov.ae/-/media/0E6A6EEBFFFF4FA68DC6868F0AE85DD0.ashx"
+country_scope: UAE
+domain: "Abu Dhabi occupancy"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Decision or implementation-phase update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S039]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms initial, conditional, temporary and later occupancy-certificate controls."

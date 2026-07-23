@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000203
+title: "Final Building Permit"
+publisher: "Dubai Development Authority"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://dda.gov.ae/en/planning-development/construction/permits-nocs/final-building-permit"
+country_scope: UAE
+domain: "DDA building permit"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "DDA service requirement change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S023]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the DDA final permit output and service route."

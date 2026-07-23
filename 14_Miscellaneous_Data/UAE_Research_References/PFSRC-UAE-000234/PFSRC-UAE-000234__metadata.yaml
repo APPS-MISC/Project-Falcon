@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000234
+title: "District Cooling Regulatory Framework"
+publisher: "Abu Dhabi Department of Energy"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.doe.gov.ae/Legislation-and-Compliance/Economic-Regulations/District-Cooling"
+country_scope: UAE
+domain: "Abu Dhabi district cooling"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Framework or licence change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S054]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms DoE's legal duty and the technical, legal and economic district-cooling framework."

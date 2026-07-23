@@ -17,8 +17,8 @@
 160,UAE opportunity intelligence,PF-UAE-MKT-OUT-0001,UAE Market Outlook and Opportunity Synthesis,UAE,stakeholder_review,P1,PF-UAE-MKT-INV-0001,Complete review
 170,UAE market entry,PF-UAE-MKT-ENT-0001,UAE Market Entry and Establishment Environment,UAE,stakeholder_review,P1,PF-UAE-MKT-OUT-0001,Complete review and authority validation
 180,UAE clients and projects,PF-UAE-MKT-CLI-0001,"UAE Client, Developer, Consultant and Opportunity Register",UAE,stakeholder_review,P1,PF-UAE-MKT-ENT-0001,Complete stakeholder review and prepare controlled private annex
-190,UAE regulatory,PF-UAE-REG-AUT-0001,UAE Authority Code and Approval Pathway,UAE,next,P1,PF-UAE-MKT-CLI-0001,Prepare next controlled asset
-200,UAE commercial,PF-UAE-COM-ENV-0001,UAE Commercial Contract and Payment Environment,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
+190,UAE regulatory,PF-UAE-REG-AUT-0001,UAE Authority Code and Approval Pathway,UAE,stakeholder_review,P1,PF-UAE-MKT-CLI-0001,Complete stakeholder review and regulator pre-application validation
+200,UAE commercial,PF-UAE-COM-ENV-0001,UAE Commercial Contract and Payment Environment,UAE,next,P1,PF-UAE-MKT-ENT-0001,Prepare next controlled asset
 210,UAE sector intelligence,PF-UAE-DC-MKT-0001,UAE Data Centre Market and Technical Baseline,UAE,planned,P1,PF-UAE-MKT-ENT-0001,Await dependency
 220,Gate readiness,,UAE Market Evidence Ready,UAE,future,M1,UAE controlled package,Validate for Gate M1
 230,KSA country intelligence,,KSA evidence package,KSA,deferred,Post-M1,UAE Gate M1 readiness,Do not activate before UAE review

@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000199
+title: "Dubai Universal Design Code"
+publisher: "Dubai Municipality"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.dm.gov.ae/municipality-business/dubai-universal-design-code/"
+country_scope: UAE
+domain: "Dubai accessibility"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Accessibility guide or law update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S019]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Authority publication point for accessibility guides and DBC accessibility material."

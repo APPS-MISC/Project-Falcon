@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000235
+title: "Practice Guide - Al Sa'fat Regulations Rev 01"
+publisher: "Dubai Municipality"
+publication_date: "Authority publication"
+source_tier: S1
+canonical_url: "https://dmpmedia.dm.gov.ae/uploads/2021/01/Practice-Guide-Al-Safat-Regulations-Rev-01.pdf"
+country_scope: UAE
+domain: "Dubai green building and environmental screening"
+status: "Validated - baseline"
+confidence: C3
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "DBC/Al Sa'fat update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S055]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Provides implementation guidance and identifies environmental assessment triggers; current DBC requirements govern."

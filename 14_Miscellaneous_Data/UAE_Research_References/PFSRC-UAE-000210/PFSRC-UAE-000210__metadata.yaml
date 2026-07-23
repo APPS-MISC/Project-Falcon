@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000210
+title: "Abu Dhabi eNOC Platform"
+publisher: "Abu Dhabi Department of Municipalities and Transport"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://noc.dmt.gov.ae/webcenter/portal/NOC"
+country_scope: UAE
+domain: "Abu Dhabi common approvals"
+status: "Validated - gateway"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "eNOC service or authority update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S030]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms a unified gateway for infrastructure and complementary NOC services."

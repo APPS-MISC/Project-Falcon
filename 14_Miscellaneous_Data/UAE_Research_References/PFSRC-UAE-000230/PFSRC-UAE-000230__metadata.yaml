@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000230
+title: "Civil Aviation Regulations - Aerodromes, Issue 11 corrected"
+publisher: "UAE General Civil Aviation Authority"
+publication_date: "31 Jan 2023"
+source_tier: S1
+canonical_url: "https://www.gcaa.gov.ae/en/epublication/EPublications/Civil%20Aviation%20Regulations%20%28CARs%29/CAR%20IX%20-%20AERODROMES%20REGULATIONS/CAR%20ADR-%20AERODROMES%20-%20ISSUE%2011%20%28CORRECTED%29.pdf"
+country_scope: UAE
+domain: "Aviation safeguarding"
+status: "Validated - current issue to be reconfirmed"
+confidence: C3
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "CAR amendment or airport-operator change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S050]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms federal aerodrome and obstacle-limitation controls."

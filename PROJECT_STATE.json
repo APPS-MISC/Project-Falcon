@@ -28,33 +28,33 @@
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review of the controlled UAE client and opportunity baseline; authority-pathway research is next",
+    "activity": "Stakeholder review of the controlled UAE authority, code and approval-pathway baseline; commercial environment is next",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-CLI-0001",
-      "title": "UAE Client, Developer, Consultant and Opportunity Register",
+      "asset_id": "PF-UAE-REG-AUT-0001",
+      "title": "UAE Authority Code and Approval Pathway",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
-      "asset_id": "PF-UAE-REG-AUT-0001",
-      "title": "UAE Authority Code and Approval Pathway",
+      "asset_id": "PF-UAE-COM-ENV-0001",
+      "title": "UAE Commercial Contract and Payment Environment",
       "status": "next"
     }
   },
   "portfolio_snapshot": {
-    "controlled_assets": 18,
+    "controlled_assets": 19,
     "asset_status": {
       "approved": 6,
       "published": 2,
-      "stakeholder_review": 10
+      "stakeholder_review": 11
     },
     "metadata_status": {
-      "valid": 8,
+      "valid": 9,
       "sidecar_prepared": 8,
       "prepared": 2
     },
-    "evidence_sources": 194,
-    "source_relationships": 266,
-    "derived_figures": 51
+    "evidence_sources": 235,
+    "source_relationships": 321,
+    "derived_figures": 57
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -69,10 +69,10 @@
     "assessment": "Operational with controlled programme state, roadmap, metadata profile, evidence registers and repository validation. Human approval remains mandatory for controlled decisions.",
     "priority_gaps": [
       "Complete stakeholder review of current UAE Issue 0.1 assets.",
+      "Validate Dubai and Abu Dhabi pre-application pathways with the competent authorities before project reliance.",
       "Assign owners and validate the first 12 A1 accounts and six P1 opportunity signals.",
       "Complete the private credential dossier and access-controlled relationship annex.",
-      "Prepare PF-UAE-REG-AUT-0001 and hold regulator pre-application meetings for Dubai and Abu Dhabi routes.",
-      "Assess UAE Gate M1 readiness after client, authority and commercial controls are complete."
+      "Prepare PF-UAE-COM-ENV-0001 and assess UAE Gate M1 readiness after authority and commercial controls are complete."
     ]
   },
   "canonical_registers": {

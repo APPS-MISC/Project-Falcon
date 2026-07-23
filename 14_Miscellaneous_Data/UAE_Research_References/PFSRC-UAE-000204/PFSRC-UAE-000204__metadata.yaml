@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000204
+title: "Trakhees Accreditation Program and Regulations"
+publisher: "Trakhees"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://accreditation.trakhees.ae/"
+country_scope: UAE
+domain: "Trakhees permits and accreditation"
+status: "Validated"
+confidence: C3
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Trakhees regulation or accreditation update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S024]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms Trakhees permits, HSE regulations and accreditation controls."
