@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000196
+title: "Law No. 3 of 2026 Concerning the Quality and Safety of Buildings in the Emirate of Dubai"
+publisher: "Supreme Legislation Committee in the Emirate of Dubai"
+publication_date: "2026"
+source_tier: S1
+canonical_url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.pdf"
+country_scope: UAE
+domain: "Dubai building lifecycle"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Implementing resolution or amendment"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S016]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms completion definitions and the existing-building quality and safety certificate framework."

@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000225
+title: "Decision 44 - District Cooling Regulation"
+publisher: "Abu Dhabi Department of Energy"
+publication_date: "2019"
+source_tier: S1
+canonical_url: "https://www.doe.gov.ae/-/media/Project/DOE/Department-Of-Energy/Media-Center-Publications/English-Files/Decision-44---District-Cooling-Regulation.pdf"
+country_scope: UAE
+domain: "Abu Dhabi district cooling"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Regulation or code update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S045]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the district-cooling regulatory and technical-code framework."

@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000208
+title: "Request for Building Permit Issuance"
+publisher: "Abu Dhabi Department of Municipalities and Transport"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.dmt.gov.ae/en/adm"
+country_scope: UAE
+domain: "Abu Dhabi building permits"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "DMT/TAMM service change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S028]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the concerned municipality building-permit service context."

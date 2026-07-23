@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000222
+title: "Connection of Water Services"
+publisher: "TAQA Distribution"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://taqadistribution.com/aadc/en-us/business/help-and-support/connection-of-water-services"
+country_scope: UAE
+domain: "Abu Dhabi water connection"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Connection process or company arrangement change"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S042]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the business water-connection route and reference to water-supply regulations."

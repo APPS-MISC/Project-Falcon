@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000229
+title: "Abu Dhabi Health Facility Guidelines"
+publisher: "Abu Dhabi Department of Health"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://stem.doh.gov.ae/HealthFacilityGuidelines/"
+country_scope: UAE
+domain: "Abu Dhabi healthcare facility design"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Guideline or licensing update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S049]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms the DoH health-facility planning, briefing, design and construction guideline route."

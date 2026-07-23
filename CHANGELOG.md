@@ -1,5 +1,21 @@
 # Project Falcon Change Log
 
+## 2026-07-22 - PF-UAE-REG-AUT-0001 controlled authority, code and approval baseline
+
+### Added
+
+- Controlled Dubai and Abu Dhabi authority, code, permit, NOC, professional-requirement and sector-overlay baseline.
+- Formula-driven operational register with 16 authorities, 24 code instruments, 26 approval stages, 16 NOC interfaces and 14 hold points.
+- 41 new official-source records, six controlled figures and a 90-day regulator-readiness plan.
+
+### Updated
+
+- Asset catalogue, roadmap, programme state, source usage, derived-figure index, repository guidance and stakeholder portal.
+
+### Control note
+
+Issue 0.1 is an operating baseline, not an authority approval or legal opinion. Plot-specific jurisdiction, professional eligibility, current code editions and submission prerequisites require point-of-action verification. Turnkey delivery remains on HOLD.
+
 ## 2026-07-22 - PF-UAE-MKT-CLI-0001 controlled client and opportunity baseline
 
 ### Added
@@ -48,4 +64,5 @@ Issue 0.1 contains no qualified opportunity and no private contact data. Consult
 ### Control note
 
 The original Gate F0 DOCX/PDF remains retained as historical gate-review evidence and contains the former HOLD recommendation. The operative current status is recorded in the canonical Markdown decision source, metadata sidecar, programme state and roadmap.
+
 

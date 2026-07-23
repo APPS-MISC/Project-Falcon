@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000206
+title: "Builder Technical User Manuals"
+publisher: "Dubai Electricity and Water Authority"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.dewa.gov.ae/en/builder/useful-tools/user-manual"
+country_scope: UAE
+domain: "Dubai utility technical requirements"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Manual or connection-rule update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S026]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Current authority index for DEWA builder and infrastructure NOC manuals."

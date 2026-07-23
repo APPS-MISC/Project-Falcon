@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000226
+title: "District Cooling Metering Code"
+publisher: "Abu Dhabi Department of Energy"
+publication_date: "Effective 1 Nov 2023"
+source_tier: S1
+canonical_url: "https://www.doe.gov.ae/-/media/Project/DOE/Department-Of-Energy/Media-Center-Publications/Codes/District-Cooling-Metering-Code-ENG---NOV23.pdf"
+country_scope: UAE
+domain: "Abu Dhabi district cooling metering"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Code update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S046]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms district-cooling meter design, testing and data requirements."

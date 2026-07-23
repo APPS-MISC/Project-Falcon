@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000233
+title: "Temporary Access Permit for Building Construction Sites"
+publisher: "Roads and Transport Authority"
+publication_date: "Accessed 22 Jul 2026"
+source_tier: S1
+canonical_url: "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=304"
+country_scope: UAE
+domain: "Dubai construction access"
+status: "Validated"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "Permit service update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S053]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Confirms a separate permit is required for temporary construction-site access where applicable."

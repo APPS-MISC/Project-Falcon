@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000218
+title: "Pearl Building Rating System Version 1.0"
+publisher: "Abu Dhabi Department of Municipalities and Transport"
+publication_date: "Authority publication"
+source_tier: S1
+canonical_url: "https://www.dmt.gov.ae/-/media/Project/DMT/DMT/E-Library/0001-Manuals/PBRS/PBRS-Version-10.pdf"
+country_scope: UAE
+domain: "Abu Dhabi Estidama"
+status: "Validated - baseline"
+confidence: C4
+owner: "Technical Excellence / Regulatory Intelligence Lead"
+review_trigger: "System/bulletin update"
+used_by_assets: [PF-UAE-REG-AUT-0001]
+local_source_references: [PF-UAE-REG-AUT-0001:AUT-S038]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-22
+notes: "Provides the published Pearl Building Rating System baseline; current bulletins govern."
