@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000246
+title: "UAE Energy Strategy 2050"
+publisher: "UAE Government"
+publication_date: "Updated 2023"
+source_tier: S1
+canonical_url: "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/environment-and-energy/uae-energy-strategy-2050"
+country_scope: UAE
+domain: "UAE generation and clean-energy strategy"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual; earlier on strategy update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S030]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Provides the national clean-energy capacity and efficiency policy context; it does not prove site-specific grid availability."

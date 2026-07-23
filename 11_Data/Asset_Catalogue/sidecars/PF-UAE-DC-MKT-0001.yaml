@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-DC-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Data Centre Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [DC]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Mission-Critical Engineering Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-003
+issue_date: 2026-07-23
+evidence_cutoff: 2026-07-23
+review_due: 2026-10-23
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Data-centre-business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Data_Centre_Market_and_Technical_Baseline/registers/PF-UAE-DC-MKT-0001_UAE_Data_Centre_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Data_Centre_Market_and_Technical_Baseline/source/PF-UAE-DC-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-DC-MKT-0001_UAE_Data_Centre_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-DC-MKT-0001_UAE_Data_Centre_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-DC-MKT-0001_UAE_Data_Centre_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Data_Centre_Market_and_Technical_Baseline/registers/PF-UAE-DC-MKT-0001_UAE_Data_Centre_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Data_Centre_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 55ef00c1f8dfe66de66a537705e35433885a460adab7ac7fdb39a2ef4702e3ae
+  docx: d9bf9fd42de2133e08597f7438a9c88c0a215fb7bb6af0c42ae42cc4d305205b
+  pdf: d5e29b09c0916144e35a9399276e92667ee0263ba5701018244edb28e23ba45c
+  html: 47cb71d5178ec1901bd152734d0d9a7f496f0b9b1e9c34fb7d60ed90310d7caa
+  xlsx: 5ae48c996cc2034844ffcb0d55efe25ea098b4beacdc77bd24cfef051f82000c
+  csv: f2cc6d5ee4cd1d08f5f4ba3bec010fb8499ec62e3c24c64d12d9193037128c5a
+metadata_validation: Valid
+last_metadata_sync: 2026-07-23
+controlled_terminology:
+  DC: data_centres_and_mission_critical_facilities
+  DCL: district_cooling_and_central_energy
+  GWdc: photovoltaic_direct_current_nameplate_capacity
+control_notes:
+  - Published capacity measures use different scopes and must not be averaged or summed.
+  - Named projects are signals, not qualified opportunities.
+  - Consultancy-led specialist entry is active; full turnkey MEP delivery remains on HOLD.
+  - Point-of-action project, authority, utility, commercial and technical verification remains mandatory.

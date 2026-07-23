@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000247
+title: "Thermal Guidelines for Data Processing Environments reference card"
+publisher: "ASHRAE"
+publication_date: "5th edition reference"
+source_tier: S3
+canonical_url: "https://www.ashrae.org/file%20library/technical%20resources/bookstore/supplemental%20files/therm-gdlns-5th-r-e-refcard.pdf"
+country_scope: UAE
+domain: "Data-centre environmental envelopes"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "On new ASHRAE edition or errata"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S031]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports the recommended 18-27 degrees Celsius envelope for classes A1-A4; project equipment and owner criteria govern."

@@ -1,0 +1,5 @@
+﻿benchmark_id,as_of,geography,reported_mw,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+DC-CAP-001,2025-10-14,UAE,358,Current capacity,Reported current,Emirates NBD Research,DC-S021,C2,Do not sum,Secondary report; capacity methodology and IT-load boundary are not explicit.
+DC-CAP-002,2026-03-30,Abu Dhabi and Dubai,602,Total capacity,Total; live status not explicit,JLL,DC-S020,C3,Do not sum,Reputable market benchmark; not described as operational IT load.
+DC-CAP-003,2026-07-23,Khazna portfolio,673,Capacity across portfolio,Portfolio; live/ongoing mix not explicit,Khazna Data Centers,DC-S006,C3,Do not sum,"Operator portfolio measure, not a UAE market total and not necessarily live IT load."
+DC-CAP-004,2028,UAE,950,Forecast capacity,Forecast,Emirates NBD Research,DC-S021,C2,Scenario only,Secondary forecast; do not combine with project announcements without overlap reconciliation.

@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000242
+title: "Equinix to open its third data center in Dubai"
+publisher: "Equinix"
+publication_date: "30 May 2023"
+source_tier: S1
+canonical_url: "https://newsroom.equinix.com/2023-05-30-Equinix-to-open-its-third-data-center-in-Dubai-supporting-rapid-growth-in-the-MENA-region"
+country_scope: UAE
+domain: "Dubai colocation capacity and facility profile"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual; earlier on facility expansion or status change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S026]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms DX3's two-phase development, approximately 12,000 square metres and more than 1,800 cabinets; no MW is inferred."

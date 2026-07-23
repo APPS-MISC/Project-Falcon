@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000260
+title: "Khazna awarded Tier III Certification of Design Documents for Ajman facility"
+publisher: "Khazna Data Centers"
+publication_date: "2024"
+source_tier: S1
+canonical_url: "https://khaznadatacenters.com/press-release/khazna-awarded-tier-iii-certification-of-design-documents-for-ajman-uae-facility/"
+country_scope: UAE
+domain: "QAJ1 design and certification"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "On certification or project-status update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S044]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms QAJ1's 20 five-MW halls and Tier III design certification; the later project release governs completion timing."

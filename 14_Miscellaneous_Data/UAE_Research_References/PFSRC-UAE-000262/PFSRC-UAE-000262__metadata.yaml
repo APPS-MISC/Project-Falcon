@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000262
+title: "ICAO Council condemns unlawful airspace violations affecting civil aviation safety"
+publisher: "International Civil Aviation Organization"
+publication_date: "6 Apr 2026"
+source_tier: S1
+canonical_url: "https://www.icao.int/news/icao-council-condemns-iran-unlawful-airspace-violations-affecting-civil-aviation-safety"
+country_scope: UAE
+domain: "Regional airspace and logistics continuity"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Monthly; earlier on material airspace-status change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S046]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports a dated logistics and mobilisation watch item; it does not establish project cancellation or market closure."

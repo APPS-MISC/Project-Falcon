@@ -23,9 +23,11 @@ Where controlled sources conflict, stop and record the conflict. Do not silently
 - Phase `P1 - Country and Sector Evidence` is active.
 - UAE is the active geography.
 - KSA is deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks.
-- `PF-UAE-REG-AUT-0001` is the latest controlled UAE asset.
-- The next controlled asset is `PF-UAE-COM-ENV-0001 - UAE Commercial Contract and Payment Environment`.
+- `PF-UAE-DC-MKT-0001` is the latest controlled UAE asset.
+- The next controlled activity is the 90-day UAE data-centre opportunity-validation and business-plan pre-feasibility sprint; no new controlled asset ID is assigned yet.
 - Work on one controlled asset at a time unless the programme owner explicitly approves parallel delivery.
+- Controlled sector codes are distinct: `DC` means data centres and mission-critical facilities; `DCL` means district cooling and central energy. Never use standalone `DC` for district cooling.
+- When electrical notation is required, qualify `GWdc` as photovoltaic direct-current nameplate capacity and do not confuse it with the `DC` sector code.
 - The repository and stakeholder portal remain private Internal Strategic material.
 - Consultancy-led delivery is the active launch model; turnkey delivery remains on HOLD.
 - Opportunity qualification, outreach, credential commitment, registration acceptance and bid/no-bid decisions require accountable human approval.
@@ -79,5 +81,3 @@ A controlled asset is ready only when:
 5. publications open and have been visually checked;
 6. the branch contains only the intended scope; and
 7. the pull request records the decision use, evidence basis, limitations and validation performed.
-
-

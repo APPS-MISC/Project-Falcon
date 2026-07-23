@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000241
+title: "Introducing Stargate UAE"
+publisher: "OpenAI"
+publication_date: "22 May 2025"
+source_tier: S1
+canonical_url: "https://openai.com/index/introducing-stargate-uae/"
+country_scope: UAE
+domain: "Stargate UAE programme scope and partners"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Quarterly; earlier on partner, scope or delivery update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S025]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms the 1 GW Stargate cluster, first 200 MW target and named programme partners; construction status is controlled from the later WAM update."

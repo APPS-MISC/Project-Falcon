@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000261
+title: "United Arab Emirates Travel Advisory"
+publisher: "United States Department of State"
+publication_date: "3 Mar 2026"
+source_tier: S1
+canonical_url: "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html"
+country_scope: UAE
+domain: "Regional security and travel continuity"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Weekly while elevated; immediately on advisory change"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S045]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Dated external risk signal for travel, mobilisation, insurance and supply-chain continuity; it is not evidence that construction activity has stopped."

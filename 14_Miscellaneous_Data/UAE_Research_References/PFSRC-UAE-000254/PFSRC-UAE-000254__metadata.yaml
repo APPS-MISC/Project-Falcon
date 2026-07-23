@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000254
+title: "Water is local: generalities do not apply"
+publisher: "Uptime Institute"
+publication_date: "2023"
+source_tier: S3
+canonical_url: "https://journal.uptimeinstitute.com/water-is-local-generalities-do-not-apply/"
+country_scope: UAE
+domain: "Data-centre water strategy"
+status: "Validated"
+confidence: C3
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Annual; earlier on material technical update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S038]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Supports local water-context evaluation and consideration of waterless or hybrid heat rejection rather than generic technology preference."

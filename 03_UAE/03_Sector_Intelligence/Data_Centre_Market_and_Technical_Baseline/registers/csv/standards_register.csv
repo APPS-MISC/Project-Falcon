@@ -1,0 +1,9 @@
+﻿standard_id,reference,application,control_rule,source_refs
+DC-STD-001,ASHRAE Thermal Guidelines for Data Processing Environments,"Environmental classes, recommended and allowable envelopes",Use the current licensed guidance and equipment class; do not treat 18-27 degrees Celsius as a universal room setpoint.,DC-S031
+DC-STD-002,ASHRAE liquid-cooling guidance,Liquid-ready architecture and thermal-system integration,"Confirm technology, fluid, water quality, CDU, leak and serviceability requirements with owner/OEM.",DC-S032|DC-S033
+DC-STD-003,ANSI/TIA-942,"Site, architectural, electrical, mechanical, fire, telecom and security infrastructure",Owner scope and current licensed edition govern; certification must be separately evidenced.,DC-S034
+DC-STD-004,ISO/IEC 22237 series,Data-centre facilities and infrastructure lifecycle,Use current licensed parts applicable to the agreed scope.,DC-S035
+DC-STD-005,ISO/IEC 30134-2,Power usage effectiveness,"Declare boundary, category, period and exclusions.",DC-S036
+DC-STD-006,ISO/IEC 30134-9,Water usage effectiveness,"Declare boundary, water source, period and exclusions.",DC-S037
+DC-STD-007,Uptime Institute Tier criteria,Topology and operational sustainability where contractually selected,Do not use Tier labels generically or claim certification without facility/scope evidence.,DC-S006|DC-S045
+DC-STD-008,UAE/emirate authority codes and project NOCs,"Legal, fire, utility, environmental and construction approvals",Apply PF-UAE-REG-AUT-0001 and confirm plot-specific competent authorities before design release.,PF-UAE-REG-AUT-0001

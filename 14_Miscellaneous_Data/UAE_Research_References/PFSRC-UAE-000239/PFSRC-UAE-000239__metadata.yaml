@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000239
+title: "Microsoft, G42 accelerate UAE's digital future with major data centre expansion"
+publisher: "Emirates News Agency"
+publication_date: "2026"
+source_tier: S1
+canonical_url: "https://www.wam.ae/en/article/bmkc5tz-microsoft-g42-accelerate-uae%E2%80%99s-digital-future-with"
+country_scope: UAE
+domain: "Microsoft/G42/Khazna data-centre expansion"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Monthly until capacity is online; earlier on project or partner update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S023]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms a 200 MW expansion through Khazna, with capacity beginning to come online before the end of 2026."

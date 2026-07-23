@@ -1,0 +1,13 @@
+﻿organisation,role,priority,engagement,service_relevance,source_refs
+Khazna Data Centers,Operator/developer,A1,Owner/developer validation,All priority packages,DC-S006|DC-S022|DC-S043|DC-S044
+G42,AI/cloud sponsor and programme actor,A1,Programme mapping,"AI cooling, energy integration, IST",DC-S023|DC-S024|DC-S025
+du / EITC,Operator/developer,A1,Project qualification,Hyperscale design assurance and commissioning,DC-S001|DC-S008
+Moro Hub / Digital DEWA,Operator,A2,Operational optimisation,"PUE/WUE, controls, retrofit",DC-S002|DC-S009
+Equinix,Colocation operator,A2,Operator discovery,"Retrofit, energy/water, commissioning",DC-S026|DC-S027
+ALEC,Main contractor,A2,Delivery-partner route,Specialist design/commissioning subcontract,DC-S016
+AESG,Specialist consultant/commissioning,A2,Competitor/partner assessment,Commissioning and sustainability,DC-S015
+Schneider Electric,Technology/OEM,A2,Partner development,"Power, controls, liquid cooling ecosystem",DC-S019
+Honeywell,Controls technology,A3,Partner development,BMS and analytics,DC-S018
+Johnson Controls,Cooling/controls technology,A3,Partner development,Cooling and optimisation,DC-S017
+AECOM / AtkinsRéalis / WSP / Jacobs,Multidisciplinary consultants,A2,Competitor and subconsultant routes,"Owner's engineer, design and programme delivery",DC-S010|DC-S011|DC-S012|DC-S013
+Turner & Townsend,Cost/PMC gatekeeper,A2,Cost and programme benchmark partner,Cost validation and project controls,DC-S014|DC-S042

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "as_of_date": "2026-07-22",
+  "as_of_date": "2026-07-23",
   "classification": "Internal Strategic",
   "programme": {
     "name": "Project Falcon",
@@ -23,38 +23,38 @@
       {
         "geography": "KSA",
         "status": "deferred",
-        "reason": "Deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks."
+        "reason": "Deferred until the UAE data-centre validation sprint and Gate M1 readiness checks are complete."
       }
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review of the controlled UAE authority, code and approval-pathway baseline; commercial environment is next",
+    "activity": "Stakeholder review of the UAE data-centre market and technical baseline; 90-day opportunity validation and business-plan pre-feasibility is next",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-REG-AUT-0001",
-      "title": "UAE Authority Code and Approval Pathway",
+      "asset_id": "PF-UAE-DC-MKT-0001",
+      "title": "UAE Data Centre Market and Technical Baseline",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
-      "asset_id": "PF-UAE-COM-ENV-0001",
-      "title": "UAE Commercial Contract and Payment Environment",
+      "asset_id": "",
+      "title": "UAE Data-Centre Opportunity Validation and Business-Plan Pre-Feasibility",
       "status": "next"
     }
   },
   "portfolio_snapshot": {
-    "controlled_assets": 19,
+    "controlled_assets": 20,
     "asset_status": {
       "approved": 6,
       "published": 2,
-      "stakeholder_review": 11
+      "stakeholder_review": 12
     },
     "metadata_status": {
-      "valid": 9,
-      "sidecar_prepared": 8,
+      "valid": 11,
+      "sidecar_prepared": 7,
       "prepared": 2
     },
-    "evidence_sources": 235,
-    "source_relationships": 321,
-    "derived_figures": 57
+    "evidence_sources": 262,
+    "source_relationships": 367,
+    "derived_figures": 63
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -66,13 +66,14 @@
   },
   "readiness_assessment": {
     "future_agent_can_continue": true,
-    "assessment": "Operational with controlled programme state, roadmap, metadata profile, evidence registers and repository validation. Human approval remains mandatory for controlled decisions.",
+    "assessment": "Operational with a controlled UAE data-centre market and technical baseline. Public evidence supports a 90-day validation sprint, not an investment commitment or turnkey launch.",
     "priority_gaps": [
-      "Complete stakeholder review of current UAE Issue 0.1 assets.",
-      "Validate Dubai and Abu Dhabi pre-application pathways with the competent authorities before project reliance.",
-      "Assign owners and validate the first 12 A1 accounts and six P1 opportunity signals.",
-      "Complete the private credential dossier and access-controlled relationship annex.",
-      "Prepare PF-UAE-COM-ENV-0001 and assess UAE Gate M1 readiness after authority and commercial controls are complete."
+      "Resolve project identities and overlaps before capacity aggregation.",
+      "Map delivery teams, residual packages and access routes for priority projects.",
+      "Verify Climatech mission-critical credentials and named accountable staff.",
+      "Select electrical/ICT, liquid-cooling and commissioning partners.",
+      "Validate fees, liability, payment, staffing and working-capital assumptions against real packages.",
+      "Hold a human sector go/hold/redirect gate before the full business plan."
     ]
   },
   "canonical_registers": {
@@ -81,5 +82,10 @@
     "source_usage_map": "14_Miscellaneous_Data/UAE_Research_References/SOURCE_USAGE_MAP.csv",
     "figure_index": "14_Miscellaneous_Data/UAE_Research_References/DERIVED_FIGURE_INDEX.csv",
     "roadmap": "00_Programme_Management/Programme_Control/ROADMAP.csv"
+  },
+  "controlled_terminology": {
+    "DC": "Data centres and mission-critical facilities",
+    "DCL": "District cooling and central energy",
+    "GWdc": "Photovoltaic direct-current nameplate capacity"
   }
 }

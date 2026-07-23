@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000240
+title: "G42 advances construction of Stargate UAE AI Infrastructure Cluster"
+publisher: "Emirates News Agency"
+publication_date: "2026"
+source_tier: S1
+canonical_url: "https://www.wam.ae/en/article/bm8fieb-g42-advances-construction-stargate-uae"
+country_scope: UAE
+domain: "Stargate UAE construction status"
+status: "Validated"
+confidence: C4
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Monthly until first-phase delivery; earlier on project update"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S024]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Confirms the first 200 MW is under construction, long-lead equipment is procured, MEP design is being finalised and delivery is planned in 2026."

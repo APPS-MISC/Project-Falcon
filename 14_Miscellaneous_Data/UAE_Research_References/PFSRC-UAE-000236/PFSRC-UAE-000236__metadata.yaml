@@ -1,0 +1,18 @@
+source_id: PFSRC-UAE-000236
+title: "EMEA year end data centre report 2025"
+publisher: "JLL"
+publication_date: "30 Mar 2026"
+source_tier: S2
+canonical_url: "https://www.jll.com/en-uk/insights/emea-data-centre-report"
+country_scope: UAE
+domain: "Data-centre market capacity and pipeline"
+status: "Validated"
+confidence: C3
+owner: "Sector Intelligence / Mission-Critical Engineering Lead"
+review_trigger: "Quarterly; earlier on material market-report revision"
+used_by_assets: [PF-UAE-DC-MKT-0001]
+local_source_references: [PF-UAE-DC-MKT-0001:DC-S020]
+snapshot_status: Link and metadata only
+access_class: Public link
+captured_at: 2026-07-23
+notes: "Provides a reputable market benchmark: Abu Dhabi and Dubai account for 602 MW of 'total capacity'; the definition is not treated as operational IT load."
