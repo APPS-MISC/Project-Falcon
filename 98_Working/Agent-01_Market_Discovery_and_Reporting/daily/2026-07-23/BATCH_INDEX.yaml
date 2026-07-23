@@ -3,7 +3,7 @@ batch_date: 2026-07-23
 timezone: Australia/Sydney
 geography: UAE
 agent: Agent-01
-status: draft
+status: draft_working_handoff
 run_number: 1
 day_number: 1
 sectors:
@@ -53,6 +53,10 @@ controls:
   controlled_asset_modified: false
   human_approval_obtained: false
   repository_validator_run: true
+  git_branch: agent/agent-01-market-discovery-20260723
+  git_commit: 2bb072d
+  git_push: completed
+  draft_pull_request: https://github.com/APPS-MISC/Project-Falcon/pull/16
   known_conflicts:
     - Global Aligned Data Centers capacity and capital are not UAE capacity or UAE addressable work; retained only as ecosystem signal.
     - Announced, planned, awarded and operational stages are intentionally kept separate.

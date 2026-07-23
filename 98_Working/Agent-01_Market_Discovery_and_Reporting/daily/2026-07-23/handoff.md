@@ -27,4 +27,10 @@ All claims are labelled sourced facts with source IDs, as-of dates, confidence, 
 ## Validation and Git handoff
 Validator output is saved in `validation.txt`. Controlled assets, programme state, roadmap, manifests, sidecars, publications, stakeholder portal and `main` were not modified by this batch. The working tree contained pre-existing unrelated modifications/untracked files before batch creation; they were excluded from the daily commit.
 
-Branch/commit/PR status will be appended after validation and GitHub handoff.
+### Final Git handoff
+- Focused branch: `agent/agent-01-market-discovery-20260723`
+- Commit: `2bb072d`
+- Push: completed to `origin/agent/agent-01-market-discovery-20260723`
+- Draft pull request: https://github.com/APPS-MISC/Project-Falcon/pull/16
+- Validator: PASS; full output in `validation.txt`.
+- Excluded: all pre-existing unrelated modifications and untracked files, controlled assets, programme state, roadmap, manifests, sidecars, publications, stakeholder portal and `main`.
