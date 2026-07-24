@@ -1,0 +1,39 @@
+batch_id: A02-20260724
+batch_date: 2026-07-24
+timezone: Australia/Sydney
+geography: KSA
+agent: Agent-02
+day: 1
+status: draft
+sectors: [DC, DCL, AP, RLT, HC, CMR, INF, IND]
+scope:
+  primary_focus: KSA market discovery and business-report inputs
+  enhanced_focus: DC
+  cross_sector_topics: [policy_and_regulation, investment_and_economy, procurement_and_pipeline, technical_and_energy, commercial_models, competitors_and_supply_chain, risks_and_disconfirming_evidence]
+coverage:
+  search_start: "2026-07-24 19:34 AEST"
+  search_end: "2026-07-24 20:03 AEST"
+  sources_captured: 23
+  claims_captured: 9
+  opportunities_captured: 9
+  sector_notes_complete: true
+  candidates_screened: 22
+  retained: 20
+  new: 19
+  updated: 0
+  corroborating: 0
+  conflicts: 1
+  gap_followup: 0
+  duplicates: 0
+  irrelevant: 2
+controls:
+  controlled_asset_modified: false
+  human_approval_obtained: false
+  repository_validator_run: true
+  known_conflicts:
+    - "Renewable programme milestones require current-status verification; announced/planned is not tender/award."
+    - "SPA Hexagon and MODON records require direct-source verification."
+  limitations:
+    - "Targeted search, not exhaustive KSA coverage."
+    - "No authenticated Etimad search or tender-package review."
+    - "Most package, owner, design-team, technical and commercial details remain gaps."

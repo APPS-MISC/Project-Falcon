@@ -1,0 +1,9 @@
+sector_code,sector_name,enterprise_source,active_geography,primary_working_path,notes
+DC,Data centres and mission-critical facilities,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/DC,Enhanced focus; no controlled KSA asset exists yet
+DCL,District cooling and central energy plants,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/DCL,Do not use DC as shorthand
+AP,Airports,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/AP,
+RLT,Metro and rail,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/RLT,
+HC,Healthcare,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/HC,
+CMR,Commercial mixed-use and hospitality,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/CMR,
+INF,Infrastructure and government facilities,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/INF,
+IND,Industrial facilities,02_Enterprise_Architecture/EOM/source/PF-GLB-EA-EOM-0001.md,KSA,sectors/IND,
