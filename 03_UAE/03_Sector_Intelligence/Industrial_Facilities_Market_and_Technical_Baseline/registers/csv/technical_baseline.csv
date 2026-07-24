@@ -1,0 +1,7 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+IND-TECH-001,Industrial utilities,UAE project-specific conditions,"Power, steam, cooling, compressed air, water and drainage","Reliability, metering and future capacity",IND-S001,C3
+IND-TECH-002,Process-adjacent buildings,UAE project-specific conditions,"MEP, hazardous areas and fire interfaces",Licensed-process boundary and specialist sign-off,IND-S001,C3
+IND-TECH-003,Environmental performance,UAE project-specific conditions,"Emissions, waste, effluent and resource efficiency",Permit conditions and monitoring,IND-S001,C3
+IND-TECH-004,Reliability and maintainability,UAE project-specific conditions,"Criticality, spares, access and lifecycle strategy",Owner availability requirements,IND-S001,C3
+IND-TECH-005,Construction completion and start-up,UAE project-specific conditions,"Systemisation, turnover, commissioning and readiness",Process-owner and OEM acceptance,IND-S001,C3
+IND-TECH-006,Decarbonisation,UAE project-specific conditions,"Heat recovery, electrification and energy optimisation","Safe, bankable and measurable interventions",IND-S001,C3

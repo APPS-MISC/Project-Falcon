@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+IND-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,"Map TA'ZIZ, ADNOC and KEZAD residual package routes.",Sector Intelligence Lead,Owner/package register,Evidence gate,Not started
+IND-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,"Revalidate supplier, ICV and technical qualification gates.",Commercial Lead,Access checklist,Evidence gate,Not started
+IND-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,"Audit industrial, process-safety and commissioning credentials.",Engineering Lead,Capability boundary matrix,Evidence gate,Not started
+IND-ACT-004,15–45 days,2026-07-27,2026-10-24,P1,Select environmental and high-hazard specialist partners.,Opportunity Lead,Partner shortlist,Evidence gate,Not started
+IND-ACT-005,30–60 days,2026-07-27,2026-10-24,P1,Prepare industrial utilities and readiness propositions.,Technical Lead,Controlled service sheets,Evidence gate,Not started
+IND-ACT-006,60–90 days,2026-07-27,2026-10-24,P1,"Gate pursuits against access, process risk and localisation.",Programme Sponsor,Proceed/hold decisions,Evidence gate,Not started

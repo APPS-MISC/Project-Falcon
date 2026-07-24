@@ -1,5 +1,23 @@
 # Project Falcon Change Log
 
+## 2026-07-24 - Seven additional controlled UAE sector baselines
+
+### Added
+
+- Separate Issue 0.1 market and technical baselines for district cooling, airports, metro and rail, healthcare, commercial/mixed-use/hospitality, infrastructure/government facilities and industrial facilities.
+- Seven DOCX, PDF and portable HTML publications; seven 15-sheet operational registers; sector CSV registers; seven derived project-stage figures.
+- 39 new official link-and-metadata source records and 90 source-to-asset relationships.
+
+### Updated
+
+- Asset catalogue, source manifest, usage map, figure index, programme state, roadmap, repository guidance, Agent-01 sector register and stakeholder portal.
+- Current sequence now requires sector-specific validation and comparative prioritisation before business-plan feasibility.
+
+### Control note
+
+- Named projects and announced programme values are market signals, not qualified opportunities or addressable engineering revenue.
+- No bid, capital commitment, statutory submission, turnkey launch or accountable specialist role is authorised by these stakeholder-review assets.
+
 ## 2026-07-23 - PF-UAE-DC-MKT-0001 controlled data-centre sector baseline
 
 ### Added

@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+IND-RSK-001,"Offtakes, investments and awards may be summed.",5,5,25,Keep heterogeneous commitments separate.,New evidence or pursuit decision,Sector Intelligence Lead
+IND-RSK-002,Core EPC packages may already be awarded.,5,3,15,"Validate residual owner, utility and commissioning scopes.",New evidence or pursuit decision,Sector Intelligence Lead
+IND-RSK-003,Process-safety scope exceeds competence.,3,5,15,Hold accountable process roles without specialists.,New evidence or pursuit decision,Sector Intelligence Lead
+IND-RSK-004,ICV/localisation limits access.,4,4,16,Develop local partner and supply-chain strategy.,New evidence or pursuit decision,Sector Intelligence Lead
+IND-RSK-005,Environmental obligations continue into operations.,4,5,20,"Design monitoring, change control and permit compliance.",New evidence or pursuit decision,Sector Intelligence Lead

@@ -1,0 +1,5 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+RLT-BMK-001,2026-07-24,UAE / stated geography,30 km,Blue Line route,Awarded/under construction,Dubai RTA,RLT-S001,C3,Do not sum unless identical scope,14 stations
+RLT-BMK-002,2026-07-24,UAE / stated geography,42 km,Gold Line route,Approved/pre-tender,Dubai RTA / GDMO,RLT-S001,C3,Do not sum unless identical scope,18 stations
+RLT-BMK-003,2026-07-24,UAE / stated geography,900 km,National rail network,Freight operational; passenger rollout,Etihad Rail,RLT-S001,C3,Do not sum unless identical scope,Do not add to metro route
+RLT-BMK-004,2026-07-24,UAE / stated geography,238 km,Hafeet Rail,40% complete Apr 2026,Hafeet Rail / ADMO,RLT-S001,C3,Do not sum unless identical scope,Cross-border system

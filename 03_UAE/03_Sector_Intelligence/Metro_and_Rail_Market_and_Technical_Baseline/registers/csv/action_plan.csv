@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+RLT-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,Map Gold Line procurement governance and adviser appointments.,Sector Intelligence Lead,Pre-tender account map,Evidence gate,Not started
+RLT-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,Revalidate Blue Line residual package status.,Client Development Lead,Qualified residual-scope register,Evidence gate,Not started
+RLT-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,Audit rail systems and safety credentials.,Rail Technical Lead,Capability evidence matrix,Evidence gate,Not started
+RLT-ACT-004,15–45 days,2026-07-27,2026-10-24,P1,"Identify tunnel, station and commissioning partners.",Engineering Lead,Approved partner shortlist,Evidence gate,Not started
+RLT-ACT-005,30–60 days,2026-07-27,2026-10-24,P1,Engage RTA/Etihad ecosystem accounts.,Opportunity Lead,Discovery records,Evidence gate,Not started
+RLT-ACT-006,60–90 days,2026-07-27,2026-10-24,P1,"Gate pursuits against competence, access and liability.",Programme Sponsor,Proceed/hold decisions,Evidence gate,Not started

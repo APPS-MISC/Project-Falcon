@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+CMR-RSK-001,GDV and owner award values may be treated as addressable revenue.,5,5,25,Keep programme value outside fee models.,New evidence or pursuit decision,Sector Intelligence Lead
+CMR-RSK-002,Portfolio statistics may be mislabelled as hospitality-only.,4,4,16,Retain source scope and asset-class caveat.,New evidence or pursuit decision,Sector Intelligence Lead
+CMR-RSK-003,Live-asset works may disrupt operations.,4,4,16,"Require phasing, logistics and shutdown controls.",New evidence or pursuit decision,Sector Intelligence Lead
+CMR-RSK-004,Generic service proposition is undifferentiated.,4,4,16,"Lead with complex, performance and live-asset capability.",New evidence or pursuit decision,Sector Intelligence Lead
+CMR-RSK-005,Announced projects may lack accessible packages.,4,3,12,"Validate buyer, team and tender status.",New evidence or pursuit decision,Sector Intelligence Lead

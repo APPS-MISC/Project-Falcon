@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+HC-CAPAB-001,Health-facility planning and briefing,4,2,3,4.2,Lead with clinical planner,Verified clinical-planning credentials,"Validate references, partners and accountability"
+HC-CAPAB-002,Healthcare MEP and infection-control design,4,2,3,4.2,Lead/partner,Hospital references and validation protocols,"Validate references, partners and accountability"
+HC-CAPAB-003,"Critical power, gases and water hygiene",4,2,3,4.2,Specialist,Qualified medical-gas and water specialists,"Validate references, partners and accountability"
+HC-CAPAB-004,Equipment/OEM coordination,4,2,3,4.2,Lead integrator,Vendor data and interface management,"Validate references, partners and accountability"
+HC-CAPAB-005,Commissioning and licensing evidence,4,2,3,4.2,Lead/partner,Independent validation competence,"Validate references, partners and accountability"
+HC-CAPAB-006,Particle-therapy interfaces,4,2,3,2.0,Partner-only,"Radiation, OEM and clinical specialists","Validate references, partners and accountability"

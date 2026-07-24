@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+RLT-RSK-001,Sponsor values and ridership forecasts may be treated as realised opportunity.,5,5,25,Keep forecasts and programme values outside addressable revenue.,New evidence or pursuit decision,Sector Intelligence Lead
+RLT-RSK-002,Route kilometres from different systems may be aggregated.,4,4,16,Report each network and scope separately.,New evidence or pursuit decision,Sector Intelligence Lead
+RLT-RSK-003,Federal and local safety regimes may be conflated.,3,5,15,Apply jurisdiction matrix and legal review.,New evidence or pursuit decision,Sector Intelligence Lead
+RLT-RSK-004,Awarded prime packages reduce accessible scope.,5,3,15,Require named residual package and buyer.,New evidence or pursuit decision,Sector Intelligence Lead
+RLT-RSK-005,Safety-critical work exceeds evidenced competence.,3,5,15,Hold accountable roles until credentials and partners are verified.,New evidence or pursuit decision,Sector Intelligence Lead

@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-INF-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Infrastructure and Government Facilities Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [INF]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Infrastructure and PPP Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-009
+issue_date: 2026-07-24
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/registers/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/source/PF-UAE-INF-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/registers/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 5e039915f11e3984870ef25508eaeb8bb71ec4ff7af61cf2072943262fa1a31a
+  docx: f14740b7f856fab3b7c43c3935aa0cefcb9752bec055917a435a3e2a8b4bfc12
+  pdf: c404590d6706ba9bdf246139ed3c4f8a4732609d182509a57287561b1e085969
+  html: 3299e4b9c18f75ace8aa749b0e8be4a7dc1ac14b86f511aed9d0b23638919b43
+  xlsx: a6abe84af4a92e3474cf41580df29e822b7c25b7da8fe8ee688c6dc15f058b47
+  csv: 5a0131b776f51f5bf3b0062a1bf90439a8004933bca9e421f3401c6dc052446e
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 12
+  reused_sources: 10
+  new_sources: 2
+control_notes:
+  - Named projects are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

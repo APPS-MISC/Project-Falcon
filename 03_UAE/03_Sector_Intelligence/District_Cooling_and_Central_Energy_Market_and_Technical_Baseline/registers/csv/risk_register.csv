@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+DCL-RSK-001,Capacity measures are definitionally inconsistent.,5,4,20,"Tag every RT figure by connected, contracted, production, planned or concession scope.",New evidence or pursuit decision,Sector Intelligence Lead
+DCL-RSK-002,Project announcements may not expose open packages.,4,4,16,"Require buyer, package and procurement-route confirmation.",New evidence or pursuit decision,Sector Intelligence Lead
+DCL-RSK-003,Dubai and Abu Dhabi requirements may be conflated.,3,5,15,Maintain emirate-specific regulatory matrices.,New evidence or pursuit decision,Sector Intelligence Lead
+DCL-RSK-004,Forecast construction dates may have passed without confirmation.,4,3,12,Use dated stage evidence and live revalidation triggers.,New evidence or pursuit decision,Sector Intelligence Lead
+DCL-RSK-005,Performance guarantees may create uncapped delivery risk.,3,5,15,"Define measurable boundaries, reliance and liability before bid.",New evidence or pursuit decision,Sector Intelligence Lead

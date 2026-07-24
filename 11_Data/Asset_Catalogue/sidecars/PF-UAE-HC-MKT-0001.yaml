@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-HC-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Healthcare Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [HC]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Healthcare Engineering Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-007
+issue_date: 2026-07-24
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/registers/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/source/PF-UAE-HC-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/registers/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 3528ced5e576f6195980c9abda6d0063405dec169426426cfe72a0d52ac5cd7b
+  docx: 759547248055765bdf030a68a69320d39ea2bc502287023ecb4c44467720b097
+  pdf: 90e5fbf525910875c5f304eae072e61a2405ab2151c4f238a505b62ebe6e718f
+  html: 9f70ce8cb981bee620cc39fbfafd6b97274a0198d1f3ba1a3b6958e859b73cf1
+  xlsx: 04ac63f3727018056866600f650dab8fac95c67ab494748558c3597139383124
+  csv: d8aa96a80922fcef5e614def3ac071f927f3298ce8ca141a225d4ecfc05317b1
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 14
+  reused_sources: 7
+  new_sources: 7
+control_notes:
+  - Named projects are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+CMR-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,Map Marsa and major developer delivery teams.,Sector Intelligence Lead,Account and stage register,Evidence gate,Not started
+CMR-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,Identify live-asset and hospitality references.,Engineering Lead,Credential matrix,Evidence gate,Not started
+CMR-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,Confirm Aldar/MAF supplier and ICV routes.,Client Development Lead,Procurement access map,Evidence gate,Not started
+CMR-ACT-004,15–45 days,2026-07-27,2026-10-24,P1,Prepare live-retrofit and high-performance MEP propositions.,Technical Lead,Two controlled service sheets,Evidence gate,Not started
+CMR-ACT-005,30–60 days,2026-07-27,2026-10-24,P1,Hold owner/operator discovery meetings.,Opportunity Lead,Account intelligence notes,Evidence gate,Not started
+CMR-ACT-006,60–90 days,2026-07-27,2026-10-24,P1,"Gate pursuits against access, differentiation and risk.",Programme Sponsor,Proceed/hold decisions,Evidence gate,Not started

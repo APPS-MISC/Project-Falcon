@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+INF-RSK-001,PPP and housing values may be treated as addressable fees.,5,5,25,Prohibit capital-value-to-fee conversion without package evidence.,New evidence or pursuit decision,Sector Intelligence Lead
+INF-RSK-002,Announced pipeline may lack project-level procurement dates.,4,4,16,Track individual EOI/RFP and adviser appointments.,New evidence or pursuit decision,Sector Intelligence Lead
+INF-RSK-003,Federal and emirate procurement rules may be conflated.,3,5,15,Maintain jurisdiction-specific route maps.,New evidence or pursuit decision,Sector Intelligence Lead
+INF-RSK-004,Independent roles may create conflicts or liability.,3,5,15,"Define role, reliance, duty and independence before appointment.",New evidence or pursuit decision,Sector Intelligence Lead
+INF-RSK-005,Climate and lifecycle performance may be under-specified.,4,4,16,Use measurable resilience and handback requirements.,New evidence or pursuit decision,Sector Intelligence Lead

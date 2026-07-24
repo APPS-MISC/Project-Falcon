@@ -1,0 +1,7 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+INF-TECH-001,PPP output specification,UAE project-specific conditions,"Performance, availability and handback requirements",Bankable and measurable obligations,INF-S001,C3
+INF-TECH-002,Reference design,UAE project-specific conditions,"Scope definition, interfaces and approvals",Avoid over-prescription of bidder solutions,INF-S001,C3
+INF-TECH-003,Climate and flood resilience,UAE project-specific conditions,"Hydrology, criticality and emergency operation",Future climate and maintenance,INF-S001,C3
+INF-TECH-004,Programme assurance,UAE project-specific conditions,"Controls, interfaces, change and configuration",Transparent decisions and audit trail,INF-S001,C3
+INF-TECH-005,Contract administration,UAE project-specific conditions,"Records, early warning and dispute avoidance","ADGCC-aligned, non-legal role",INF-S001,C3
+INF-TECH-006,Commissioning and handover,UAE project-specific conditions,"Asset information, training and operational readiness",Lifecycle and operator acceptance,INF-S001,C3

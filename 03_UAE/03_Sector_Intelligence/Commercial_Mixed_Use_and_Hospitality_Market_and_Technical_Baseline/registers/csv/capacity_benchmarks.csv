@@ -1,0 +1,5 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+CMR-BMK-001,2026-07-24,UAE / stated geography,19.59m,Dubai overnight visitors,2025,DET / GDMO,CMR-S001,C3,Do not sum unless identical scope,Up 5%
+CMR-BMK-002,2026-07-24,UAE / stated geography,"154,264",Dubai hotel rooms,Year-end 2025,DET / GDMO,CMR-S001,C3,Do not sum unless identical scope,Across 827 establishments
+CMR-BMK-003,2026-07-24,UAE / stated geography,80.7%,Dubai hotel occupancy,2025,DET / GDMO,CMR-S001,C3,Do not sum unless identical scope,Operating demand indicator
+CMR-BMK-004,2026-07-24,UAE / stated geography,44.85m,Dubai occupied room nights,2025,DET / GDMO,CMR-S001,C3,Do not sum unless identical scope,Not a construction metric

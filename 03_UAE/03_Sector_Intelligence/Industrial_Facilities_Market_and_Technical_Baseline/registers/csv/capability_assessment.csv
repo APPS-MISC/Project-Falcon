@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+IND-CAPAB-001,Owner's engineering and design assurance,4,2,3,4.2,Lead/partner,Industrial references and process-boundary control,"Validate references, partners and accountability"
+IND-CAPAB-002,Industrial utilities and energy systems,4,2,3,4.2,Lead,Reliability and owner standards,"Validate references, partners and accountability"
+IND-CAPAB-003,Environmental and resource-efficiency support,4,2,3,4.2,Lead with specialist,Licensed environmental competence,"Validate references, partners and accountability"
+IND-CAPAB-004,Hazardous-area/fire coordination,4,2,3,3.4,Partner-led,Certified specialists,"Validate references, partners and accountability"
+IND-CAPAB-005,Commissioning and start-up readiness,4,2,3,4.2,Lead/partner,Systemisation and process-owner integration,"Validate references, partners and accountability"
+IND-CAPAB-006,High-hazard process design,4,2,3,2.0,Hold,Process licensor and specialist credentials,"Validate references, partners and accountability"
