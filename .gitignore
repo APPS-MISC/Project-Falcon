@@ -3,6 +3,7 @@
 *.temp
 *.bak
 *.log
+.DS_Store
 
 # Microsoft Office temporary files
 ~$*.docx
@@ -19,9 +20,40 @@ Desktop.ini
 # Generated working files
 98_Working/*
 !98_Working/.gitkeep
-# Agent-01 is an explicitly retained evidence-capture workspace.
+# Agent workspaces retain structured intelligence only. Directory exceptions are
+# required so Git can reach the explicitly allowed text-based file types below.
 !98_Working/Agent-01_Market_Discovery_and_Reporting/
-!98_Working/Agent-01_Market_Discovery_and_Reporting/**
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.md
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.csv
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.yaml
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.yml
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.json
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/*.txt
+!98_Working/Agent-01_Market_Discovery_and_Reporting/**/.gitkeep
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.md
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.csv
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.yaml
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.yml
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.json
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/*.txt
+!98_Working/Agent-02_KSA_Market_Discovery_and_Reporting/**/.gitkeep
+
+# Raw captures and archive payloads remain local. Promote decision-critical
+# evidence through the controlled source-manifest and evidence-pack process.
+98_Working/Agent-*/**/raw/
+98_Working/Agent-*/**/raw_evidence/
+98_Working/Agent-*/**/archives/
+98_Working/Agent-*/**/*.html
+98_Working/Agent-*/**/*.htm
+98_Working/Agent-*/**/*.mhtml
+98_Working/Agent-*/**/*.warc
+98_Working/Agent-*/**/*.zip
+98_Working/Agent-*/**/*.7z
+98_Working/Agent-*/**/*.tar
+98_Working/Agent-*/**/*.gz
 
 # Archive contents are not actively versioned
 99_Archive/*

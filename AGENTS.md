@@ -23,8 +23,8 @@ Where controlled sources conflict, stop and record the conflict. Do not silently
 - Phase `P1 - Country and Sector Evidence` is active.
 - UAE is the active geography.
 - KSA is deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks.
-- `PF-UAE-DC-MKT-0001` is the latest controlled UAE asset.
-- The next controlled activity is the 90-day UAE data-centre opportunity-validation and business-plan pre-feasibility sprint; no new controlled asset ID is assigned yet.
+- The latest controlled UAE sector package comprises eight Issue 0.1 baselines: `PF-UAE-DC-MKT-0001`, `PF-UAE-DCL-MKT-0001`, `PF-UAE-AP-MKT-0001`, `PF-UAE-RLT-MKT-0001`, `PF-UAE-HC-MKT-0001`, `PF-UAE-CMR-MKT-0001`, `PF-UAE-INF-MKT-0001` and `PF-UAE-IND-MKT-0001`.
+- The next controlled sequence is the supporting UAE completed-project and active-project registers followed by `PF-UAE-MKT-OUT-0001` Issue 0.2 multi-sector opportunity synthesis; sector validation remains required and no opportunity, bid or investment decision is authorised by this sequence.
 - Work on one controlled asset at a time unless the programme owner explicitly approves parallel delivery.
 - Controlled sector codes are distinct: `DC` means data centres and mission-critical facilities; `DCL` means district cooling and central energy. Never use standalone `DC` for district cooling.
 - When electrical notation is required, qualify `GWdc` as photovoltaic direct-current nameplate capacity and do not confuse it with the `DC` sector code.
