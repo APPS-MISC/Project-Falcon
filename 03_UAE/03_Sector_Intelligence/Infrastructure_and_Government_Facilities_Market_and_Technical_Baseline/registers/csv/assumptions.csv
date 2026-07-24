@@ -1,0 +1,5 @@
+﻿assumption_id,category,assumption,basis,sensitivity,validation
+INF-ASM-001,Opportunity,Named projects do not imply open or accessible packages.,Control assumption,High,Owner and procurement confirmation
+INF-ASM-002,Market sizing,Published programme values are not addressable engineering revenue.,Control assumption,High,Package-level commercial evidence
+INF-ASM-003,Capability,Required credentials can be evidenced or partnered.,Planning assumption,High,Credential and partner audit
+INF-ASM-004,Commercial,"Liability, payment and working-capital terms are acceptable.",Planning assumption,High,Tender-specific review

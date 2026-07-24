@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-RLT-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Metro and Rail Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [RLT]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Rail Systems Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-006
+issue_date: 2026-07-24
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Metro_and_Rail_Market_and_Technical_Baseline/registers/PF-UAE-RLT-MKT-0001_UAE_Metro_and_Rail_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Metro_and_Rail_Market_and_Technical_Baseline/source/PF-UAE-RLT-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-RLT-MKT-0001_UAE_Metro_and_Rail_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-RLT-MKT-0001_UAE_Metro_and_Rail_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-RLT-MKT-0001_UAE_Metro_and_Rail_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Metro_and_Rail_Market_and_Technical_Baseline/registers/PF-UAE-RLT-MKT-0001_UAE_Metro_and_Rail_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Metro_and_Rail_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 65bd5ab5c4af6374ea0cbf51b499816c4043520a52b7df550e5bf4812a158ee0
+  docx: 21688ddb3ec0de56995ec4c86979ffeaf769bacaf454d5ccfa6e15ba8926e789
+  pdf: e6822f9c8655afa8e487254c37d5ede5dc57cb66ad35a82e3d4aa3e180992600
+  html: 09f786d69c5b0a87ce645e62bb1af53b2d0ac0ef82e2ae61f3cd3aed06b3b51a
+  xlsx: 5e500708d93e6e22522dc0564f292a5c491c4cb4311cd0106dc74426c93db2a0
+  csv: c62d274f399d503230f6377848446bcb8a923ea70ff127a9555cefc6315cbb7e
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 14
+  reused_sources: 4
+  new_sources: 10
+control_notes:
+  - Named projects are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

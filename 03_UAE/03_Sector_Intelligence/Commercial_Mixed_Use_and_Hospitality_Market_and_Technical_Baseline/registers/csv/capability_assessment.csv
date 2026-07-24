@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+CMR-CAPAB-001,Masterplan infrastructure and interfaces,4,2,3,4.2,Lead,Large development references,"Validate references, partners and accountability"
+CMR-CAPAB-002,High-performance MEP and district-energy readiness,4,2,3,4.2,Lead,Owner performance criteria,"Validate references, partners and accountability"
+CMR-CAPAB-003,Live retail/hotel retrofit planning,4,2,3,4.2,Lead specialist,Operational-phasing references,"Validate references, partners and accountability"
+CMR-CAPAB-004,Fire/life safety and crowd assurance,4,2,3,3.4,Partner-led,Specialist fire and crowd competence,"Validate references, partners and accountability"
+CMR-CAPAB-005,Commissioning and operational readiness,4,2,3,4.2,Lead,Seasonal testing and operator sign-off,"Validate references, partners and accountability"
+CMR-CAPAB-006,Asset data and lifecycle handover,4,2,3,4.2,Lead,Owner/FM data standards,"Validate references, partners and accountability"

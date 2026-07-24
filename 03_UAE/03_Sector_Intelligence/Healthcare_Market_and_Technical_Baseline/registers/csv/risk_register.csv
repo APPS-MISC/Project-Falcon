@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+HC-RSK-001,Dubai private-sector counts may be presented as UAE totals.,4,4,16,Retain geography and sector scope on every metric.,New evidence or pursuit decision,Sector Intelligence Lead
+HC-RSK-002,Planned particle-therapy projects may be described as under construction.,4,4,16,Use latest verified stage only.,New evidence or pursuit decision,Sector Intelligence Lead
+HC-RSK-003,Live regulatory guidance may change.,4,5,20,Capture evidence cut-off and revalidate before action.,New evidence or pursuit decision,Sector Intelligence Lead
+HC-RSK-004,Clinical engineering work exceeds evidenced competence.,3,5,15,Hold specialist roles until partners and references are verified.,New evidence or pursuit decision,Sector Intelligence Lead
+HC-RSK-005,Facility work may disrupt clinical operations.,3,5,15,Require infection-control risk assessment and operational phasing.,New evidence or pursuit decision,Sector Intelligence Lead

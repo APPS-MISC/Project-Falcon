@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+AP-CAPAB-001,Airport/airfield civil and structural,4,2,3,3.4,Partner-led,Aviation references and safeguarding competence,"Validate references, partners and accountability"
+AP-CAPAB-002,Terminal MEP and life-safety integration,4,2,3,4.2,Lead/partner,Live-airport experience,"Validate references, partners and accountability"
+AP-CAPAB-003,Baggage/APM interface engineering,4,2,3,3.4,Specialist partner,OEM and systems-integration capability,"Validate references, partners and accountability"
+AP-CAPAB-004,Energy retrofit and M&V,4,2,3,4.2,Lead specialist,Operational baselines and guaranteed-savings controls,"Validate references, partners and accountability"
+AP-CAPAB-005,"Testing, commissioning and ORAT",4,2,3,4.2,Lead with aviation partner,Independent readiness credentials,"Validate references, partners and accountability"
+AP-CAPAB-006,Asset information and digital handover,4,2,3,4.2,Lead,Owner data standards and cyber controls,"Validate references, partners and accountability"

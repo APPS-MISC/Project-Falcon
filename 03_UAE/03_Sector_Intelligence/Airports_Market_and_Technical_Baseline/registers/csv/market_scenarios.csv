@@ -1,0 +1,4 @@
+﻿scenario,qualified_packages,construction_cost_usd_m,qualified_capex_usd_m,serviceable_share_pct,serviceable_fee_pool_usd_m,capture_pct,accessible_revenue_usd_m,accessible_revenue_aed_m,interpretation
+Watch,0,0,0,0,0,0,0,0,Public signal only; no account or package confirmation.
+Validate,1,0,0,0,0,0,0,0,Buyer and package validation in progress; no revenue forecast.
+Qualify,2,0,0,0,0,0,0,0,At least two evidenced packages; fee model still requires commercial data.

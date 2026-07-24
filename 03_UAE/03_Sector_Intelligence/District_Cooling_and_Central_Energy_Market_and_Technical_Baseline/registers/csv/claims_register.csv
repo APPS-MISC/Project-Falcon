@@ -1,0 +1,7 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+DCL-CLM-001,Dubai and Abu Dhabi operate distinct district-cooling regulatory and licensing frameworks; there is no single UAE-wide approval route.,Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"
+DCL-CLM-002,"Dubai RSB reports district cooling supplies more than 20% of city cooling needs, while cooling represents almost half of Dubai electricity demand.",Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"
+DCL-CLM-003,Empower and Tabreed metrics use different geography and capacity definitions and must not be added.,Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"
+DCL-CLM-004,"Palm Jebel Ali, Business Bay, Dubai Science Park and Jumeirah Village provide named project signals at different delivery stages.",Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"
+DCL-CLM-005,"Metering, thermal storage, treated-sewage-effluent use, controls analytics and lifecycle performance are technically relevant service niches.",Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"
+DCL-CLM-006,"Procurement is commonly concession-, developer- or operator-led and access requires live prequalification and package verification.",Sourced fact / controlled synthesis,DCL-S001,C3,"See metric, geography and stage controls"

@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+DCL-CAPAB-001,Cooling-load and network master planning,4,2,3,4.2,Lead specialist,District-energy reference and hydraulic modelling QA,"Validate references, partners and accountability"
+DCL-CAPAB-002,Concession/RFP technical advisory,4,2,3,4.2,Owner adviser,Commercial and legal partner inputs,"Validate references, partners and accountability"
+DCL-CAPAB-003,"Plant, network and ETS engineering",4,2,3,4.2,Lead/partner,Local authority and operator criteria,"Validate references, partners and accountability"
+DCL-CAPAB-004,Metering and billing-data assurance,4,2,3,3.4,Specialist,Calibration laboratory and data governance,"Validate references, partners and accountability"
+DCL-CAPAB-005,Energy optimisation and delta-T remediation,4,2,3,4.2,Specialist,Operational data access and savings M&V,"Validate references, partners and accountability"
+DCL-CAPAB-006,Integrated commissioning,4,2,3,4.2,Lead with partners,Controls/OEM participation and seasonal testing,"Validate references, partners and accountability"

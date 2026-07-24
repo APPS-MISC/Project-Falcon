@@ -1,0 +1,6 @@
+﻿project_id,project,location,developer_operator,stage,published_scale,published_timing,service_signal,procurement_visibility,readiness_score,priority,source_refs,next_validation
+HC-PRJ-001,PIXEL DHCC,UAE,DHCA,Under construction,"13,000 m²; 9 floors",Completion Nov 2027,Validate remaining technical packages,Not confirmed,74,P1,HC-S001,"Confirm buyer, team, package, timing and procurement route"
+HC-PRJ-002,IBN SINA+,UAE,DHCA,Under construction,"5,800 m²; 5 floors",Completion Nov 2027,Specialist clinical interfaces,Not confirmed,70,P1,HC-S001,"Confirm buyer, team, package, timing and procurement route"
+HC-PRJ-003,SEHA New Corniche Hospital,UAE,PureHealth / SEHA / Rafed,Under construction,"357 beds; 108,000 m²",Groundbreaking Jun 2026,Rafed delivery route,Not confirmed,66,P2,HC-S001,"Confirm buyer, team, package, timing and procurement route"
+HC-PRJ-004,Yas proton therapy centre,UAE,Yas Healthcare,Initial approval/planned,UAE first; schedule forecast,Operations targeted end-2028,Construction start unverified,Not confirmed,62,P2,HC-S001,"Confirm buyer, team, package, timing and procurement route"
+HC-PRJ-005,CCAD heavy-ion facility,UAE,M42 / CCAD / Toshiba,Announced/planned,Two treatment rooms,Start stated for 2026,Construction start unverified,Not confirmed,58,P2,HC-S001,"Confirm buyer, team, package, timing and procurement route"

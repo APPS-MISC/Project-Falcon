@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+INF-CAPAB-001,PPP technical and bankability advisory,4,2,3,4.2,Lead with finance/legal partners,Transaction credentials and independence,"Validate references, partners and accountability"
+INF-CAPAB-002,Output specifications and reference design,4,2,3,4.2,Lead,Lifecycle performance evidence,"Validate references, partners and accountability"
+INF-CAPAB-003,Owner's/independent engineering,4,2,3,4.2,Lead/partner,Role-specific liability and competence,"Validate references, partners and accountability"
+INF-CAPAB-004,"Climate, flood and water resilience",4,2,3,4.2,Lead specialist,Hydrology and critical-asset references,"Validate references, partners and accountability"
+INF-CAPAB-005,Programme assurance and controls,4,2,3,4.2,Lead,Major-programme governance evidence,"Validate references, partners and accountability"
+INF-CAPAB-006,Commissioning and asset readiness,4,2,3,4.2,Lead,Operator acceptance and data standards,"Validate references, partners and accountability"

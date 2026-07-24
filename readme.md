@@ -13,8 +13,8 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled asset | `PF-UAE-DC-MKT-0001` - UAE Data Centre Market and Technical Baseline |
-| Next controlled activity | UAE Data-Centre Opportunity Validation and Business-Plan Pre-Feasibility (no new controlled asset ID assigned) |
+| Latest controlled assets | Eight UAE sector market and technical baselines: DC, DCL, AP, RLT, HC, CMR, INF and IND |
+| Next controlled activity | UAE Multi-Sector Opportunity Prioritisation and Business-Plan Pre-Feasibility (no new controlled asset ID assigned) |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
 
@@ -26,7 +26,7 @@ Project Falcon is not only a set of market reports. It is an enterprise backbone
 
 `authoritative source -> evidence -> assertion -> knowledge asset -> controlled publication -> decision -> review trigger`
 
-The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The data-centre sector baseline adds capacity-benchmark, project-signal, technical, standard, capability, service-package, scenario, risk and action records with human-controlled decision gates.
+The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The eight UAE sector baselines add market benchmarks, project-stage signals, technical and regulatory controls, capability, service-package, risk and action records with human-controlled decision gates.
 
 ## Repository map
 
@@ -55,6 +55,12 @@ The programme combines governance, ontology, knowledge architecture, structured 
 
 - `DC` - data centres and mission-critical facilities.
 - `DCL` - district cooling and central energy.
+- `AP` - airports.
+- `RLT` - metro and rail.
+- `HC` - healthcare.
+- `CMR` - commercial, mixed-use and hospitality.
+- `INF` - infrastructure and government facilities.
+- `IND` - industrial facilities.
 - `GWdc` - photovoltaic direct-current nameplate capacity; never a sector code.
 
 ## Starting or updating a controlled deliverable

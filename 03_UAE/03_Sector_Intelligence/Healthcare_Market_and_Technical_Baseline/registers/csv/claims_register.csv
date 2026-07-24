@@ -1,0 +1,7 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+HC-CLM-001,"Dubai reported approximately 5,800 licensed private healthcare facilities and more than 69,400 private-sector professionals in 2025, both more than 8% above 2024.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"
+HC-CLM-002,"PIXEL DHCC, IBN SINA+ and the SEHA New Corniche Hospital are under construction; proton and heavy-ion facilities remain planned without verified construction starts.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"
+HC-CLM-003,"DHA, Abu Dhabi DoH and MOHAP have distinct licensing and facility-guideline routes.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"
+HC-CLM-004,"Live healthcare guidelines, policies and standards can change and require issue-date capture and point-of-action validation.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"
+HC-CLM-005,"Infection control, pressure regimes, medical gases, critical power, water hygiene, equipment interfaces and validation are central technical controls.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"
+HC-CLM-006,"Specialist particle-therapy scope cannot be represented as in-house capability without radiation, OEM and clinical partners.",Sourced fact / controlled synthesis,HC-S001,C3,"See metric, geography and stage controls"

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "as_of_date": "2026-07-23",
+  "as_of_date": "2026-07-24",
   "classification": "Internal Strategic",
   "programme": {
     "name": "Project Falcon",
@@ -28,33 +28,33 @@
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review of the UAE data-centre market and technical baseline; 90-day opportunity validation and business-plan pre-feasibility is next",
+    "activity": "Stakeholder review and 90-day validation planning across eight controlled UAE sector baselines before multi-sector prioritisation and business-plan pre-feasibility",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-DC-MKT-0001",
-      "title": "UAE Data Centre Market and Technical Baseline",
+      "asset_id": "PF-UAE-DCL/AP/RLT/HC/CMR/INF/IND-MKT-0001",
+      "title": "Seven additional UAE sector market and technical baselines",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
       "asset_id": "",
-      "title": "UAE Data-Centre Opportunity Validation and Business-Plan Pre-Feasibility",
+      "title": "UAE Multi-Sector Opportunity Prioritisation and Business-Plan Pre-Feasibility",
       "status": "next"
     }
   },
   "portfolio_snapshot": {
-    "controlled_assets": 20,
+    "controlled_assets": 27,
     "asset_status": {
       "approved": 6,
       "published": 2,
-      "stakeholder_review": 12
+      "stakeholder_review": 19
     },
     "metadata_status": {
-      "valid": 11,
+      "valid": 18,
       "sidecar_prepared": 7,
       "prepared": 2
     },
-    "evidence_sources": 262,
-    "source_relationships": 367,
-    "derived_figures": 63
+    "evidence_sources": 301,
+    "source_relationships": 457,
+    "derived_figures": 70
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -66,14 +66,14 @@
   },
   "readiness_assessment": {
     "future_agent_can_continue": true,
-    "assessment": "Operational with a controlled UAE data-centre market and technical baseline. Public evidence supports a 90-day validation sprint, not an investment commitment or turnkey launch.",
+    "assessment": "Operational with eight controlled UAE sector baselines. The new assets support structured 90-day validation and comparative prioritisation, not an investment commitment, bid or turnkey launch.",
     "priority_gaps": [
-      "Resolve project identities and overlaps before capacity aggregation.",
-      "Map delivery teams, residual packages and access routes for priority projects.",
-      "Verify Climatech mission-critical credentials and named accountable staff.",
-      "Select electrical/ICT, liquid-cooling and commissioning partners.",
+      "Validate named buyers, delivery teams, residual packages and procurement windows for each priority sector.",
+      "Verify Climatech sector references, accountable staff and professional eligibility.",
+      "Select sector-specific specialist and local delivery partners.",
+      "Keep announced programme values, capacity measures and sponsor forecasts outside addressable-revenue claims.",
       "Validate fees, liability, payment, staffing and working-capital assumptions against real packages.",
-      "Hold a human sector go/hold/redirect gate before the full business plan."
+      "Hold a human multi-sector prioritisation gate before business-plan feasibility."
     ]
   },
   "canonical_registers": {
@@ -86,6 +86,12 @@
   "controlled_terminology": {
     "DC": "Data centres and mission-critical facilities",
     "DCL": "District cooling and central energy",
-    "GWdc": "Photovoltaic direct-current nameplate capacity"
+    "GWdc": "Photovoltaic direct-current nameplate capacity",
+    "AP": "Airports",
+    "RLT": "Metro and rail",
+    "HC": "Healthcare",
+    "CMR": "Commercial, mixed-use and hospitality",
+    "INF": "Infrastructure and government facilities",
+    "IND": "Industrial facilities"
   }
 }

@@ -1,0 +1,7 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+DCL-TECH-001,Plant and network master planning,UAE project-specific conditions,"Coincident load, diversity, hydraulic zones and phased connections",Owner-confirmed load basis and network resilience,DCL-S001,C3
+DCL-TECH-002,Energy transfer stations,UAE project-specific conditions,"Heat exchangers, controls, metering and delta-T performance",Maintainable access and code-compliant meters,DCL-S001,C3
+DCL-TECH-003,Thermal-energy storage,UAE project-specific conditions,Peak shifting and plant optimisation,Lifecycle value and operational strategy,DCL-S001,C3
+DCL-TECH-004,Water and TSE strategy,UAE project-specific conditions,"Make-up, blowdown, water quality and recycled-water interfaces",Utility confirmation and water balance,DCL-S001,C3
+DCL-TECH-005,Controls and analytics,UAE project-specific conditions,"BMS/SCADA, command-centre integration and optimisation","Cyber, data ownership and measurable performance",DCL-S001,C3
+DCL-TECH-006,Commissioning,UAE project-specific conditions,"Plant, network and ETS integrated performance testing",Seasonal verification and accountable acceptance criteria,DCL-S001,C3

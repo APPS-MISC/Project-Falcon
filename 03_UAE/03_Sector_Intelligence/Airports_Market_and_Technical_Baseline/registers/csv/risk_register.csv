@@ -1,0 +1,6 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+AP-RSK-001,Announced package values may be mistaken for addressable revenue.,5,5,25,Prohibit programme-value conversion to fee pool.,New evidence or pursuit decision,Sector Intelligence Lead
+AP-RSK-002,DAEP and operator procurement routes may be conflated.,4,4,16,Maintain account-specific access maps.,New evidence or pursuit decision,Sector Intelligence Lead
+AP-RSK-003,Airside works may disrupt live operations.,3,5,15,"Require phasing, permits and operational-risk controls.",New evidence or pursuit decision,Sector Intelligence Lead
+AP-RSK-004,Regulatory baselines may be superseded.,3,5,15,Use current GCAA issue and effective date.,New evidence or pursuit decision,Sector Intelligence Lead
+AP-RSK-005,Prime packages may already be awarded.,5,3,15,Validate residual scopes before pursuit.,New evidence or pursuit decision,Sector Intelligence Lead

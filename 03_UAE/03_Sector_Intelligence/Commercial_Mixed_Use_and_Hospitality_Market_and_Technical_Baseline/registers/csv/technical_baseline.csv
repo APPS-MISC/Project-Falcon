@@ -1,0 +1,7 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+CMR-TECH-001,Masterplan and utilities,UAE project-specific conditions,"Phasing, public realm and district infrastructure",Interface responsibility and future capacity,CMR-S001,C3
+CMR-TECH-002,Complex MEP,UAE project-specific conditions,"Cooling, power, vertical transport and life safety",Peak demand and operational resilience,CMR-S001,C3
+CMR-TECH-003,Live-asset retrofit,UAE project-specific conditions,Phased works in trading hotels and malls,Guest/public separation and shutdown control,CMR-S001,C3
+CMR-TECH-004,Energy and water performance,UAE project-specific conditions,"Metering, controls, retro-commissioning and M&V",Owner baselines and measurable outcomes,CMR-S001,C3
+CMR-TECH-005,Crowd movement and accessibility,UAE project-specific conditions,High-footfall venues and public spaces,Integrated fire and operational strategy,CMR-S001,C3
+CMR-TECH-006,Commissioning and handover,UAE project-specific conditions,Seasonal performance and FM readiness,Asset data and operator acceptance,CMR-S001,C3

@@ -1,0 +1,7 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+IND-CLM-001,Operation 300bn targets industrial GDP contribution of AED300 billion by 2031.,Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"
+IND-CLM-002,MoIAT reported industrial contribution of AED200 billion and industrial exports of AED262 billion in 2025.,Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"
+IND-CLM-003,"Make it in the Emirates commitments combine offtake, investment, financing and agreements and must not be summed as an addressable market.",Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"
+IND-CLM-004,"TA'ZIZ, KEZAD, Metal Park, Motherson and ADNOC localisation programmes provide distinct stage and ecosystem signals.",Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"
+IND-CLM-005,"ADNOC supplier registration, integrity review, product qualification and localisation controls are separate gates.",Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"
+IND-CLM-006,"Process safety, hazardous areas, pressure systems, chemicals and licensed technologies require sector specialists.",Sourced fact / controlled synthesis,IND-S001,C3,"See metric, geography and stage controls"

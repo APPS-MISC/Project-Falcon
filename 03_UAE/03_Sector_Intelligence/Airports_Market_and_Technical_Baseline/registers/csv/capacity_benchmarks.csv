@@ -1,0 +1,5 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+AP-BMK-001,2026-07-24,UAE / stated geography,95.2m,DXB passengers,2025 guests,Dubai Airports,AP-S001,C3,Do not sum unless identical scope,Up 3.1%
+AP-BMK-002,2026-07-24,UAE / stated geography,>33m,Abu Dhabi system passengers,"Five airports, 2025",Abu Dhabi Airports,AP-S001,C3,Do not sum unless identical scope,AUH handled 32.5m
+AP-BMK-003,2026-07-24,UAE / stated geography,19.48m,Sharjah passengers,2025,Sharjah Airport Authority,AP-S001,C3,Do not sum unless identical scope,Up 13.9%
+AP-BMK-004,2026-07-24,UAE / stated geography,"≈770,000 t",Abu Dhabi system cargo,2025,Abu Dhabi Airports,AP-S001,C3,Do not sum unless identical scope,Up 12%

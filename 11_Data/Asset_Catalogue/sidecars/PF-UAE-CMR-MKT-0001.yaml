@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-CMR-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Commercial, Mixed-Use and Hospitality Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [CMR]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Buildings and Hospitality Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-008
+issue_date: 2026-07-24
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/registers/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/source/PF-UAE-CMR-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/registers/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 808fc326b0a7dfe2d7228dc1690bfc7b8da28010dec984241e73fc58079f0f45
+  docx: e844a5154336a4ddc1461a27b7a4a09afe1ecf1355321150abae77ad359694ed
+  pdf: 07f3eb8ed550d3969a85ea422674a7f099f7da25149c28d714e58b2b834d42df
+  html: 09f0d7603e8eb3d57f19b8868f84b59ec563a204f232fca5027eaa913de9a907
+  xlsx: 6ea0e5e8f0a55c10d8da27b34005afc6d2cc77318345e45f3450556fa8228947
+  csv: 1ad07ce91ce930a5fa9a91bac3adec046fecf5261e1b23f8efe49d868afc1c90
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 12
+  reused_sources: 10
+  new_sources: 2
+control_notes:
+  - Named projects are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

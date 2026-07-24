@@ -1,0 +1,7 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+RLT-CAPAB-001,Station/depot MEP integration,4,2,3,4.2,Lead with rail partner,Rail references and operator criteria,"Validate references, partners and accountability"
+RLT-CAPAB-002,Tunnel ventilation and smoke control,4,2,3,4.2,Specialist partner,Validated modelling and fire engineering,"Validate references, partners and accountability"
+RLT-CAPAB-003,Interface and requirements management,4,2,3,4.2,Lead,Rail systems engineering discipline,"Validate references, partners and accountability"
+RLT-CAPAB-004,Independent safety support,4,2,3,3.4,Partner-led,Approved ISA and independence,"Validate references, partners and accountability"
+RLT-CAPAB-005,"Testing, commissioning and trial operations",4,2,3,4.2,Lead/partner,Dynamic test and operator-readiness evidence,"Validate references, partners and accountability"
+RLT-CAPAB-006,RROW/NOC and asset protection,4,2,3,3.4,Lead local coordination,Current authority procedures,"Validate references, partners and accountability"

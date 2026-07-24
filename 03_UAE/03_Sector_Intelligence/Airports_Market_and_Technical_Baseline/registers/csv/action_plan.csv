@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+AP-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,Build DAEP/Dubai Airports account and package map.,Client Development Lead,Separated buyer/access register,Evidence gate,Not started
+AP-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,Confirm current GCAA and operator technical requirements.,Aviation Technical Lead,Controlled standards matrix,Evidence gate,Not started
+AP-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,Audit aviation references and partner gaps.,Engineering Lead,Credential and partner matrix,Evidence gate,Not started
+AP-ACT-004,15–45 days,2026-07-27,2026-10-24,P1,Prepare terminal-energy and ORAT service propositions.,Opportunity Lead,Two controlled service sheets,Evidence gate,Not started
+AP-ACT-005,30–60 days,2026-07-27,2026-10-24,P1,Validate DWC residual packages and procurement windows.,Sector Intelligence Lead,Qualified watch list,Evidence gate,Not started
+AP-ACT-006,60–90 days,2026-07-27,2026-10-24,P1,"Gate pursuits against access, aviation competence and liability.",Programme Sponsor,Proceed/hold decisions,Evidence gate,Not started

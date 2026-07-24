@@ -1,0 +1,47 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-DCL-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE District Cooling and Central Energy Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [DCL]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / District Energy Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-004
+issue_date: 2026-07-24
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/registers/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/source/PF-UAE-DCL-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/registers/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: 0c0db7ca1bf55758c4c27a149326c749005a4e6c8b5786ebb370faec424f4b3d
+  docx: 990d6a1d29d35d81ac3149f16c63d82383cd92bbe8145f42356c40812daac8d9
+  pdf: 30978386473d9a0a0118b97e88600a2f36aac3ecde959c0012f0bec4d93e1c81
+  html: 79c34575abc7f5d4b44da20c157694e2e173b53bee117a34a9e3fe7d4c7d35e8
+  xlsx: fbde7d0234e2ba472c55dcf17bfa3cc36230ae27889a87a6c77a26883c358843
+  csv: 619fcddc6eb9e420c5b64e08089505692140500b4d671d1bdfac65b9ec1877b3
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 13
+  reused_sources: 10
+  new_sources: 3
+control_notes:
+  - Named projects are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

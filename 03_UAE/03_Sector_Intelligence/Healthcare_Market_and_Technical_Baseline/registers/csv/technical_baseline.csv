@@ -1,0 +1,7 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+HC-TECH-001,Clinical briefing and planning,UAE project-specific conditions,"Functional units, flows, adjacencies and future change",Clinician and operator approval,HC-S001,C3
+HC-TECH-002,Infection-control HVAC,UAE project-specific conditions,"Pressure regimes, filtration, air change and validation",Room-by-room acceptance criteria,HC-S001,C3
+HC-TECH-003,Critical utilities,UAE project-specific conditions,"Medical gases, resilient power, water hygiene and specialist drainage",Redundancy and maintainability,HC-S001,C3
+HC-TECH-004,Equipment and imaging interfaces,UAE project-specific conditions,"Loads, shielding, OEM services and commissioning",Vendor data and clinical acceptance,HC-S001,C3
+HC-TECH-005,Digital health integration,UAE project-specific conditions,"ICT, BMS, nurse call, HIE and cybersecurity",Regulator and operator requirements,HC-S001,C3
+HC-TECH-006,Commissioning and licensing evidence,UAE project-specific conditions,"Integrated tests, validation and handover records",Traceable compliance pack,HC-S001,C3
