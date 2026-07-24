@@ -54,10 +54,10 @@ controls:
   human_approval_obtained: false
   repository_validator_run: true
   validator_result: PASS; 0 warnings
-  git_branch: pending focused Day 2 branch handoff
-  git_commit: pending
-  git_push: pending
-  draft_pull_request: pending
+  git_branch: agent/agent-01-market-discovery-20260724
+  git_commit: 41e2be8
+  git_push: completed
+  draft_pull_request: https://github.com/APPS-MISC/Project-Falcon/pull/17
   known_conflicts:
     - Prior global Aligned Data Centers capital/capacity signal remains non-UAE deployment evidence and was not duplicated.
     - The Mafraq 30MW project source is dated 2024 with a mid-2026 target; current stage is now a stale/revalidation trigger, not a confirmed operational fact.

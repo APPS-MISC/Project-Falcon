@@ -51,6 +51,9 @@ All claims are explicitly labelled `sourced_fact`; the DCL manual record is limi
 
 ## Git / draft PR handoff
 
-- Required focused branch: `agent/agent-01-market-discovery-20260724`.
-- Commit, push and draft pull request: pending final handoff actions.
-- Excluded from any commit: all pre-existing unrelated modifications/untracked files, controlled assets, programme state, roadmap, manifests, sidecars, publications, stakeholder portal and `main`.
+- Focused branch: `agent/agent-01-market-discovery-20260724`.
+- Commit: `41e2be8` (`Agent-01 UAE market discovery batch 2026-07-24`).
+- Push: completed to `origin/agent/agent-01-market-discovery-20260724`.
+- Draft pull request: https://github.com/APPS-MISC/Project-Falcon/pull/17
+- PR state verified: open and draft, base `main`; no merge, approval, close or force-push performed.
+- Excluded from the focused commit: all pre-existing unrelated modifications/untracked files, controlled assets, programme state, roadmap, manifests, sidecars, publications, stakeholder portal and `main`.
