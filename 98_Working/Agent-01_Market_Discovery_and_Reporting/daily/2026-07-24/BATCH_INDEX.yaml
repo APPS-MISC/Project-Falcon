@@ -1,0 +1,69 @@
+batch_id: A01-20260724
+batch_date: 2026-07-24
+timezone: Australia/Sydney
+geography: UAE
+agent: Agent-01
+status: draft_working_handoff
+run_number: 2
+day_number: 2
+sectors:
+  - DC
+  - DCL
+  - AP
+  - RLT
+  - HC
+  - CMR
+  - INF
+  - IND
+scope:
+  primary_focus: UAE market discovery and business-report inputs
+  enhanced_focus: DC
+  cadence: Day 2 policy, regulation, institutions, investment and demand drivers
+  search_window: 2026-07-24; current authoritative sources and relevant 2024-2026 pipeline evidence
+  prior_batches_inspected: 1; daily/ recursively inspected before search
+  search_scope: Targeted web search and official-page review across Abu Dhabi Media Office, ADNOC, Dubai Airports, Dubai Government Media Office, KEZAD and related official project/procurement pages; one retained or screened result stream per sector, with additional DC and cross-sector depth
+  exclusions: search-result dumps/snippets, unchanged prior sources or claims, inaccessible direct manual, unverified commentary, controlled assets and programme-state files
+coverage:
+  search_start: 2026-07-24T17:06:23+10:00
+  search_end: 2026-07-24T18:15:00+10:00
+  sources_captured: 10
+  claims_captured: 10
+  opportunities_captured: 9
+  sector_notes_complete: true
+preflight:
+  prior_daily_directories: 1
+  prior_sources_indexed: 12
+  prior_claims_indexed: 12
+  prior_opportunities_indexed: 11
+  prior_conflicts: 1
+  prior_gaps: 12
+  stale_review_triggers: 0
+screening:
+  candidates_screened: 31
+  retained: 10
+  new: 8
+  updated: 1
+  corroborating: 0
+  conflict: 0
+  gap_followup: 1
+  duplicate: 3
+  irrelevant: 19
+  irrelevant_reason: duplicate official pages/search-result variants, broad or non-decision-relevant commentary, historical/global material without a specific UAE decision implication, and inaccessible direct manual content retained only as a lead
+controls:
+  controlled_asset_modified: false
+  human_approval_obtained: false
+  repository_validator_run: true
+  validator_result: PASS; 0 warnings
+  git_branch: pending focused Day 2 branch handoff
+  git_commit: pending
+  git_push: pending
+  draft_pull_request: pending
+  known_conflicts:
+    - Prior global Aligned Data Centers capital/capacity signal remains non-UAE deployment evidence and was not duplicated.
+    - The Mafraq 30MW project source is dated 2024 with a mid-2026 target; current stage is now a stale/revalidation trigger, not a confirmed operational fact.
+    - The DCL Cooling Load Manual is retained as a lead only because the direct article/manual was inaccessible in this run.
+  limitations:
+    - Search was bounded and not exhaustive; no live tender package, consultant appointment, tariff, detailed technical design or current project status was captured for most signals.
+    - Source rows currently use blank content hashes where this run did not create a local hash; authoritative URLs and local extracts are retained.
+    - No opportunity is qualified and no announced value is treated as addressable revenue.
+    - No outreach, registration, credential, investment, approval or bid/no-bid decision was made.

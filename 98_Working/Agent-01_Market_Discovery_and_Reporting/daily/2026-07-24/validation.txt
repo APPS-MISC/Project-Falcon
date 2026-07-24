@@ -1,0 +1,8 @@
+Project Falcon repository validation
+  Assets: 20
+  Sources: 262
+  Source relationships: 367
+  Derived figures: 63
+  Roadmap rows: 23
+  Warnings: 0
+PASS: programme state, registers, paths and canonical sidecars are consistent
