@@ -1,9 +1,12 @@
 # UAE Healthcare Market and Technical Baseline
 
-**Asset:** `PF-UAE-HC-MKT-0001`  
-**Issue:** Issue 0.1  
-**Status:** Stakeholder review  
-**Evidence cut-off:** 2026-07-24  
+**Asset:** `PF-UAE-HC-MKT-0001`
+
+**Issue:** Issue 0.1
+
+**Status:** Stakeholder review
+
+**Evidence cut-off:** 2026-07-24
 **Classification:** Internal Strategic
 
 ## Executive Summary
