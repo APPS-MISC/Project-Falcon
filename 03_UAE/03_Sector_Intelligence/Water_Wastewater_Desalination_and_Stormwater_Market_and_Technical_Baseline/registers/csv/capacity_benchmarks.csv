@@ -1,0 +1,6 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+WAT-BMK-001,2026-07-24,UAE / stated geography,95%,treated-water reuse target,Published metric,UAE Government,WAT-S009,C3,Do not sum unless scope and unit are identical,Policy target; not current national performance.
+WAT-BMK-002,2026-07-24,UAE / stated geography,180 MIGD,Hassyan Phase 1 IWP,Published metric,DEWA / ACWA Power,WAT-S005|WAT-S010,C3,Do not sum unless scope and unit are identical,60 MIGD commissioned by March 2026; remaining capacity forward-looking.
+WAT-BMK-003,2026-07-24,UAE / stated geography,200 MIGD,Taweelah RO IWP,Published metric,ACWA Power,WAT-S012,C3,Do not sum unless scope and unit are identical,Operational benchmark; not an open prime package.
+WAT-BMK-004,2026-07-24,UAE / stated geography,AED30bn,Tasreef programme,Published metric,Dubai Municipality / Media Office,WAT-S001,C3,Do not sum unless scope and unit are identical,Programme capex; do not convert to consultancy revenue.
+WAT-BMK-005,2026-07-24,UAE / stated geography,62 MIGD,additional RO capacity by 2029,Published metric,EWEC,WAT-S015,C3,Do not sum unless scope and unit are identical,Planning requirement; no current procurement identified.

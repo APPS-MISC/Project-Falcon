@@ -1,0 +1,13 @@
+﻿organisation,role,priority,engagement,service_relevance,source_refs
+DEWA,"Utility, client, shareholder and procurer",A1,Live tender and lifecycle validation,"RO, treatment, transmission, digital water",WAT-S011|WAT-S005
+Dubai Municipality,Municipal client and regulator,A1,Programme and qualification mapping,"Tasreef, DSST, STP and stormwater",WAT-S001|WAT-S003
+EWEC,Offtaker and capacity planner,A1,Future RO and project-company mapping,IWP planning and procurement,WAT-S015
+EtihadWE,"Utility, developer and procurer",A1,Vendor and project access,"Fujairah I, RAK and Sharjah wastewater",WAT-S016|WAT-S020
+TAQA / TAQA Water Solutions,"Developer, investor and wastewater operator",A1,Project and supplier-route validation,Abu Dhabi IWP and RAK PPP,WAT-S004|WAT-S021
+ACWA Power,"Developer, shareholder and O&M participant",A1,Downstream and lifecycle account,"Hassyan, Taweelah, Hamriyah",WAT-S005|WAT-S012|WAT-S017
+SIDEM / Veolia,Desalination EPC and process technology,A1,Specialist teaming and package intelligence,Hassyan and Mirfa 2,WAT-S005|WAT-S013
+SEPCOIII / PowerChina,Desalination EPC,A1,EPC supply-chain validation,Hassyan and Taweelah,WAT-S005|WAT-S012
+ENGIE,Developer and O&M participant,A1,Lifecycle account,Mirfa 2,WAT-S013
+GS Inima,"Developer, EPC and O&M participant",A1,Construction and commissioning validation,Shuweihat 4,WAT-S014
+NMDC Infra + Lantania,EPC consortium,A1,Downstream package and assurance map,Fujairah I,WAT-S016
+Parsons,"Feasibility, tender and PMC adviser",A1,Relationship benchmark and future package route,DSST,WAT-S019

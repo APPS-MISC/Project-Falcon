@@ -1,0 +1,70 @@
+asset_id: PF-UAE-DAT-PRJ-0001
+asset_class: controlled_register
+title: UAE Active Project Register
+country_scope:
+- UAE
+domain:
+- DAT
+- MKT
+- COM
+sector_scope:
+- GENERAL
+- DC
+- DCL
+- AP
+- RLT
+- HC
+- CMR
+- INF
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence / Client Development Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-003
+issue_date: '2026-07-24'
+effective_date: null
+evidence_cutoff: '2026-07-24'
+review_due: '2026-10-24'
+language: en-AU
+source_register: 03_UAE/01_Country_Intelligence/UAE_Active_Project_Register/registers/csv/source_register.csv
+parent_assets:
+- PF-UAE-MKT-CLI-0001
+- PF-UAE-DAT-CMP-0001
+- PF-UAE-DC-MKT-0001
+- PF-UAE-DCL-MKT-0001
+- PF-UAE-AP-MKT-0001
+- PF-UAE-RLT-MKT-0001
+- PF-UAE-HC-MKT-0001
+- PF-UAE-CMR-MKT-0001
+- PF-UAE-INF-MKT-0001
+- PF-UAE-IND-MKT-0001
+downstream_assets:
+- PF-UAE-MKT-OUT-0001 Issue 0.2
+supersedes: []
+keywords:
+- UAE active projects
+- upcoming projects
+- project pipeline
+- award relationships
+- procurement evidence
+- opportunity qualification
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/UAE_Active_Project_Register/source/PF-UAE-DAT-PRJ-0001.md
+  docx: null
+  pdf: null
+  xlsx: 03_UAE/01_Country_Intelligence/UAE_Active_Project_Register/registers/PF-UAE-DAT-PRJ-0001_UAE_Active_Project_Register_Issue_0.1.xlsx
+  csv: 03_UAE/01_Country_Intelligence/UAE_Active_Project_Register/registers/csv/active_projects.csv
+  figures: null
+  evidence: 03_UAE/01_Country_Intelligence/UAE_Active_Project_Register/evidence
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-DAT-PRJ-0001.yaml
+control_notes:
+- Issue 0.1 contains 42 public signals and zero qualified opportunities.
+- The population is frozen from PF-UAE-MKT-CLI-0001 Issue 0.1; the expanded Issue 0.2 and WAT, PWR and PML baselines are mandatory downstream companion inputs.
+- Live procurement evidence and a confirmed Climatech relationship are mandatory qualification gates.
+- Announced capital values are market context, not accessible scope, fees or revenue.
+- Award and ecosystem events do not imply current downstream package availability.

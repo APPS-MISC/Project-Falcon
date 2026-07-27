@@ -1,0 +1,8 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+WAT-RSK-001,Live tender status changes before pursuit action.,5,5,25,Same-day portal and buyer revalidation before qualification.,New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-002,Tender closure is misreported as award.,4,4,16,Require formal award evidence and named contracting entity.,New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-003,Programme capex is converted into addressable fees.,5,5,25,"Keep capex, package value, fee basis and revenue separate.",New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-004,"IWP project-company, developer, EPC and O&M roles are conflated.",4,4,16,Use project-role edges with date and source.,New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-005,Authority or professional eligibility is assumed.,4,5,20,Validate classification and local/enrolled partner before submission.,New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-006,Marine/process liabilities exceed proven competence.,3,5,15,Specialist-led scope and explicit reliance/liability boundary.,New evidence or pursuit decision,Sector Intelligence Lead
+WAT-RSK-007,Reported bidder or preferred-team data is treated as final award.,3,4,12,Mark secondary reports provisional pending official notice.,New evidence or pursuit decision,Sector Intelligence Lead

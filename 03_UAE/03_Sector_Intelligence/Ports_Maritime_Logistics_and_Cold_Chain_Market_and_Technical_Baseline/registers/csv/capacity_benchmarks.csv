@@ -1,0 +1,6 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+PML-BMK-001,2026-07-24,UAE / stated geography,7.69m TEU,AD Ports 2025 UAE throughput,Published metric,AD Ports Group,PML-S009,C3,Do not sum unless scope and unit are identical,UAE-port throughput; keep separate from capacity.
+PML-BMK-002,2026-07-24,UAE / stated geography,12.1m TEU,AD Ports UAE container capacity,Published metric,AD Ports Group,PML-S009,C3,Do not sum unless scope and unit are identical,"Capacity, not throughput or accessible work."
+PML-BMK-003,2026-07-24,UAE / stated geography,19.4m TEU,DP World current UAE container capacity,Published metric,DP World,PML-S010,C3,Do not sum unless scope and unit are identical,Operator statement; new Fujairah capacity is conditional.
+PML-BMK-004,2026-07-24,UAE / stated geography,AED420m,CMA Terminals Phase 2 expansion,Published metric,AD Ports Group,PML-S002,C3,Do not sum unless scope and unit are identical,Project capex; award packages remain undisclosed.
+PML-BMK-005,2026-07-24,UAE / stated geography,"40,000 pallets",RSA Cold Chain facility capacity,Published metric,Americold,PML-S022,C3,Do not sum unless scope and unit are identical,Operating capacity; not a construction pipeline.

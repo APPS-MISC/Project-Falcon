@@ -1,0 +1,9 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+PWR-CAPAB-001,Utility-scale solar and BESS owner’s engineer,4,2,3,4.6,Lead / partner,Comparable utility-scale references and local code coverage,"Validate references, partners and accountability"
+PWR-CAPAB-002,Grid connection and operability advisory,4,2,3,4.7,Priority lead,Accepted RMS/EMT tools and network data,"Validate references, partners and accountability"
+PWR-CAPAB-003,BESS bankability and integrator review,4,2,3,4.5,Lead / partner,"Cell safety, warranty and augmentation expertise","Validate references, partners and accountability"
+PWR-CAPAB-004,IPP technical and transaction advisory,4,2,3,4.3,Partner-led,PPA and transaction credentials,"Validate references, partners and accountability"
+PWR-CAPAB-005,Lender’s technical adviser,4,2,3,4.2,Partner-led,Financeable references and independence,"Validate references, partners and accountability"
+PWR-CAPAB-006,EPC/OEM procurement support,4,2,3,4.4,Lead advisory,Package-specific technical expertise,"Validate references, partners and accountability"
+PWR-CAPAB-007,Distributed energy and microgrids,4,2,3,4.1,Lead with enrolled partner,DEWA/authority enrolment and installation partner,"Validate references, partners and accountability"
+PWR-CAPAB-008,Operating-asset optimisation,4,2,3,4.5,Lead,Operating data and OEM cooperation,"Validate references, partners and accountability"

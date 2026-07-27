@@ -1,0 +1,96 @@
+﻿role_id,project_id,project,sector,organisation_id,organisation,role,evidence_status,source_ids,evidence_cutoff,control_note
+CLI-ROLE-0001,WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,ORG-UAE-004,DEWA,Client / offtaker / shareholder,Confirmed,PFSRC-UAE-000094,2026-07-24,Project-company and PPA role
+CLI-ROLE-0002,WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,ORG-UAE-080,Hassyan Water Company,Project company,Confirmed,PFSRC-UAE-000094,2026-07-24,Legal vehicle
+CLI-ROLE-0003,WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,ORG-UAE-081,ACWA Power,Developer / shareholder / O&M,Confirmed,PFSRC-UAE-000094,2026-07-24,Residual packages unknown
+CLI-ROLE-0004,WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,ORG-UAE-082,SIDEM / Veolia Water Technologies,EPC / process technology,Confirmed,PFSRC-UAE-000094,2026-07-24,Defined project role
+CLI-ROLE-0005,WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,ORG-UAE-083,SEPCOIII,EPC consortium member,Confirmed,PFSRC-UAE-000094,2026-07-24,Defined project role
+CLI-ROLE-0006,WAT-PRJ-005,Taweelah RO IWP,WAT,ORG-UAE-017,EWEC,Offtaker,Confirmed,PFSRC-UAE-000324,2026-07-24,Project PPA role
+CLI-ROLE-0007,WAT-PRJ-005,Taweelah RO IWP,WAT,ORG-UAE-015,TAQA,Developer / investor,Confirmed,PFSRC-UAE-000324,2026-07-24,Equity role
+CLI-ROLE-0008,WAT-PRJ-005,Taweelah RO IWP,WAT,ORG-UAE-081,ACWA Power,Developer / operator,Confirmed,PFSRC-UAE-000324,2026-07-24,Equity and O&M role
+CLI-ROLE-0009,WAT-PRJ-005,Taweelah RO IWP,WAT,ORG-UAE-083,SEPCOIII,EPC,Confirmed,PFSRC-UAE-000324,2026-07-24,Completed award
+CLI-ROLE-0010,WAT-PRJ-005,Taweelah RO IWP,WAT,ORG-UAE-084,Abengoa Agua,EPC,Confirmed,PFSRC-UAE-000324,2026-07-24,Completed award
+CLI-ROLE-0011,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-017,EWEC,Offtaker,Confirmed,PFSRC-UAE-000325,2026-07-24,Project PPA role
+CLI-ROLE-0012,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-015,TAQA,Developer / investor,Confirmed,PFSRC-UAE-000325,2026-07-24,Equity role
+CLI-ROLE-0013,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-085,ENGIE,Developer / O&M,Confirmed,PFSRC-UAE-000325,2026-07-24,Project role
+CLI-ROLE-0014,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-075,Al Nasr Contracting,EPC consortium member,Confirmed,PFSRC-UAE-000325,2026-07-24,Project award
+CLI-ROLE-0015,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-082,SIDEM / Veolia Water Technologies,EPC consortium member,Confirmed,PFSRC-UAE-000325,2026-07-24,Project award
+CLI-ROLE-0016,WAT-PRJ-006,Mirfa 2 RO,WAT,ORG-UAE-095,Torishima Pump,Pump supplier,Confirmed,PFSRC-UAE-000338,2026-07-24,53-pump supply scope
+CLI-ROLE-0017,WAT-PRJ-007,Shuweihat 4 RO,WAT,ORG-UAE-017,EWEC,Offtaker,Confirmed,PFSRC-UAE-000326,2026-07-24,Project PPA role
+CLI-ROLE-0018,WAT-PRJ-007,Shuweihat 4 RO,WAT,ORG-UAE-015,TAQA,Developer / investor,Confirmed,PFSRC-UAE-000326,2026-07-24,Project role
+CLI-ROLE-0019,WAT-PRJ-007,Shuweihat 4 RO,WAT,ORG-UAE-086,GS Inima,Developer / EPC / O&M,Confirmed,PFSRC-UAE-000326,2026-07-24,External subcontract chain unknown
+CLI-ROLE-0020,WAT-PRJ-009,Fujairah I IWP,WAT,ORG-UAE-087,Etihad Water and Electricity,Client / developer,Confirmed,PFSRC-UAE-000328,2026-07-24,Project role
+CLI-ROLE-0021,WAT-PRJ-009,Fujairah I IWP,WAT,ORG-UAE-088,NMDC Infra,EPC,Confirmed,PFSRC-UAE-000328,2026-07-24,May 2026 agreement
+CLI-ROLE-0022,WAT-PRJ-009,Fujairah I IWP,WAT,ORG-UAE-089,Lantania Aguas,Water-process EPC partner,Confirmed,PFSRC-UAE-000328,2026-07-24,May 2026 agreement
+CLI-ROLE-0023,WAT-PRJ-010,Hamriyah IWP,WAT,ORG-UAE-090,"Sharjah Electricity, Water and Gas Authority",Client / offtaker,Confirmed,PFSRC-UAE-000329,2026-07-24,Project role
+CLI-ROLE-0024,WAT-PRJ-010,Hamriyah IWP,WAT,ORG-UAE-081,ACWA Power,Developer,Confirmed,PFSRC-UAE-000329,2026-07-24,EPC unconfirmed
+CLI-ROLE-0025,WAT-PRJ-012,RAK wastewater treatment PPP,WAT,ORG-UAE-091,RAK Public Services Department,Public client,Confirmed,PFSRC-UAE-000093,2026-07-24,Project role
+CLI-ROLE-0026,WAT-PRJ-012,RAK wastewater treatment PPP,WAT,ORG-UAE-016,TAQA Water Solutions,PPP consortium member,Confirmed,PFSRC-UAE-000093,2026-07-24,Project role
+CLI-ROLE-0027,WAT-PRJ-012,RAK wastewater treatment PPP,WAT,ORG-UAE-087,Etihad Water and Electricity,PPP consortium member,Confirmed,PFSRC-UAE-000093,2026-07-24,Project role
+CLI-ROLE-0028,WAT-PRJ-012,RAK wastewater treatment PPP,WAT,ORG-UAE-092,Saur International,PPP consortium member,Confirmed,PFSRC-UAE-000093,2026-07-24,Project role
+CLI-ROLE-0029,WAT-PRJ-013,Tasreef unified stormwater programme,WAT,ORG-UAE-002,Dubai Municipality,Client,Confirmed,PFSRC-UAE-000088,2026-07-24,Programme owner
+CLI-ROLE-0030,WAT-PRJ-013,Tasreef unified stormwater programme,WAT,ORG-UAE-067,CSCEC Middle East,Named contractor,Confirmed limited,PFSRC-UAE-000088,2026-07-24,Exact Phase 2 allocation incomplete
+CLI-ROLE-0031,WAT-PRJ-013,Tasreef unified stormwater programme,WAT,ORG-UAE-094,DeTech Contracting,Named contractor,Confirmed limited,PFSRC-UAE-000088,2026-07-24,Exact Phase 2 allocation incomplete
+CLI-ROLE-0032,WAT-PRJ-014,Dubai Strategic Sewerage Tunnels,WAT,ORG-UAE-002,Dubai Municipality,Client,Confirmed,PFSRC-UAE-000089,2026-07-24,Programme owner
+CLI-ROLE-0033,WAT-PRJ-014,Dubai Strategic Sewerage Tunnels,WAT,ORG-UAE-051,Parsons,Feasibility / tender / PMC adviser,Confirmed,PFSRC-UAE-000331,2026-07-24,Project-specific adviser role
+CLI-ROLE-0034,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-017,EWEC,Procurer / offtaker,Confirmed,PFSRC-UAE-000245,2026-07-24,PPA terms not public
+CLI-ROLE-0035,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-138,Masdar,Developer,Confirmed,PFSRC-UAE-000245,2026-07-24,Project role
+CLI-ROLE-0036,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-096,TAQA Transmission,Grid collaboration,Confirmed,PFSRC-UAE-000245,2026-07-24,Network interface
+CLI-ROLE-0037,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-103,Larsen & Toubro,Preferred EPC,Letter of Award,PFSRC-UAE-000344,2026-07-24,Preserve preferred status wording
+CLI-ROLE-0038,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-104,POWERCHINA / HDEC,Preferred EPC,Letter of Award,PFSRC-UAE-000344,2026-07-24,Preserve preferred status wording
+CLI-ROLE-0039,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-108,JinkoSolar,Preferred module supplier,Confirmed preferred,PFSRC-UAE-000344,2026-07-24,2.6 GW scope
+CLI-ROLE-0040,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-109,JA Solar,Preferred module supplier,Confirmed preferred,PFSRC-UAE-000344,2026-07-24,2.6 GW scope
+CLI-ROLE-0041,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,ORG-UAE-111,CATL,Preferred BESS supplier,Confirmed preferred,PFSRC-UAE-000344,2026-07-24,19 GWh TENER scope
+CLI-ROLE-0042,PWR-PRJ-002,Al Ajban Solar PV,PWR,ORG-UAE-017,EWEC,Procurer / offtaker,Confirmed,PFSRC-UAE-000345,2026-07-24,Project PPA role
+CLI-ROLE-0043,PWR-PRJ-002,Al Ajban Solar PV,PWR,ORG-UAE-138,Masdar,Developer / investor,Confirmed,PFSRC-UAE-000345,2026-07-24,60% stated share
+CLI-ROLE-0044,PWR-PRJ-002,Al Ajban Solar PV,PWR,ORG-UAE-098,EDF power solutions,Developer / investor,Confirmed,PFSRC-UAE-000345,2026-07-24,20% stated share
+CLI-ROLE-0045,PWR-PRJ-002,Al Ajban Solar PV,PWR,ORG-UAE-099,KOWEPO,Developer / investor,Confirmed,PFSRC-UAE-000345,2026-07-24,20% stated share
+CLI-ROLE-0046,PWR-PRJ-003,Khazna Solar PV,PWR,ORG-UAE-017,EWEC,Procurer / offtaker,Confirmed,PFSRC-UAE-000346,2026-07-24,PPA role
+CLI-ROLE-0047,PWR-PRJ-003,Khazna Solar PV,PWR,ORG-UAE-138,Masdar,Developer,Confirmed,PFSRC-UAE-000347,2026-07-24,Equity split not stated
+CLI-ROLE-0048,PWR-PRJ-003,Khazna Solar PV,PWR,ORG-UAE-085,ENGIE,Developer,Confirmed,PFSRC-UAE-000347,2026-07-24,Equity split not stated
+CLI-ROLE-0049,PWR-PRJ-003,Khazna Solar PV,PWR,ORG-UAE-105,PowerChina,EPC,Confirmed,PFSRC-UAE-000347,2026-07-24,Legal entity to resolve
+CLI-ROLE-0050,PWR-PRJ-003,Khazna Solar PV,PWR,ORG-UAE-110,LONGi,Module supplier,Confirmed,PFSRC-UAE-000347,2026-07-24,Project supply role
+CLI-ROLE-0051,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-017,EWEC,Procurer / offtaker,Confirmed,PFSRC-UAE-000351,2026-07-24,PPA role
+CLI-ROLE-0052,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-015,TAQA,Developer / investor,Confirmed,PFSRC-UAE-000351,2026-07-24,60% project equity
+CLI-ROLE-0053,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-102,Aljomaih Energy & Water,Developer / investor,Confirmed,PFSRC-UAE-000351,2026-07-24,International consortium
+CLI-ROLE-0054,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-101,Sembcorp Industries,Developer / O&M investor,Confirmed,PFSRC-UAE-000351,2026-07-24,International consortium
+CLI-ROLE-0055,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-106,China Energy Engineering Consortium,EPC,Executed contract,PFSRC-UAE-000352,2026-07-24,Subsidiary legal names retained in source
+CLI-ROLE-0056,PWR-PRJ-009,Taweelah C IPP,PWR,ORG-UAE-107,Siemens Energy,Gas-turbine OEM,Confirmed,PFSRC-UAE-000351,2026-07-24,H-class turbines
+CLI-ROLE-0057,PWR-PRJ-013,MBR Solar Park Phase 6,PWR,ORG-UAE-004,DEWA,Client / shareholder,Confirmed,PFSRC-UAE-000354,2026-07-24,60% project-company share
+CLI-ROLE-0058,PWR-PRJ-013,MBR Solar Park Phase 6,PWR,ORG-UAE-138,Masdar,Developer / operator,Confirmed,PFSRC-UAE-000354,2026-07-24,40% project-company share
+CLI-ROLE-0059,PWR-PRJ-013,MBR Solar Park Phase 6,PWR,ORG-UAE-114,Shuaa Energy 4,Project company,Confirmed,PFSRC-UAE-000354,2026-07-24,Legal project entity
+CLI-ROLE-0060,PWR-PRJ-014,MBR Solar Park Phase 7,PWR,ORG-UAE-004,DEWA,Procurer,Confirmed,PFSRC-UAE-000357,2026-07-24,RFP stage
+CLI-ROLE-0061,PWR-PRJ-014,MBR Solar Park Phase 7,PWR,ORG-UAE-113,Deloitte,Transaction / tender adviser,Confirmed,PFSRC-UAE-000356,2026-07-24,Led consortium; members unnamed
+CLI-ROLE-0062,PWR-PRJ-015,Hatta pumped-storage hydro,PWR,ORG-UAE-004,DEWA,Client,Confirmed,PFSRC-UAE-000359,2026-07-24,Project owner
+CLI-ROLE-0063,PWR-PRJ-015,Hatta pumped-storage hydro,PWR,ORG-UAE-115,Strabag,EPC consortium member,Confirmed,PFSRC-UAE-000359,2026-07-24,Project award
+CLI-ROLE-0064,PWR-PRJ-015,Hatta pumped-storage hydro,PWR,ORG-UAE-116,ANDRITZ Hydro,EPC / hydro OEM,Confirmed,PFSRC-UAE-000359,2026-07-24,Project award
+CLI-ROLE-0065,PWR-PRJ-015,Hatta pumped-storage hydro,PWR,ORG-UAE-117,Özkar,EPC consortium member,Confirmed,PFSRC-UAE-000359,2026-07-24,Project award
+CLI-ROLE-0066,PWR-PRJ-015,Hatta pumped-storage hydro,PWR,ORG-UAE-098,EDF power solutions,Consultant / owner assistance,Confirmed,PFSRC-UAE-000359,2026-07-24,Project-specific appointment
+CLI-ROLE-0067,PML-PRJ-001,Al Rugaylat container and multipurpose terminal,PML,ORG-UAE-118,Fujairah Ports Authority,Authority / concession grantor,Agreement in principle,PFSRC-UAE-000363,2026-07-24,Not final concession
+CLI-ROLE-0068,PML-PRJ-001,Al Rugaylat container and multipurpose terminal,PML,ORG-UAE-011,DP World,Proposed concessionaire / operator,Agreement in principle,PFSRC-UAE-000363,2026-07-24,No EPC award
+CLI-ROLE-0069,PML-PRJ-002,Dibba General Cargo terminal,PML,ORG-UAE-118,Fujairah Ports Authority,Authority / concession grantor,Agreement in principle,PFSRC-UAE-000363,2026-07-24,Not final concession
+CLI-ROLE-0070,PML-PRJ-002,Dibba General Cargo terminal,PML,ORG-UAE-011,DP World,Proposed concessionaire / operator,Agreement in principle,PFSRC-UAE-000363,2026-07-24,No EPC award
+CLI-ROLE-0071,PML-PRJ-003,Khalifa Port Nimex LNG terminal,PML,ORG-UAE-009,AD Ports Group,Port owner / marine investor,Confirmed,PFSRC-UAE-000097,2026-07-24,Project role
+CLI-ROLE-0072,PML-PRJ-003,Khalifa Port Nimex LNG terminal,PML,ORG-UAE-122,Nimex Terminals,Terminal developer / investor,Confirmed,PFSRC-UAE-000097,2026-07-24,Operator identity to verify
+CLI-ROLE-0073,PML-PRJ-004,Khalifa Port Nimex LPG terminal,PML,ORG-UAE-009,AD Ports Group,Port owner / marine investor,Confirmed,PFSRC-UAE-000376,2026-07-24,Project role
+CLI-ROLE-0074,PML-PRJ-004,Khalifa Port Nimex LPG terminal,PML,ORG-UAE-122,Nimex Terminals,Terminal developer / investor,Confirmed,PFSRC-UAE-000376,2026-07-24,EPC and licensor unknown
+CLI-ROLE-0075,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,PML,ORG-UAE-124,CMA Terminals Khalifa Port,Project JV / operator,Confirmed,PFSRC-UAE-000098,2026-07-24,Project role
+CLI-ROLE-0076,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,PML,ORG-UAE-123,CMA Terminals,70% JV shareholder,Confirmed,PFSRC-UAE-000098,2026-07-24,Equity role
+CLI-ROLE-0077,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,PML,ORG-UAE-009,AD Ports Group,30% JV shareholder,Confirmed,PFSRC-UAE-000098,2026-07-24,Equity role
+CLI-ROLE-0078,PML-PRJ-006,EGA dedicated berth enhancement,PML,ORG-UAE-009,AD Ports Group,Port owner / co-investor,Confirmed,PFSRC-UAE-000168,2026-07-24,Project role
+CLI-ROLE-0079,PML-PRJ-006,EGA dedicated berth enhancement,PML,ORG-UAE-013,Emirates Global Aluminium,Berth user / co-investor,Confirmed,PFSRC-UAE-000168,2026-07-24,Delivery team unknown
+CLI-ROLE-0080,PML-PRJ-007,Saqr Port 2.0 Phase 1,PML,ORG-UAE-119,RAK Ports,Owner / developer,Confirmed,PFSRC-UAE-000366,2026-07-24,Project role
+CLI-ROLE-0081,PML-PRJ-007,Saqr Port 2.0 Phase 1,PML,ORG-UAE-128,Arab Center for Engineering Studies,Geotechnical investigation,Confirmed limited,PFSRC-UAE-000367,2026-07-24,Not master designer or PMC
+CLI-ROLE-0082,PML-PRJ-008,AD Ports consolidated inland logistics network,PML,ORG-UAE-009,AD Ports Group,Network developer / operator,Confirmed,PFSRC-UAE-000364,2026-07-24,Programme role
+CLI-ROLE-0083,PML-PRJ-008,AD Ports consolidated inland logistics network,PML,ORG-UAE-013,Emirates Global Aluminium,Anchor cargo-client MoU,Confirmed MoU,PFSRC-UAE-000364,2026-07-24,Commercial volume unknown
+CLI-ROLE-0084,PML-PRJ-008,AD Ports consolidated inland logistics network,PML,ORG-UAE-129,EMSTEEL Group,Anchor cargo-client MoU,Confirmed MoU,PFSRC-UAE-000364,2026-07-24,Commercial volume unknown
+CLI-ROLE-0085,PML-PRJ-008,AD Ports consolidated inland logistics network,PML,ORG-UAE-130,Al Ghurair Iron & Steel,Anchor cargo-client MoU,Confirmed MoU,PFSRC-UAE-000364,2026-07-24,Commercial volume unknown
+CLI-ROLE-0086,PML-PRJ-008,AD Ports consolidated inland logistics network,PML,ORG-UAE-131,Tenaris,Anchor cargo-client MoU,Confirmed MoU,PFSRC-UAE-000364,2026-07-24,Commercial volume unknown
+CLI-ROLE-0087,PML-PRJ-009,Lintara / DP World JAFZA logistics centre,PML,ORG-UAE-132,Lintara Properties,Developer / asset manager,Confirmed,PFSRC-UAE-000365,2026-07-24,Project role
+CLI-ROLE-0088,PML-PRJ-009,Lintara / DP World JAFZA logistics centre,PML,ORG-UAE-133,Arcapita Group,Parent investment platform,Confirmed,PFSRC-UAE-000365,2026-07-24,Corporate role
+CLI-ROLE-0089,PML-PRJ-009,Lintara / DP World JAFZA logistics centre,PML,ORG-UAE-011,DP World,Future logistics operator,Confirmed,PFSRC-UAE-000365,2026-07-24,Contractor unknown
+CLI-ROLE-0090,PML-PRJ-010,APT Global RAK Maritime City facility,PML,ORG-UAE-119,RAK Ports,Landlord / development partner,Confirmed MoU,PFSRC-UAE-000368,2026-07-24,FID unknown
+CLI-ROLE-0091,PML-PRJ-010,APT Global RAK Maritime City facility,PML,ORG-UAE-134,APT Global,Tenant investor,Confirmed MoU,PFSRC-UAE-000368,2026-07-24,Delivery team unknown
+CLI-ROLE-0092,PML-PRJ-011,RSA Cold Chain JAFZA facility,PML,ORG-UAE-135,RSA Cold Chain,Facility operator / JV vehicle,Confirmed,PFSRC-UAE-000375,2026-07-24,Operating asset
+CLI-ROLE-0093,PML-PRJ-011,RSA Cold Chain JAFZA facility,PML,ORG-UAE-136,Americold,JV partner,Confirmed,PFSRC-UAE-000375,2026-07-24,Exact percentage to verify
+CLI-ROLE-0094,PML-PRJ-011,RSA Cold Chain JAFZA facility,PML,ORG-UAE-137,RSA Global,JV partner,Confirmed,PFSRC-UAE-000375,2026-07-24,Exact percentage to verify
+CLI-ROLE-0095,PML-PRJ-011,RSA Cold Chain JAFZA facility,PML,ORG-UAE-011,DP World,Port / strategic partner,Confirmed,PFSRC-UAE-000375,2026-07-24,Not construction contractor

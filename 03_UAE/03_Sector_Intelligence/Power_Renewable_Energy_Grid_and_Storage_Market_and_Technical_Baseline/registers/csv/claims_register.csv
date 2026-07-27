@@ -1,0 +1,6 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+PWR-CLM-001,"The sector warrants a standalone controlled baseline because it has distinct utilities, IPP structures, codes, technologies and delivery ecosystems.",Sourced fact / controlled synthesis,PWR-S009|PWR-S010|PWR-S029,C3,Project-specific procurement and code versions remain controlling.
+PWR-CLM-002,RTC reached financial close in July 2026 and construction is underway.,Sourced fact / controlled synthesis,PWR-S006|PWR-S002,C3,PPA tenor and final status of every preferred supplier are not public.
+PWR-CLM-003,"DEWA Phase 7 was tendered at 2,000 MW PV plus 1,400 MW / 8,400 MWh BESS.",Sourced fact / controlled synthesis,PWR-S025,C3,No developer award was evidenced by the cut-off.
+PWR-CLM-004,Public project announcements identify major EPC/OEM parties more reliably than current consultants and PMCs.,Sourced fact / controlled synthesis,PWR-S012|PWR-S015|PWR-S020,C3,"Absence from announcements means unknown, not no appointment."
+PWR-CLM-005,Grid operability and model validation are material workstreams as inverter-based generation grows.,Sourced fact / controlled synthesis,PWR-S009|PWR-S011,C3,Exact study scope is project and connection-point specific.

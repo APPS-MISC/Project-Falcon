@@ -1,0 +1,6 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+PML-CLM-001,"The reviewed active pipeline covers ports, terminals, energy storage, inland logistics, warehouses and cold chain.",Sourced fact / controlled synthesis,PML-S010|PML-S001|PML-S011|PML-S012,C3,Projects remain at different and non-additive stages.
+PML-CLM-002,Most active projects do not publicly identify a complete consultant and contractor team.,Sourced fact / controlled synthesis,PML-S010|PML-S002|PML-S004|PML-S012,C3,Unknown is not evidence of no appointment.
+PML-CLM-003,AD Ports and DP World use separate supplier-registration and invitation routes.,Sourced fact / controlled synthesis,PML-S016|PML-S017,C3,Registration is not prequalification or invitation.
+PML-CLM-004,Saqr Port 2.0 has a confirmed geotechnical investigation relationship with ACES.,Sourced fact / controlled synthesis,PML-S014,C3,The survey does not establish master designer or PMC status.
+PML-CLM-005,"Historical NMDC, CHEC, BESIX and Jan De Nul relationships cannot be assigned to current expansions without new evidence.",Sourced fact / controlled synthesis,PML-S024|PML-S025|PML-S026,C3,Project and phase boundaries are controlling.

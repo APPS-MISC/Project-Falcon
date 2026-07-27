@@ -1,0 +1,28 @@
+﻿role_event_id,completed_project_id,organisation,role_type,role_status,source_refs,confidence,control_note
+CMP-ROLE-001,CMP-001,Abu Dhabi Government,owner / sponsor,Completed,CMP-S001,C4,Government sponsor explicitly evidenced
+CMP-ROLE-002,CMP-001,Abu Dhabi Housing Authority / ADPIC,programme delivery,Completed,CMP-S001,C3,Delivery interface; exact package responsibilities require verification
+CMP-ROLE-003,CMP-002,Dubai Roads and Transport Authority,owner / operator,Completed,CMP-S002,C4,Public authority project archive
+CMP-ROLE-004,CMP-003,Dubai Roads and Transport Authority,owner / operator,Completed,CMP-S002,C4,Public authority project archive
+CMP-ROLE-005,CMP-004,Dubai Roads and Transport Authority,owner / operator,Completed,CMP-S002,C4,Public authority project archive
+CMP-ROLE-006,CMP-005,Dubai Municipality,owner / delivery authority,Completed,CMP-S003,C4,Government completion release
+CMP-ROLE-007,CMP-006,ADPIC,programme delivery centre,Completed,CMP-S005,C3,Portfolio-level release; project-level mandate not decomposed
+CMP-ROLE-008,CMP-007,Abu Dhabi Airports,owner / operator,Completed,CMP-S005|CMP-S007,C4,Airport owner/operator role
+CMP-ROLE-009,CMP-008,ADPIC,programme delivery centre,Completed,CMP-S005,C3,Portfolio-level release
+CMP-ROLE-010,CMP-009,Abu Dhabi Government,owner / sponsor,Completed,CMP-S006,C4,Government sponsor explicitly evidenced
+CMP-ROLE-011,CMP-010,Abu Dhabi Airports,owner / operator,Operational,CMP-S007,C4,Airport owner/operator
+CMP-ROLE-012,CMP-011,Etihad Rail,owner / operator,Operational,CMP-S008,C4,Rail owner/operator
+CMP-ROLE-013,CMP-012,Etihad Rail,owner / operator,Operational,CMP-S009,C4,Rail owner/operator
+CMP-ROLE-014,CMP-013,Emirates Nuclear Energy Corporation,owner / developer,Completed construction,CMP-S010,C4,Owner/developer
+CMP-ROLE-015,CMP-013,Nawah Energy Company,operator ecosystem,Subsequent operations,CMP-S010,C3,Operational role noted; construction role not implied
+CMP-ROLE-016,CMP-014,Dubai Future Foundation,owner / operator,Operational,CMP-S011,C4,Government cultural institution
+CMP-ROLE-017,CMP-015,Empower,owner / developer / operator,Phase 1 operational,CMP-S012,C4,Operator annual report
+CMP-ROLE-018,CMP-016,Empower,owner / developer / operator,Operational,CMP-S013,C4,Operator annual report
+CMP-ROLE-019,CMP-017,Amazon Web Services,owner / operator,Operational,CMP-S014,C4,Operator launch announcement
+CMP-ROLE-020,CMP-018,Dubai Health Authority,owner / operator at completion,Operational,CMP-S015,C4,Government completion release
+CMP-ROLE-021,CMP-019,NMC Healthcare,owner / operator,Operational,CMP-S016,C4,Government inauguration release
+CMP-ROLE-022,CMP-020,Conares,owner / operator,Operational,CMP-S017,C4,Government/zone inauguration release
+CMP-ROLE-023,CMP-021,Global Surfaces FZE,owner / operator,Operational,CMP-S018,C4,Government/zone facility release
+CMP-ROLE-024,CMP-022,Department of Culture and Tourism – Abu Dhabi,owner / operator,Operational,CMP-S019,C4,Government opening release
+CMP-ROLE-025,CMP-022,Foster + Partners,architect,Completed,CMP-S019,C4,Architect explicitly named in government opening release
+CMP-ROLE-026,CMP-023,Department of Culture and Tourism – Abu Dhabi,owner / operator,Operational,CMP-S020,C4,Government opening release
+CMP-ROLE-027,CMP-023,Miral,development / delivery interface,Completed,CMP-S020,C3,Delivery interface; exact appointment scope requires separate evidence

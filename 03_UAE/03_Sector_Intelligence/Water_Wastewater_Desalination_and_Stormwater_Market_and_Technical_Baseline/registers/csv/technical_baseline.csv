@@ -1,0 +1,11 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+WAT-TECH-001,National water policy,"Demand reduction, productivity, reuse and emergency storage objectives","Include reuse, leakage, efficiency and resilience criteria","Target, baseline year and current performance separated",WAT-S009,C3
+WAT-TECH-002,Environmental assessment,Federal and authority-specific environmental controls,"Screen marine discharge, groundwater, sludge and receiving environment",Approved EIA/permit pathway,WAT-S022,C3
+WAT-TECH-003,Wastewater and sludge,Reuse class and biosolids route are project specific,"Define treatment class, end use, sludge handling and disposal early",Authority-accepted reuse and biosolids basis,WAT-S023,C3
+WAT-TECH-004,Abu Dhabi water quality,"DoE Water Quality, Recycled Water and supply regulations","Apply sampling, quality, licensed-operator and connection controls",Compliant quality and connection schedule,WAT-S008,C3
+WAT-TECH-005,Marine intake/outfall,"Site-specific modelling, baseline and monitoring","Complete hydrodynamic, mixing-zone and ecological assessment",Permit-ready impact and monitoring package,WAT-S022|WAT-S005,C3
+WAT-TECH-006,Dubai STP design,"DM-specific design horizon, peaks, tertiary treatment and redundancy",Use approved basis of design and deviations register,DM approval and whole-life operability,WAT-S023,C3
+WAT-TECH-007,Dubai stormwater,"Return periods, calibrated models, tides, surge and climate allowance",Model design and check events with asset-specific criticality,No unacceptable flooding at defined events,WAT-S024,C3
+WAT-TECH-008,DEWA transmission,"Approved materials, pressure classes and hydraulic model formats","Confirm GRE, diameters, NOCs and InfoWorks/EPANET requirements",Tender-compliant hydraulic and materials basis,WAT-S025,C3
+WAT-TECH-009,Smart networks,"SCADA, AMI, pressure and leakage optimisation","Link model calibration, telemetry and operating interventions","Verified loss, pressure and service-level improvement",WAT-S027,C3
+WAT-TECH-010,Commissioning,"Process, marine, network and operator interfaces","Systemise testing, performance, handover data and operator readiness","Accepted capacity, quality, energy and availability tests",WAT-S005|WAT-S016,C3

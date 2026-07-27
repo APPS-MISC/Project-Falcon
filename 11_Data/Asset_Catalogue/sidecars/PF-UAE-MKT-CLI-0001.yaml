@@ -3,63 +3,53 @@ asset_class: market_intelligence_report
 title: UAE Client, Developer, Consultant and Opportunity Register
 country_scope:
 - UAE
-domain:
-- MKT
-- DAT
-- COM
-sector_scope:
-- GENERAL
-- CMR
-- INF
-- AP
-- RLT
-- DC
-- DCL
-- HC
-- IND
-revision: Issue 0.1
+domain: [MKT, DAT, COM]
+sector_scope: [GENERAL, CMR, INF, AP, RLT, DC, DCL, HC, IND, WAT, PWR, PML]
+revision: Issue 0.2
 status: stakeholder_review
 classification: internal_strategic
 owner_role: Market Intelligence / Client Development Lead
 custodian_role: Enterprise Knowledge Lead
-work_package_id: WP-P1-WS03-001
-issue_date: '2026-07-22'
+work_package_id: WP-P1-WS03-002
+issue_date: '2026-07-24'
 effective_date: null
-evidence_cutoff: '2026-07-22'
-review_due: '2026-10-22'
+evidence_cutoff: '2026-07-24'
+review_due: '2026-10-24'
 language: en-AU
-source_register: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.xlsx
-parent_assets:
-- PF-UAE-MKT-INV-0001
-- PF-UAE-MKT-OUT-0001
-- PF-UAE-MKT-ENT-0001
-downstream_assets:
-- PF-UAE-REG-AUT-0001
-- PF-UAE-COM-ENV-0001
-- PF-UAE-DC-MKT-0001
+source_register: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.2.xlsx
+parent_assets: [PF-UAE-MKT-INV-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001]
+downstream_assets: [PF-UAE-REG-AUT-0001, PF-UAE-COM-ENV-0001, PF-UAE-DC-MKT-0001, PF-UAE-WAT-MKT-0001, PF-UAE-PWR-MKT-0001, PF-UAE-PML-MKT-0001, Gate-M1]
 supersedes: []
-keywords:
-- UAE clients
-- developers
-- consultants and PMCs
-- contractors and partners
-- procurement access
-- opportunity qualification
-- AI-ready pursuit system
+keywords: [UAE clients, developers, consultants and PMCs, contractors and EPCs, OEMs and suppliers, project roles, award packages, procurement access, relationship intelligence]
 schema_version: PF-META-1.0
 approval_reference: null
 confidence: C3
 file_paths:
   markdown: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/source/PF-UAE-MKT-CLI-0001.md
-  docx: 13_Publications/DOCX/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.docx
-  pdf: 13_Publications/PDF/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.pdf
-  xlsx: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.1.xlsx
+  docx: 13_Publications/DOCX/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.2.docx
+  pdf: 13_Publications/PDF/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.2.pdf
+  html: 13_Publications/HTML/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.2.html
+  xlsx: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/PF-UAE-MKT-CLI-0001_UAE_Client_Developer_Consultant_and_Opportunity_Register_Issue_0.2.xlsx
   csv: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/registers/csv/source_register.csv
   figures: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/figures
   evidence: 03_UAE/01_Country_Intelligence/Client_Developer_Consultant_and_Opportunity_Register/evidence
   sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-MKT-CLI-0001.yaml
+checksums:
+  markdown: 60ef69f7f5d729e35e0f79aed8c7d60ca441a9bfa5624931fdc0cb4f6ac9db74
+  docx: 2975fca1a68448dd13f66b733c2ba0c62cbbf579bb57e43233523d5722b16a10
+  pdf: 714bc44cb3b421301e5abca63ee676ed497a7b78443dd1a91a17d5581912981f
+  html: 1fd131f131928e8572d64538b5b10732dbd180687bc7aca0e43af3f651a09e04
+  xlsx: 7d0f86aa0b40cad146163f0d9a84dc1c87f8a97164b03b845fb7456f0848577c
+  csv: 8538d9605e937cfb7590c0a8a6cdd75705f4a3bfae00d5cdc2d659f152b8b89f
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 183
+  reused_sources: 56
+  new_sources: 127
+  issue_0_2_new_sources: 60
 control_notes:
-- Consultancy-led launch; turnkey and principal-contractor delivery remain on hold.
-- Public-source baseline only; private contact and relationship annex deferred to a controlled revision.
-- Individual and affiliated-company credentials require evidence, permission, exact attribution and tender acceptance.
-- Announced capital values are not addressable revenue and registration is not prequalification.
+  - Issue 0.2 adds canonical public organisation endpoints, detailed WAT/PWR/PML project roles, award-package evidence and explicit relationship-quality gaps.
+  - Historical or adjacent relationships must not be represented as current appointments, teaming, access or procurement authority without evidence.
+  - Private contacts, buyer maps and access strength remain outside this public-source controlled issue.
+  - Announced capital values are not addressable revenue and registration is not prequalification.

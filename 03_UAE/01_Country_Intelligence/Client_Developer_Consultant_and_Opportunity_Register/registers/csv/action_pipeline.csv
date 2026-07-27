@@ -15,3 +15,5 @@
 3-6 months,Proposals,"Develop three reference technical offers: assurance, commissioning, optimisation",Engineering Director,Controlled service offer templates,Not started,
 6-12 months,Pipeline,Convert verified targets into bid/no-bid records with fee-at-risk controls,Programme Sponsor,Qualified-opportunity dossiers,Not started,
 12-24 months,Establishment,Use anchor opportunity and regulator feedback to decide LLC versus branch,Programme Sponsor,Gate M1 / establishment decision evidence,Not started,
+0-30 days,Relationship graph,"Validate current designer, PMC, EPC and package roles for the top WAT/PWR/PML projects.",Client Development Lead,Canonical project-role records with current sources,Not started,
+0-30 days,Graph quality,Resolve legal names and remove every free-text endpoint.,Enterprise Knowledge Lead,Zero orphan organisation endpoints,Completed for public Issue 0.2 baseline,Private contacts remain separate.

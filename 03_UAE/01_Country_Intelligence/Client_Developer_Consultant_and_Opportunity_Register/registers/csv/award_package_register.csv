@@ -1,0 +1,27 @@
+﻿package_id,project_id,project,package,buyer_organisation_id,buyer,awarded_organisation_id,awardee,status,source_ids,control_note
+WAT-PKG-001,WAT-PRJ-004,Hassyan Phase 1 IWP,Hassyan EPC,ORG-UAE-004,DEWA,ORG-UAE-082,SIDEM / Veolia Water Technologies,Awarded / commissioning,PFSRC-UAE-000094,EPC consortium includes SEPCOIII
+WAT-PKG-002,WAT-PRJ-005,Taweelah RO IWP,Taweelah EPC,ORG-UAE-081,ACWA Power,ORG-UAE-083,SEPCOIII,Completed,PFSRC-UAE-000324,Abengoa Agua also in EPC
+WAT-PKG-003,WAT-PRJ-006,Mirfa 2 RO,Mirfa 2 EPC,ORG-UAE-085,ENGIE,ORG-UAE-075,Al Nasr Contracting,Completed,PFSRC-UAE-000325,SIDEM also in EPC
+WAT-PKG-004,WAT-PRJ-006,Mirfa 2 RO,Mirfa 2 pump supply,ORG-UAE-085,ENGIE,ORG-UAE-095,Torishima Pump,Completed,PFSRC-UAE-000338,53 pumps
+WAT-PKG-005,WAT-PRJ-009,Fujairah I IWP,Fujairah I EPC,ORG-UAE-087,Etihad Water and Electricity,ORG-UAE-088,NMDC Infra,Awarded May 2026,PFSRC-UAE-000328,Lantania Aguas partner
+WAT-PKG-006,WAT-PRJ-013,Tasreef unified stormwater programme,Tasreef Phase 2 contractor relationship,ORG-UAE-002,Dubai Municipality,ORG-UAE-067,CSCEC Middle East,Confirmed; allocation incomplete,PFSRC-UAE-000088,Do not infer exact package
+WAT-PKG-007,WAT-PRJ-014,Dubai Strategic Sewerage Tunnels,DSST adviser / PMC,ORG-UAE-002,Dubai Municipality,ORG-UAE-051,Parsons,Confirmed,PFSRC-UAE-000331,Advisory appointment
+PWR-PKG-001,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,RTC EPC package,ORG-UAE-138,Masdar,ORG-UAE-103,Larsen & Toubro,Preferred / Letter of Award,PFSRC-UAE-000344,Final contract status to verify
+PWR-PKG-002,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,RTC EPC package,ORG-UAE-138,Masdar,ORG-UAE-104,POWERCHINA / HDEC,Preferred / Letter of Award,PFSRC-UAE-000344,Final contract status to verify
+PWR-PKG-003,PWR-PRJ-001,Abu Dhabi RTC solar and BESS,RTC BESS supply,ORG-UAE-138,Masdar,ORG-UAE-111,CATL,Preferred supplier,PFSRC-UAE-000344,19 GWh TENER
+PWR-PKG-004,PWR-PRJ-003,Khazna Solar PV,Khazna EPC,ORG-UAE-138,Masdar,ORG-UAE-105,PowerChina,Confirmed,PFSRC-UAE-000347,Legal entity to resolve
+PWR-PKG-005,PWR-PRJ-003,Khazna Solar PV,Khazna module supply,ORG-UAE-138,Masdar,ORG-UAE-110,LONGi,Confirmed,PFSRC-UAE-000347,Project supply
+PWR-PKG-006,PWR-PRJ-009,Taweelah C IPP,Taweelah C EPC,ORG-UAE-015,TAQA,ORG-UAE-106,China Energy Engineering Consortium,Executed contract,PFSRC-UAE-000352,Subsidiary legal names in filing
+PWR-PKG-007,PWR-PRJ-009,Taweelah C IPP,Taweelah C gas turbines,ORG-UAE-015,TAQA,ORG-UAE-107,Siemens Energy,Confirmed,PFSRC-UAE-000351,H-class turbines
+PWR-PKG-008,PWR-PRJ-014,MBR Solar Park Phase 7,Phase 7 transaction / tender advice,ORG-UAE-004,DEWA,ORG-UAE-113,Deloitte,Appointed,PFSRC-UAE-000356,Consortium members unnamed
+PWR-PKG-009,PWR-PRJ-015,Hatta pumped-storage hydro,Hatta EPC consortium,ORG-UAE-004,DEWA,ORG-UAE-115,Strabag,Awarded,PFSRC-UAE-000359,ANDRITZ and Özkar also in consortium
+PWR-PKG-010,PWR-PRJ-015,Hatta pumped-storage hydro,Hatta consultant,ORG-UAE-004,DEWA,ORG-UAE-098,EDF power solutions,Appointed,PFSRC-UAE-000359,Owner-assistance role
+PML-PKG-001,PML-PRJ-001,Al Rugaylat container and multipurpose terminal,Proposed 50-year terminal concession,ORG-UAE-118,Fujairah Ports Authority,ORG-UAE-011,DP World,Agreement in principle,PFSRC-UAE-000363,Not final concession
+PML-PKG-002,PML-PRJ-003,Khalifa Port Nimex LNG terminal,Nimex marine infrastructure,ORG-UAE-009,AD Ports Group,,Unknown / verification required,Defined; award unknown,PFSRC-UAE-000097,Dredging and jetties
+PML-PKG-003,PML-PRJ-004,Khalifa Port Nimex LPG terminal,Nimex LPG process and tank package,ORG-UAE-122,Nimex Terminals,,Unknown / verification required,Defined; award unknown,PFSRC-UAE-000376,EPC and licensor unknown
+PML-PKG-004,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,"CMA Phase 2 quay, yard and reefer",ORG-UAE-124,CMA Terminals Khalifa Port,,Unknown / verification required,Approved; award unknown,PFSRC-UAE-000098,Consultant and EPC unknown
+PML-PKG-005,PML-PRJ-006,EGA dedicated berth enhancement,EGA berth enhancement,ORG-UAE-009,AD Ports Group,,Unknown / verification required,Agreement; award unknown,PFSRC-UAE-000168,Designer and contractor unknown
+PML-PKG-006,PML-PRJ-007,Saqr Port 2.0 Phase 1,Saqr 2.0 geotechnical survey,ORG-UAE-119,RAK Ports,ORG-UAE-128,Arab Center for Engineering Studies,Confirmed limited service,PFSRC-UAE-000367,Not master designer
+PML-AWD-001,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,Original CMA terminal marine works,ORG-UAE-009,AD Ports Group,ORG-UAE-125,NMDC Group,Historical Phase 1,PFSRC-UAE-000377,Do not infer Phase 2
+PML-AWD-002,PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,Original CMA terminal topside works,ORG-UAE-009,AD Ports Group,ORG-UAE-126,China Harbour Engineering Company,Historical Phase 1,PFSRC-UAE-000378,Do not infer Phase 2
+PML-PKG-007,PML-PRJ-009,Lintara / DP World JAFZA logistics centre,Lintara construction,ORG-UAE-132,Lintara Properties,,Unknown / verification required,Construction; award unknown,PFSRC-UAE-000365,Identify contractor and designer

@@ -1,0 +1,8 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+PML-RSK-001,Agreement or MoU is reported as final concession or award.,5,5,25,Preserve exact stage wording and require FID/NTP or award evidence.,New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-002,Historical contractor relationship is assigned to a new phase.,4,4,16,Retain project/phase boundary on every relationship edge.,New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-003,"Projected revenue, capex and capacity are aggregated.",5,5,25,"Separate value type, unit, period and status.",New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-004,Supplier registration is treated as qualification or invitation.,4,4,16,"Track registration, prequalification and invitation separately.",New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-005,Port security or conflict rules limit access and teaming.,3,4,12,"Validate access, data and conflict controls before engagement.",New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-006,LNG/LPG process and HSE liability exceeds competence.,3,5,15,Specialist-led role with explicit liability and assurance boundaries.,New evidence or pursuit decision,Sector Intelligence Lead
+PML-RSK-007,Cold-chain requirements are generalised across product classes.,3,4,12,"Define food, pharma, chemical or general-use requirements separately.",New evidence or pursuit decision,Sector Intelligence Lead

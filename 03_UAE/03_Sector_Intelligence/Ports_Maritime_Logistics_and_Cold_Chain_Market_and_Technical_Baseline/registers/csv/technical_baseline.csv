@@ -1,0 +1,11 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+PML-TECH-001,Federal maritime law,"Navigation, registration and freight-forwarding framework",Separate federal maritime obligations from port construction approvals,Applicable legal and licence matrix,PML-S018,C3
+PML-TECH-002,Port operational controls,"Harbour master, permits, security and shutdown windows","Plan notices, PTW, dangerous goods and operational interfaces",Approved access and execution plan,PML-S013,C3
+PML-TECH-003,Marine environmental approvals,"Dredging, disposal, coastal processes and ecology","Early EIA, metocean, sediment and monitoring strategy",Permit-ready impact and monitoring package,PML-S008,C3
+PML-TECH-004,Marine civil,"Metocean, bathymetry, navigation, geotechnical and durability","Verify quay loads, fenders, mooring, scour and climate resilience",Owner-accepted design basis,PML-S013|PML-S014,C3
+PML-TECH-005,Terminal systems,"Crane/yard power, gates, TOS, OCR, PCS and rail","Define power, controls, data, cybersecurity and interfaces",Integrated operational performance,PML-S009,C3
+PML-TECH-006,Reefer infrastructure,"Yard capacity, power quality and redundancy","Design distribution, monitoring, resilience and maintenance access",Available reefer points and recovery time,PML-S002,C3
+PML-TECH-007,Cold chain,Product-specific temperatures and storage practice,"Zone refrigeration, alarms, backup power, docks and validation",Mapped/validated temperature and uptime,PML-S022|PML-S027,C3
+PML-TECH-008,LNG/LPG and dangerous goods,Cryogenic/process and hazardous-area consequences,"Specialist process safety, containment, ESD, fire and QRA",Licensed specialist safety case,PML-S001|PML-S023,C3
+PML-TECH-009,Rail and dry-port interfaces,"Cargo, siding, terminal and data handoffs","Capacity, operations, utilities and interface management",End-to-end throughput and operability,PML-S011,C3
+PML-TECH-010,Operational readiness,"People, process, systems, assets and emergency response","ORAT, integrated testing, training, asset data and spares",Accepted readiness and opening criteria,PML-S002|PML-S012,C3

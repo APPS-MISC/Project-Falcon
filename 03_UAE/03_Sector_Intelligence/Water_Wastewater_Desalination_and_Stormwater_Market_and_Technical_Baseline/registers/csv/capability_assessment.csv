@@ -1,0 +1,10 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+WAT-CAPAB-001,Owner-engineer and technical advisory,4,2,3,4.4,Lead / partner,Comparable water references and local authority coverage,"Validate references, partners and accountability"
+WAT-CAPAB-002,RO feasibility and concept design,4,2,3,4.1,Partner-led,Process and marine specialist credentials,"Validate references, partners and accountability"
+WAT-CAPAB-003,Hydraulic and network modelling,4,2,3,4.5,Lead,Authority model formats and calibrated data,"Validate references, partners and accountability"
+WAT-CAPAB-004,Construction supervision and QA/QC,4,2,3,4.0,Selective lead,Local classification and site resources,"Validate references, partners and accountability"
+WAT-CAPAB-005,Commissioning and operational readiness,4,2,3,4.6,Priority lead,Process guarantees and operator acceptance,"Validate references, partners and accountability"
+WAT-CAPAB-006,Digital water and loss reduction,4,2,3,4.5,Lead,SCADA/AMI integration partner,"Validate references, partners and accountability"
+WAT-CAPAB-007,Marine and environmental advisory,4,2,3,3.8,Specialist partner,Licensed EIA and hydrodynamic capability,"Validate references, partners and accountability"
+WAT-CAPAB-008,"Reuse, sludge and odour engineering",4,2,3,4.2,Lead / partner,Process and biosolids evidence,"Validate references, partners and accountability"
+WAT-CAPAB-009,Stormwater tunnel and pumping assurance,4,2,3,4.3,Partner-led priority,"Deep tunnel, hydraulic and pumping credentials","Validate references, partners and accountability"

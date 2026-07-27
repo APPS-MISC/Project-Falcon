@@ -1,0 +1,8 @@
+﻿risk_id,risk,likelihood,impact,score,response,trigger,owner
+PWR-RSK-001,PV AC/DC and BESS power/energy bases are conflated.,5,5,25,Retain exact declared unit basis and mark unstated bases unknown.,New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-002,Preferred supplier is reported as executed contract.,4,4,16,Preserve source wording and require contract evidence for status upgrade.,New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-003,Policy capacity targets are treated as project pipeline.,4,4,16,Separate dated policy statements from project records.,New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-004,Clean energy and renewable energy are conflated.,4,3,12,State that UAE clean-energy measures may include nuclear.,New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-005,"Grid, BESS safety or nuclear scope exceeds competence.",3,5,15,Specialist-led role and explicit hold boundaries.,New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-006,Utility registration is treated as project access.,4,4,16,"Map developer, lender, EPC and OEM routes for each project.",New evidence or pursuit decision,Sector Intelligence Lead
+PWR-RSK-007,Capital investment and EPC values become revenue estimates.,5,5,25,Require separate package and fee evidence before commercial modelling.,New evidence or pursuit decision,Sector Intelligence Lead

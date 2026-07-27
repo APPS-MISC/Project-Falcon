@@ -1,0 +1,11 @@
+﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
+PWR-TECH-001,Power-system studies,EWEC/DEWA network and project-specific models,"Load flow, fault, transient and small-signal stability",Accepted model and operability envelope,PWR-S009|PWR-S011,C3
+PWR-TECH-002,Grid-code compliance,Current emirate code and connection agreement,"Fault ride-through, frequency, reactive power and voltage control",Verified compliance at connection point,PWR-S011|PWR-S029,C3
+PWR-TECH-003,Protection and power quality,"Plant, substation and network interfaces","Protection coordination, harmonics, grounding and insulation studies",Approved settings and power-quality limits,PWR-S011,C3
+PWR-TECH-004,PV performance,"Desert soiling, temperature and declared AC/DC basis","Yield, degradation, bifacial, tracker and DC/AC review",Bankable P50/P90 and tested performance ratio,PWR-S009,C3
+PWR-TECH-005,BESS bankability,"Power, energy, duty cycle and augmentation plan","Cell/integrator, degradation, warranty and availability review",Usable energy and lifecycle guarantee,PWR-S012|PWR-S025,C3
+PWR-TECH-006,BESS safety,Thermal-runaway and emergency-response consequences,"Separation, detection, ventilation, fire and consequence analysis",Authority-accepted safety case,PWR-S028,C3
+PWR-TECH-007,Plant controls,PPC/EMS/SCADA and dispatch integration,"Grid-forming/following, synthetic inertia and set-point testing",Validated dynamic response and communications,PWR-S009|PWR-S011,C3
+PWR-TECH-008,Testing and commissioning,EPC/OEM guarantees and grid witness requirements,"FAT, SAT, model validation, performance and availability tests",Contractual completion and grid acceptance,PWR-S026|PWR-S006,C3
+PWR-TECH-009,Flexible thermal generation,"Cycling, emissions, fuel/water and future interfaces","Heat-rate, start profile, ramping and reliability verification",Guaranteed flexibility and emissions,PWR-S019,C3
+PWR-TECH-010,OT cybersecurity,"Generation, BESS, substation and dispatch systems","Network architecture, access, patching, logging and incident response",Approved controls and recoverability,PWR-S011,C3

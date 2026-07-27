@@ -1,0 +1,6 @@
+﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
+PWR-BMK-001,2026-07-24,UAE / stated geography,19.8 GW,2030 national clean installed-capacity target,Published metric,UAE Government,PWR-S007,C3,Do not sum unless scope and unit are identical,Policy target; clean energy includes nuclear.
+PWR-BMK-002,2026-07-24,UAE / stated geography,5.2 GWdc + 19 GWh,Abu Dhabi RTC solar and BESS,Published metric,Masdar / EWEC,PWR-S006|PWR-S012,C3,Do not sum unless scope and unit are identical,Project scale; 1 GW continuous output is a separate measure.
+PWR-BMK-003,2026-07-24,UAE / stated geography,"2,000 MW + 1,400 MW / 8,400 MWh",DEWA Solar Park Phase 7 tender,Published metric,DEWA,PWR-S025,C3,Do not sum unless scope and unit are identical,PV AC/DC basis not stated in the source.
+PWR-BMK-004,2026-07-24,UAE / stated geography,1.5 GWac,Khazna Solar PV,Published metric,EWEC / ENGIE,PWR-S014|PWR-S015,C3,Do not sum unless scope and unit are identical,Financial-close project; target timing remains forward-looking.
+PWR-BMK-005,2026-07-24,UAE / stated geography,5.6 GW,Barakah operating capacity,Published metric,EWEC,PWR-S021,C3,Do not sum unless scope and unit are identical,Nuclear clean-energy benchmark; not renewable capacity.

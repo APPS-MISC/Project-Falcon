@@ -1,0 +1,48 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-PML-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Ports, Maritime, Logistics and Cold Chain Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [PML]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Ports and Logistics Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-013
+issue_date: 2026-07-24
+effective_date: null
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, PF-UAE-MKT-OUT-0001 Issue 0.2, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/registers/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/source/PF-UAE-PML-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/registers/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: a1dac166b306cd3d7a81494eef5cba58cefc8a981779901b9397e19417416717
+  docx: d5782a99a364911ca17276f3990f52b93f35962088cfa017454daf1e9a724303
+  pdf: 7d55cee94ae2d824363e7fa1224f53a971ee62d3773e7010e5d2c7e7dee60e42
+  html: f76e5bf6b5b212136f8d00add5918cd26ece245381db0cb53484ea43984d3018
+  xlsx: f8a044dd7a7198df960fe9ea1868830a8bd2807eda5298dde73474d7971ff7de
+  csv: f5f20d3c93bd0e478f1c325ce9f0d7b7998ce399b1c61322307319adf2ad724a
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 27
+  reused_sources: 8
+  new_sources: 19
+control_notes:
+  - Named projects and disclosed roles are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

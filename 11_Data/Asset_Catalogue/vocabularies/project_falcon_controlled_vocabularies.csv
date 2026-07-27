@@ -70,3 +70,6 @@ language,en-AE,English - United Arab Emirates context.,1.0
 language,en-SA,English - Saudi Arabia context.,1.0
 language,ar-AE,Arabic - United Arab Emirates.,1.0
 language,ar-SA,Arabic - Saudi Arabia.,1.0
+sector_scope,WAT,"Water, wastewater, desalination and stormwater.",1.0
+sector_scope,PWR,"Power, renewable energy, grid and storage.",1.0
+sector_scope,PML,"Ports, maritime, logistics and cold chain.",1.0
