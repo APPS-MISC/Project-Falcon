@@ -1,6 +1,6 @@
 ﻿standard_id,reference,application,control_rule,source_refs
-IND-STD-001,MoIAT industrial licensing/registry,Federal — Industrial establishment approval and registry,Use current service requirements,IND-S001
-IND-STD-002,Local economic and zone licences,Emirate/zone — Site and operating permissions,KEZAD/owner-specific controls,IND-S001
-IND-STD-003,Environmental assessment and licensing,Emirate-specific — Pre-construction and operational environmental gates,Process and emission specific,IND-S001
-IND-STD-004,"Fire, HSE and hazardous-material controls",Authority/owner — Life safety and industrial risk,Specialist design and approval,IND-S001
-IND-STD-005,ADNOC owner standards and qualification,"Owner-specific — Vendor, integrity, ICV and technical qualification",Registration is not qualification,IND-S001
+IND-STD-001,MoIAT industrial licensing/registry,Federal — Industrial establishment approval and registry,Use current service requirements,IND-S013
+IND-STD-002,Local economic and zone licences,Emirate/zone — Site and operating permissions,KEZAD/owner-specific controls,IND-S006|IND-S007
+IND-STD-003,Environmental assessment and licensing,Emirate-specific — Pre-construction and operational environmental gates,Process and emission specific,IND-S012
+IND-STD-004,Project and owner engineering controls,"TAZIZ/ADNOC — Package-specific EPC, supplier and integrity requirements",Use current owner and package requirements; registration is not qualification,IND-S004|IND-S010
+IND-STD-005,ADNOC owner standards and qualification,"Owner-specific — Vendor, integrity, ICV and technical qualification",Registration is not qualification,IND-S009|IND-S010

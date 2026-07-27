@@ -1,5 +1,5 @@
 ﻿standard_id,reference,application,control_rule,source_refs
 DCL-STD-001,Abu Dhabi DoE District Cooling Regulation,"Abu Dhabi — Licensing, tariff, procurement and customer protection",Arabic text prevails over English translation,DCL-S001
-DCL-STD-002,Abu Dhabi District Cooling Metering Code,"Abu Dhabi — Plant and ETS metering, testing and data",Use current effective edition,DCL-S001
-DCL-STD-003,Executive Council Resolution No. 6 of 2021,Dubai — District-cooling service regulation,Apply with current RSB permit requirements,DCL-S001
-DCL-STD-004,Dubai RSB permit framework,"Dubai — Operators, single-building systems and billing agents",Live requirements require issue-date capture,DCL-S001
+DCL-STD-002,Abu Dhabi District Cooling Metering Code,"Abu Dhabi — Plant and ETS metering, testing and data",Use current effective edition,DCL-S002
+DCL-STD-003,Executive Council Resolution No. 6 of 2021,Dubai — District-cooling service regulation,Apply with current RSB permit requirements,DCL-S005
+DCL-STD-004,Dubai RSB permit framework,"Dubai — Operators, single-building systems and billing agents",Live requirements require issue-date capture,DCL-S004

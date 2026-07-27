@@ -8,6 +8,8 @@ import json
 import re
 import subprocess
 import sys
+import zipfile
+from html import unescape
 from collections import Counter
 from pathlib import Path
 
@@ -136,6 +138,190 @@ def validate_sidecar(path: Path, manifest_row: dict[str, str]) -> None:
                 fail(f"{path.name} requires {required} for {asset_class}")
 
 
+
+TARGET_SECTOR_ASSETS = {
+    "PF-UAE-DCL-MKT-0001", "PF-UAE-AP-MKT-0001", "PF-UAE-RLT-MKT-0001",
+    "PF-UAE-HC-MKT-0001", "PF-UAE-CMR-MKT-0001", "PF-UAE-INF-MKT-0001",
+    "PF-UAE-IND-MKT-0001",
+}
+ROW_LINEAGE_TABLES = {
+    "claims_register.csv": "source_refs",
+    "pipeline_register.csv": "source_refs",
+    "standards_register.csv": "source_refs",
+    "technical_baseline.csv": "source_refs",
+    "capacity_benchmarks.csv": "source_ref",
+    "ecosystem_register.csv": "source_refs",
+}
+CLAIM_TYPES = {"sourced_fact", "transformation", "assumption", "inference", "recommendation", "decision"}
+CLAIM_FIELDS = {
+    "claim_id", "claim", "claim_type", "source_refs", "transformation_logic",
+    "as_of_date", "confidence", "confidence_basis", "limitation",
+    "review_status", "accountable_owner",
+}
+PUBLICATION_SECTIONS = [
+    "Purpose, Scope and Evidence Cut-off",
+    "Executive Decision",
+    "Key Findings",
+    "Named Projects, Parties, Unknowns and Sources",
+    "Evidenced Relationships",
+    "Procurement and Access Routes",
+    "Regulatory and Technical Baseline",
+    "HVAC/MEP-Specific Technical Implications",
+    "Capability and Partner Boundaries",
+    "Risks, Conflicts and Evidence Gaps",
+    "Point-of-Action Validation Actions",
+    "Controlled Source Table",
+    "Non-Authorisation Statement",
+]
+PUBLICATION_ALIASES = {
+    "Purpose, Scope and Evidence Cut-off": ["Purpose, Scope and Evidence Cut-off", "Evidence cut-off"],
+    "Executive Decision": ["Executive Decision"],
+    "Key Findings": ["Key Findings"],
+    "Named Projects, Parties, Unknowns and Sources": ["Named Projects, Parties, Unknowns and Sources", "Named projects and evidenced parties"],
+    "Evidenced Relationships": ["Evidenced Relationships", "Relationships, procurement and access"],
+    "Procurement and Access Routes": ["Procurement and Access Routes", "Relationships, procurement and access"],
+    "Regulatory and Technical Baseline": ["Regulatory and Technical Baseline", "Regulatory baseline"],
+    "HVAC/MEP-Specific Technical Implications": ["HVAC/MEP-Specific Technical Implications", "HVAC/MEP implications and capability boundaries"],
+    "Capability and Partner Boundaries": ["Capability and Partner Boundaries", "HVAC/MEP implications and capability boundaries"],
+    "Risks, Conflicts and Evidence Gaps": ["Risks, Conflicts and Evidence Gaps"],
+    "Point-of-Action Validation Actions": ["Point-of-Action Validation Actions", "Point-of-action validation"],
+    "Controlled Source Table": ["Controlled Source Table", "Controlled sources"],
+    "Non-Authorisation Statement": ["Non-Authorisation Statement", "Non-authorisation"],
+}
+
+
+def sidecar_file_path(text: str, key: str) -> str:
+    in_paths = False
+    for line in text.splitlines():
+        if line.strip() == "file_paths:" and not line.startswith((" ", "\\t")):
+            in_paths = True
+            continue
+        if in_paths and line and not line.startswith("  "):
+            break
+        if in_paths:
+            match = re.match(rf"^  {re.escape(key)}:\s*(.+?)\s*$", line)
+            if match:
+                return match.group(1).strip().strip("'\\\"")
+    return ""
+
+
+def normalise_publication_text(value: str) -> str:
+    value = unescape(re.sub(r"<[^>]+>", " ", value))
+    return re.sub(r"\s+", " ", value).casefold()
+
+
+def validate_uae_closeout(
+    assets: list[dict[str, str]],
+    sources: list[dict[str, str]],
+    usage: list[dict[str, str]],
+    state: dict,
+) -> None:
+    master_by_id = {row.get("source_id", ""): row for row in sources}
+    usage_keys = {
+        (row.get("asset_id", ""), row.get("local_source_id", ""), row.get("source_id", ""))
+        for row in usage
+    }
+    assets_by_id = {row.get("asset_id", ""): row for row in assets}
+    for asset_id in sorted(TARGET_SECTOR_ASSETS):
+        asset = assets_by_id.get(asset_id)
+        if not asset:
+            fail(f"Missing close-out asset {asset_id}")
+            continue
+        sidecar_path = ROOT / asset.get("sidecar_path", "")
+        sidecar_text = sidecar_path.read_text(encoding="utf-8-sig")
+        source_register_value = yaml_scalar(sidecar_text, "source_register")
+        source_register_path = ROOT / source_register_value
+        csv_dir = source_register_path.parent / "csv"
+        local_sources = read_csv(
+            csv_dir / "source_register.csv",
+            {"local_ref", "source_id", "title", "publisher"},
+        )
+        local_map = {row["local_ref"]: row["source_id"] for row in local_sources}
+        for local_id, programme_id in local_map.items():
+            if programme_id not in master_by_id:
+                fail(f"{asset_id} source {local_id} maps to absent programme source {programme_id}")
+            if (asset_id, local_id, programme_id) not in usage_keys:
+                fail(f"{asset_id} source {local_id} -> {programme_id} is absent from the source-usage map")
+        for filename, ref_field in ROW_LINEAGE_TABLES.items():
+            required = {ref_field}
+            if filename == "claims_register.csv":
+                required |= CLAIM_FIELDS
+            rows = read_csv(csv_dir / filename, required)
+            all_refs: list[list[str]] = []
+            for index, row in enumerate(rows, 2):
+                refs = split_ids(row.get(ref_field, ""))
+                all_refs.append(refs)
+                if not refs:
+                    fail(f"{asset_id} {filename}:{index} has no source reference")
+                for local_id in refs:
+                    if local_id not in local_map:
+                        fail(f"{asset_id} {filename}:{index} references absent local source {local_id}")
+                if filename == "claims_register.csv":
+                    claim_type = row.get("claim_type", "")
+                    if claim_type not in CLAIM_TYPES:
+                        fail(f"{asset_id} {filename}:{index} has invalid claim type {claim_type!r}")
+                    for field in CLAIM_FIELDS:
+                        if not row.get(field, ""):
+                            fail(f"{asset_id} {filename}:{index} has blank claim-control field {field}")
+            if len(rows) > 1 and all(refs == [f"{asset_id.split('-')[2]}-S001"] for refs in all_refs):
+                fail(f"{asset_id} {filename} has a blanket S001 mapping")
+
+        markdown_value = sidecar_file_path(sidecar_text, "markdown")
+        html_value = sidecar_file_path(sidecar_text, "html")
+        docx_value = sidecar_file_path(sidecar_text, "docx")
+        markdown_text = (ROOT / markdown_value).read_text(encoding="utf-8-sig")
+        html_text = (ROOT / html_value).read_text(encoding="utf-8-sig")
+        try:
+            with zipfile.ZipFile(ROOT / docx_value) as zf:
+                docx_text = zf.read("word/document.xml").decode("utf-8", errors="replace")
+        except (OSError, zipfile.BadZipFile, KeyError) as exc:
+            fail(f"{asset_id} DOCX content cannot be inspected: {exc}")
+            docx_text = ""
+        md_norm = normalise_publication_text(markdown_text)
+        html_norm = normalise_publication_text(html_text)
+        docx_norm = normalise_publication_text(docx_text)
+        for section in PUBLICATION_SECTIONS:
+            needles = [normalise_publication_text(item) for item in PUBLICATION_ALIASES[section]]
+            for form, publication in (("Markdown", md_norm), ("HTML", html_norm), ("DOCX", docx_norm)):
+                if not any(needle in publication for needle in needles):
+                    fail(f"{asset_id} {form} is missing required section {section!r}")
+
+    stale = "integration remains uncommitted"
+    for path in (ROOT / "11_Data/Asset_Catalogue/logs").glob("*_metadata_validation.md"):
+        if stale in path.read_text(encoding="utf-8-sig").casefold():
+            fail(f"{path.relative_to(ROOT)} contains stale integration wording")
+
+    opportunity_path = (
+        ROOT / "03_UAE/01_Country_Intelligence/"
+        "Client_Developer_Consultant_and_Opportunity_Register/registers/csv/opportunity_register.csv"
+    )
+    opportunities = read_csv(
+        opportunity_path,
+        {
+            "opportunity_id", "sector", "market_attractiveness", "access_readiness",
+            "qualification_status", "live_procurement_evidence", "confirmed_relationship",
+        },
+    )
+    for row in opportunities:
+        if (
+            row["live_procurement_evidence"] == "No"
+            and row["confirmed_relationship"] == "No"
+            and row["qualification_status"] == "Pursuit candidate"
+        ):
+            fail(f"{row['opportunity_id']} is an unsupported Pursuit candidate")
+        if row["sector"] in {"WAT", "PML"} and row["qualification_status"] != "Reference only":
+            fail(f"{row['opportunity_id']} in {row['sector']} is not marked Reference only")
+        if not row["market_attractiveness"] or not row["access_readiness"]:
+            fail(f"{row['opportunity_id']} does not preserve separate attractiveness and access scores")
+
+    policy = state.get("sector_portfolio_policy", {}) if isinstance(state, dict) else {}
+    if policy.get("core_active") != ["DC", "DCL", "AP", "RLT", "HC", "CMR", "INF", "IND"]:
+        fail("PROJECT_STATE has an incorrect core active sector scope")
+    if policy.get("supporting_conditional", {}).get("sectors") != ["PWR"]:
+        fail("PROJECT_STATE must define PWR as supporting conditional")
+    if policy.get("reference_only", {}).get("sectors") != ["WAT", "PML"]:
+        fail("PROJECT_STATE must define WAT and PML as reference-only")
+
 def main() -> int:
     validate_case_insensitive_paths()
 
@@ -167,6 +353,8 @@ def main() -> int:
 
     asset_ids = {row["asset_id"] for row in assets if row.get("asset_id")}
     source_ids = {row["source_id"] for row in sources if row.get("source_id")}
+
+    validate_uae_closeout(assets, sources, usage, state)
 
     for row in assets:
         sidecar_value = row.get("sidecar_path", "")

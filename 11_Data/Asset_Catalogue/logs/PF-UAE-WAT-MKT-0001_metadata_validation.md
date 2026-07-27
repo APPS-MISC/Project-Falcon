@@ -10,4 +10,5 @@
 - New source IDs: 19
 - Source-ID collision audit: passed; new IDs use the non-overlapping PFSRC-UAE-000321..000380 allocation
 - Visual QA: all DOCX/PDF pages and all 13 workbook sheets rendered or inspected
-- Result: Valid for stakeholder review; repository integration remains uncommitted
+- Portfolio role: reference_only; controlled publication preserved without research refresh
+- Result: Valid for stakeholder review; repository integration is controlled through the current validated close-out branch

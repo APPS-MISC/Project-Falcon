@@ -5,6 +5,7 @@ title: "UAE Ports, Maritime, Logistics and Cold Chain Market and Technical Basel
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: reference_only
 sector_scope: [PML]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -19,7 +20,7 @@ review_due: 2026-10-24
 language: en-AU
 confidence: C3
 parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
-downstream_assets: [Gate-M1, PF-UAE-MKT-OUT-0001 Issue 0.2, Business-plan-pre-feasibility]
+downstream_assets: [Reference library]
 source_register: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/registers/PF-UAE-PML-MKT-0001_UAE_Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
 file_paths:
   markdown: 03_UAE/03_Sector_Intelligence/Ports_Maritime_Logistics_and_Cold_Chain_Market_and_Technical_Baseline/source/PF-UAE-PML-MKT-0001.md
@@ -36,7 +37,7 @@ checksums:
   xlsx: f8a044dd7a7198df960fe9ea1868830a8bd2807eda5298dde73474d7971ff7de
   csv: f5f20d3c93bd0e478f1c325ce9f0d7b7998ce399b1c61322307319adf2ad724a
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 27
   reused_sources: 8
@@ -46,3 +47,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - No research, refresh, ranking, prioritisation, watchlist, recommendation or autonomous-agent action.

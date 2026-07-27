@@ -5,6 +5,7 @@ title: "UAE Water, Wastewater, Desalination and Stormwater Market and Technical 
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: reference_only
 sector_scope: [WAT]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -19,7 +20,7 @@ review_due: 2026-10-24
 language: en-AU
 confidence: C3
 parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
-downstream_assets: [Gate-M1, PF-UAE-MKT-OUT-0001 Issue 0.2, Business-plan-pre-feasibility]
+downstream_assets: [Reference library]
 source_register: 03_UAE/03_Sector_Intelligence/Water_Wastewater_Desalination_and_Stormwater_Market_and_Technical_Baseline/registers/PF-UAE-WAT-MKT-0001_UAE_Water_Wastewater_Desalination_and_Stormwater_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
 file_paths:
   markdown: 03_UAE/03_Sector_Intelligence/Water_Wastewater_Desalination_and_Stormwater_Market_and_Technical_Baseline/source/PF-UAE-WAT-MKT-0001.md
@@ -36,7 +37,7 @@ checksums:
   xlsx: 121af88cd20e6d80e67ce5dab4dcd6d08ec2d42e3a3c8b88939df5767b80560b
   csv: 4afb1974fdb090b147f01b0fcd2dee529af5d8a16ad2128335d241c2e818454b
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 27
   reused_sources: 8
@@ -46,3 +47,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - No research, refresh, ranking, prioritisation, watchlist, recommendation or autonomous-agent action.

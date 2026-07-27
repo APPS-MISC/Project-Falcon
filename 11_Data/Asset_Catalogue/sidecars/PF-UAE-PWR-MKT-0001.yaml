@@ -5,6 +5,7 @@ title: "UAE Power, Renewable Energy, Grid and Storage Market and Technical Basel
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: supporting_conditional
 sector_scope: [PWR]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -19,7 +20,7 @@ review_due: 2026-10-24
 language: en-AU
 confidence: C3
 parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
-downstream_assets: [Gate-M1, PF-UAE-MKT-OUT-0001 Issue 0.2, Business-plan-pre-feasibility]
+downstream_assets: [Conditional HVAC/MEP support]
 source_register: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/registers/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
 file_paths:
   markdown: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/source/PF-UAE-PWR-MKT-0001.md
@@ -36,7 +37,7 @@ checksums:
   xlsx: 4dc4a1377f659521295eb57233633ccb1418ada7a0ded699deae1365b9125022
   csv: d11bc991c36b7998ddb47f37e7388ceecf34c169ff304a44b5977a06afc944fa
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 29
   reused_sources: 7
@@ -46,3 +47,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Use only when directly relevant to HVAC, MEP, resilience, central energy or data-centre infrastructure; no standalone expansion.

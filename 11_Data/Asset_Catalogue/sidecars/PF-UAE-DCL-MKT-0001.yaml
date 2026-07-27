@@ -5,6 +5,7 @@ title: "UAE District Cooling and Central Energy Market and Technical Baseline"
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [DCL]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/registers/PF-UAE-DCL-MKT-0001_UAE_District_Cooling_and_Central_Energy_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/District_Cooling_and_Central_Energy_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: 0c0db7ca1bf55758c4c27a149326c749005a4e6c8b5786ebb370faec424f4b3d
-  docx: 990d6a1d29d35d81ac3149f16c63d82383cd92bbe8145f42356c40812daac8d9
-  pdf: 30978386473d9a0a0118b97e88600a2f36aac3ecde959c0012f0bec4d93e1c81
-  html: 79c34575abc7f5d4b44da20c157694e2e173b53bee117a34a9e3fe7d4c7d35e8
-  xlsx: fbde7d0234e2ba472c55dcf17bfa3cc36230ae27889a87a6c77a26883c358843
+  markdown: 230d4ed9c3fc09bbbcfa66cb297ddffc6eaa7045113ad0c52047174c2edaeab0
+  docx: b11e5c0af7a0622fa2d4425d88baeb19097ff231335ab9f5016c1dfe041bac59
+  pdf: 832ec2756e2df38056989b9aa01042ed30f5de6475cbfde2aa73459f0be81c19
+  html: 527fe4e41f5881fea148a732d8d33560d90f9586559eee87eec4dc0c96ab8665
+  xlsx: b5317330048f50ca4e3abdca61b071fd0c71cea3fbf7e1b837bc60f094b94a48
   csv: 619fcddc6eb9e420c5b64e08089505692140500b4d671d1bdfac65b9ec1877b3
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 13
   reused_sources: 10
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

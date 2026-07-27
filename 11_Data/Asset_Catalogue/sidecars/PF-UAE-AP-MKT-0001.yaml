@@ -5,6 +5,7 @@ title: "UAE Airports Market and Technical Baseline"
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [AP]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/Airports_Market_and_Technical_Baseline/registers/PF-UAE-AP-MKT-0001_UAE_Airports_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/Airports_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: ef6b38824420eab35e1062de76ce015b5e2c51d0e72164431dcdf631b9bc870a
-  docx: b1b7e059352dcd3a0eaf5055f3ab213a40bca6c8300f2f4a79f42cb53603a6ef
-  pdf: 8fa6414821a1c8d96b64cf2bd9fce3717604f0d1a49613538976b1efcb2bf97d
-  html: 6df3325779aa4cda4bf6d8d00c99267569562397ced5fcd4f970c6d2b69985ac
-  xlsx: 6f8936f3cb417ed1a32ba6bb9bd7e782eb1bde5cd89b9b689dfbac293aeabcc3
+  markdown: 4fe1f240a919ef3a032bc03845aa77692817187b8d6b1268363b97b774330b06
+  docx: b54d35833f83581863ecc118b5c23788467fe8325c68d0746c3d6254efec18e9
+  pdf: 0e6dac8bbc6df756d324cd822ed3b50810a056feb70da1f7cc963f02907c3d06
+  html: e0b1399eeb9c6433433925b5e09e1ca1bf8bf61de8177e9dd4b7144b30e3194d
+  xlsx: 5820dc95ecfd61499ff8a904c2aae7b0fb7cd4cce82674cf75d120c915b35657
   csv: cf04e1203df06b5b9bd8b59eccebc28f62f27e3cde4cbd463b677825ef3a1592
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 12
   reused_sources: 5
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

@@ -1,5 +1,4 @@
 ﻿standard_id,reference,application,control_rule,source_refs
-AP-STD-001,CAR-AGA Part ADR Issue 01,"Federal / GCAA — Aerodrome certification, design, operations and ground aids",Applicable from 30 Jun 2026,AP-S001
-AP-STD-002,Airport-owner standards,"Operator-specific — Airside access, security and operational interfaces",Confirm at package issue,AP-S001
-AP-STD-003,GCAA eAIP/AIRAC,Operational — Dynamic aeronautical information,Cite effective cycle,AP-S001
-AP-STD-004,"Local building, fire and utility controls",Emirate-specific — Terminal and support-facility approvals,Apply with aerodrome controls,AP-S001
+AP-STD-001,CAR-AGA Part ADR Issue 01,"Federal / GCAA — Aerodrome certification, design, operations and ground aids",Applicable from 30 Jun 2026,AP-S006
+AP-STD-002,Airport-owner operating and access controls,"Operator-specific — Airside access, security and procurement interfaces",Confirm current operator and package procedures,AP-S002|AP-S005|AP-S008
+AP-STD-003,CAR-AGA operational data and change control,Federal / GCAA — Aerodrome information declared data and controlled operational changes,Apply current CAR-AGA issue and operator procedures,AP-S006

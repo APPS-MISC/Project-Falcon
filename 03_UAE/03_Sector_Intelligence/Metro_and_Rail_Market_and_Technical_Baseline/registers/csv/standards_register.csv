@@ -1,5 +1,5 @@
 ﻿standard_id,reference,application,control_rule,source_refs
-RLT-STD-001,Federal Law No. 8 of 2020,Federal/inter-emirate rail — Railway regulation and authority basis,Does not replace local rail law,RLT-S001
-RLT-STD-002,Cabinet Resolution No. 5 of 2022,"Federal rail — Safety permit, SMS, ISA and lifecycle controls",Project applicability requires confirmation,RLT-S001
-RLT-STD-003,Dubai rail legislation and SRA requirements,"Dubai local rail — Protection, NOC, ISA and safety regulation",Use current RTA releases,RLT-S001
-RLT-STD-004,Railway Protection Code/NOC guidelines,Third-party works — Right-of-way and asset-protection interfaces,Live submission requirements,RLT-S001
+RLT-STD-001,Federal Law No. 8 of 2020,Federal/inter-emirate rail — Railway regulation and authority basis,Does not replace local rail law,RLT-S010
+RLT-STD-002,Cabinet Resolution No. 5 of 2022,"Federal rail — Safety permit, SMS, ISA and lifecycle controls",Project applicability requires confirmation,RLT-S011
+RLT-STD-003,Dubai rail legislation and SRA requirements,"Dubai local rail — Protection, NOC, ISA and safety regulation",Use current RTA releases,RLT-S012
+RLT-STD-004,Railway Protection Code/NOC guidelines,Third-party works — Right-of-way and asset-protection interfaces,Live submission requirements,RLT-S012

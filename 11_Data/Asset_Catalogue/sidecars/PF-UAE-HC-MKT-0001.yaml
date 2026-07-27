@@ -5,6 +5,7 @@ title: "UAE Healthcare Market and Technical Baseline"
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [HC]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/registers/PF-UAE-HC-MKT-0001_UAE_Healthcare_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/Healthcare_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: 3528ced5e576f6195980c9abda6d0063405dec169426426cfe72a0d52ac5cd7b
-  docx: 759547248055765bdf030a68a69320d39ea2bc502287023ecb4c44467720b097
-  pdf: 90e5fbf525910875c5f304eae072e61a2405ab2151c4f238a505b62ebe6e718f
-  html: 9f70ce8cb981bee620cc39fbfafd6b97274a0198d1f3ba1a3b6958e859b73cf1
-  xlsx: 04ac63f3727018056866600f650dab8fac95c67ab494748558c3597139383124
+  markdown: 8ee29c587353c582b7999430837bdaabe1ad95f30e0c1478c68863845804defb
+  docx: 9dffa97468abe076c3c356919381dbf27ace4386dfc292fa290bfb46648c5f17
+  pdf: 6b907866a0f34f19c23e2a9bce0b06326e0185d0bcd6c3cea423dd068fcf7613
+  html: b20975bbece18280251f2cb01b2b8ee86ddb94afcd9ef5c0ad3dd3bce5a417aa
+  xlsx: d63d3f7179918e6e89fdc0054e4b6246e0e6d9ca7dba3cd52a5a8d3d8ee35fa5
   csv: d8aa96a80922fcef5e614def3ac071f927f3298ce8ca141a225d4ecfc05317b1
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 14
   reused_sources: 7
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

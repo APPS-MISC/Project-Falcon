@@ -1,7 +1,7 @@
 ﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
-RLT-TECH-001,Stations and depots,UAE project-specific conditions,"MEP, fire/life safety, vertical transport and maintainability",Operator and civil-defence acceptance,RLT-S001,C3
-RLT-TECH-002,Tunnel ventilation and smoke control,UAE project-specific conditions,"Normal, congested and emergency modes",Integrated fire strategy and witnessed tests,RLT-S001,C3
-RLT-TECH-003,Traction and auxiliary power interfaces,UAE project-specific conditions,Electrical resilience and earthing/bonding,Systems-interface controls,RLT-S001,C3
-RLT-TECH-004,Rail systems integration,UAE project-specific conditions,"Signalling, telecoms, PSD, SCADA and OCC",Configuration and cybersecurity assurance,RLT-S001,C3
-RLT-TECH-005,Safety assurance,UAE project-specific conditions,"Hazard management, ISA evidence and safety case",Accountable competence and independence,RLT-S001,C3
-RLT-TECH-006,Testing and commissioning,UAE project-specific conditions,"Dynamic, integrated and trial-operation testing",Requirements traceability and defect closure,RLT-S001,C3
+RLT-TECH-001,Stations and depots,UAE project-specific conditions,"MEP, fire/life safety, vertical transport and maintainability",Operator and civil-defence acceptance,RLT-S001|RLT-S003,C3
+RLT-TECH-002,Tunnel ventilation and smoke control,UAE project-specific conditions,"Normal, congested and emergency modes",Integrated fire strategy and witnessed tests,RLT-S001|RLT-S003,C3
+RLT-TECH-003,Traction and auxiliary power interfaces,UAE project-specific conditions,Electrical resilience and earthing/bonding,Systems-interface controls,RLT-S001|RLT-S003,C3
+RLT-TECH-004,Rail systems integration,UAE project-specific conditions,"Signalling, telecoms, PSD, SCADA and OCC",Configuration and cybersecurity assurance,RLT-S001|RLT-S003,C3
+RLT-TECH-005,Safety assurance,UAE project-specific conditions,"Hazard management, ISA evidence and safety case",Accountable competence and independence,RLT-S011|RLT-S012,C3
+RLT-TECH-006,Testing and commissioning,UAE project-specific conditions,"Dynamic, integrated and trial-operation testing",Requirements traceability and defect closure,RLT-S011|RLT-S012,C3
