@@ -1,7 +1,7 @@
 ﻿technical_id,design_topic,UAE_condition,baseline_response,decision_metric,source_refs,confidence
-AP-TECH-001,Airfield and safeguarding,UAE project-specific conditions,"Geometry, lighting, NAVAID interfaces and protected surfaces",GCAA and operator acceptance,AP-S001,C3
-AP-TECH-002,Passenger terminals,UAE project-specific conditions,"MEP, life safety, passenger flows and accessibility",Operational continuity and staged capacity,AP-S001,C3
-AP-TECH-003,Baggage and APM interfaces,UAE project-specific conditions,"Controls, power, ICT and systems assurance",Interface-control documentation,AP-S001,C3
-AP-TECH-004,District cooling and power,UAE project-specific conditions,Resilient utilities and airport-wide energy systems,Phased demand and maintainability,AP-S001,C3
-AP-TECH-005,ICT/OT and cyber,UAE project-specific conditions,"Operational systems, networks and control centres",Security classification and resilience,AP-S001,C3
-AP-TECH-006,ORAT and commissioning,UAE project-specific conditions,"Integrated testing, migration and readiness",Evidence-based handover with live operations,AP-S001,C3
+AP-TECH-001,Airfield and safeguarding,UAE project-specific conditions,"Geometry, lighting, NAVAID interfaces and protected surfaces",GCAA and operator acceptance,AP-S006,C3
+AP-TECH-002,Passenger terminals,UAE project-specific conditions,"MEP, life safety, passenger flows and accessibility",Operational continuity and staged capacity,AP-S004|AP-S006,C3
+AP-TECH-003,Baggage and APM interfaces,UAE project-specific conditions,"Controls, power, ICT and systems assurance",Interface-control documentation,AP-S004,C3
+AP-TECH-004,District cooling and power,UAE project-specific conditions,Resilient utilities and airport-wide energy systems,Phased demand and maintainability,AP-S004|AP-S011,C3
+AP-TECH-005,ICT/OT and cyber,UAE project-specific conditions,"Operational systems, networks and control centres",Security classification and resilience,AP-S004|AP-S006,C3
+AP-TECH-006,ORAT and commissioning,UAE project-specific conditions,"Integrated testing, migration and readiness",Evidence-based handover with live operations,AP-S004|AP-S006,C3

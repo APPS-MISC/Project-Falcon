@@ -5,6 +5,7 @@ title: "UAE Commercial, Mixed-Use and Hospitality Market and Technical Baseline"
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [CMR]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/registers/PF-UAE-CMR-MKT-0001_UAE_Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/Commercial_Mixed_Use_and_Hospitality_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: 808fc326b0a7dfe2d7228dc1690bfc7b8da28010dec984241e73fc58079f0f45
-  docx: e844a5154336a4ddc1461a27b7a4a09afe1ecf1355321150abae77ad359694ed
-  pdf: 07f3eb8ed550d3969a85ea422674a7f099f7da25149c28d714e58b2b834d42df
-  html: 09f0d7603e8eb3d57f19b8868f84b59ec563a204f232fca5027eaa913de9a907
-  xlsx: 6ea0e5e8f0a55c10d8da27b34005afc6d2cc77318345e45f3450556fa8228947
+  markdown: 5e3e2b9f9f22316f98706e3f49b11f7d6f68f04b7cd4501731284716f0a9b957
+  docx: 478ef9ed39e8f7dbedd920c3583f0de92fb93d9789522b55f4cc4a2c9a2e9593
+  pdf: 7f17cd46c5f61551c1d3a1a0d96c82f17fa251e74c1bea1cc379987efe07db19
+  html: 8786e95e7b3a9ab1a3a867ca532c06ded7c94388b44a9ebe6a1fe4f6b3235087
+  xlsx: 97664f03df3ad0a42a875883505969848d2f7880ea73c8dac36558c4baf6ea73
   csv: 1ad07ce91ce930a5fa9a91bac3adec046fecf5261e1b23f8efe49d868afc1c90
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 12
   reused_sources: 10
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

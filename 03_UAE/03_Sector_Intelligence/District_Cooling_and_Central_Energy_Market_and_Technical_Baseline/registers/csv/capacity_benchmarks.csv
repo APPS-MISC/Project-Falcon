@@ -1,5 +1,5 @@
 ﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
-DCL-BMK-001,2026-07-24,UAE / stated geography,>20%,Dubai district-cooling share,City cooling needs,Dubai RSB,DCL-S001,C3,Do not sum unless identical scope,Live dashboard; access-date controlled
-DCL-BMK-002,2026-07-24,UAE / stated geography,≈1.7m RT,Empower connected capacity,End-2025 connected,Empower,DCL-S001,C3,Do not sum unless identical scope,Do not add to contracted capacity
-DCL-BMK-003,2026-07-24,UAE / stated geography,1.57m RT,Tabreed group connected capacity,"Group, 31 Dec 2025",Tabreed,DCL-S001,C3,Do not sum unless identical scope,Not a UAE-market total
-DCL-BMK-004,2026-07-24,UAE / stated geography,"3,315k",Dubai RSB contracted capacity,Dashboard label,Dubai RSB,DCL-S001,C3,Do not sum unless identical scope,Unit and coverage require revalidation
+DCL-BMK-001,2026-07-24,UAE / stated geography,>20%,Dubai district-cooling share,City cooling needs,Dubai RSB,DCL-S004,C3,Do not sum unless identical scope,Live dashboard; access-date controlled
+DCL-BMK-002,2026-07-24,UAE / stated geography,≈1.7m RT,Empower connected capacity,End-2025 connected,Empower,DCL-S007,C3,Do not sum unless identical scope,Do not add to contracted capacity
+DCL-BMK-003,2026-07-24,UAE / stated geography,1.57m RT,Tabreed group connected capacity,"Group, 31 Dec 2025",Tabreed,DCL-S006,C3,Do not sum unless identical scope,Not a UAE-market total
+DCL-BMK-004,2026-07-24,UAE / stated geography,"3,315k",Dubai RSB contracted capacity,Dashboard label,Dubai RSB,DCL-S004,C3,Do not sum unless identical scope,Unit and coverage require revalidation

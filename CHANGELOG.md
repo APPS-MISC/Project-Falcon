@@ -1,5 +1,23 @@
 # Project Falcon Change Log
 
+## 2026-07-27 - UAE sector-baseline controlled close-out
+
+### Corrected
+
+- Repaired row-level source lineage and claim-control schema across DCL, AP, RLT, HC, CMR, INF and IND without changing their Issue 0.1 controlled conclusions.
+- Regenerated aligned Markdown, CSV, XLSX, HTML, DOCX and PDF publication forms and revalidated metadata.
+- Rebalanced `PF-UAE-MKT-CLI-0001` Issue 0.2 to the HVAC-aligned active portfolio, separated market attractiveness from access readiness, and removed unsupported Pursuit candidate labels.
+
+### Binding scope decision
+
+- Core active sectors are DC, DCL, AP, RLT, HC, CMR, INF and IND.
+- PWR is conditional supporting context only for direct HVAC/MEP, resilience, central-energy or data-centre relevance.
+- WAT and PML remain controlled reference-only history and are excluded from rankings, top-20 lists, prioritisation, watchlists, recommendations and autonomous-agent research.
+
+### Control note
+
+- The correction uses the existing 2026-07-24 evidence cut-off, adds no new external evidence and does not authorise pursuit, tendering, design or investment.
+
 ## 2026-07-24 - Three additional UAE sectors and relationship register Issue 0.2
 
 ### Added

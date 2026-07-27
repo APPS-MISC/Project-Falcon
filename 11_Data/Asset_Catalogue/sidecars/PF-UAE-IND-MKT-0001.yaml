@@ -5,6 +5,7 @@ title: "UAE Industrial Facilities Market and Technical Baseline"
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [IND]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/Industrial_Facilities_Market_and_Technical_Baseline/registers/PF-UAE-IND-MKT-0001_UAE_Industrial_Facilities_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/Industrial_Facilities_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: 151abb68a2759ae90815cd2753ce1499c71c63a53cbb446846f57a8632aa5a2c
-  docx: fee1773910abc6fdf106166335ebc1b6f2ea3d1b221e41abe6bc2343887bddf2
-  pdf: e96daaef7d5779e5cea92bfa5a62615c75c46368d18c19ddf916d337e408a4de
-  html: cef21d6d2ef4cc5de2ba14881219051fc0062f6112fbfb07347d764e0b535d94
-  xlsx: 454a4ead87e4d36ee12a3e64bedb24ce0235230701de8a210f3c19f540defdfe
+  markdown: 776d67f54ce6bdcf9a0c6362c87be0120fafb0cf18856569d1f9216ad4cbe304
+  docx: 600f7e3ba502893ee519daa1eadfee8b337e418ef77ce771e9955f958da4d102
+  pdf: 9c54ba787734384bcd8c8cb84f111aba2bec7074fd9111e164401dad9e2655de
+  html: 16874c5a7ac52a09fca769284a47598fd0013f041b80b524503428ff36dda9b5
+  xlsx: 5e9a91281877af75ce3f5817116f26cf2732fd929129473c3e16682a4cf97f59
   csv: 373d42d515968fd5cbae8adfcef92b03da8f8531b472e27129b8c0623f28a60d
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 13
   reused_sources: 5
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

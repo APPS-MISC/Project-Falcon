@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "as_of_date": "2026-07-24",
+  "as_of_date": "2026-07-27",
   "classification": "Internal Strategic",
   "programme": {
     "name": "Project Falcon",
@@ -28,7 +28,7 @@
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review and role-gap validation across eleven UAE sector baselines, PF-UAE-MKT-CLI-0001 Issue 0.2 and the completed/active project registers before PF-UAE-MKT-OUT-0001 Issue 0.2 synthesis",
+    "activity": "Stakeholder review of the corrected eight-sector HVAC-aligned UAE baseline, PF-UAE-MKT-CLI-0001 Issue 0.2 and completed/active project registers before PF-UAE-MKT-OUT-0001 Issue 0.2 synthesis",
     "latest_controlled_asset": {
       "asset_id": "PF-UAE-MKT-CLI-0001",
       "title": "UAE Client, Developer, Consultant and Opportunity Register Issue 0.2",
@@ -66,16 +66,15 @@
   },
   "readiness_assessment": {
     "future_agent_can_continue": true,
-    "assessment": "Operational with eleven controlled UAE sector baselines, completed and active project registers, and PF-UAE-MKT-CLI-0001 Issue 0.2. The evidence supports project-role validation, award-network analysis and comparative prioritisation, not an investment commitment, qualified bid or turnkey launch.",
+    "assessment": "Operational with eight core HVAC-aligned UAE sector baselines, one conditional supporting PWR baseline, two reference-only WAT/PML baselines, completed and active project registers, and PF-UAE-MKT-CLI-0001 Issue 0.2. The evidence supports controlled validation and prioritisation within the active scope, not an investment commitment, qualified bid or turnkey launch.",
     "priority_gaps": [
-      "Complete current consultant, PMC, EPC, OEM and residual-package attribution for priority WAT, PWR and PML projects before relationship or access claims.",
-      "Validate project-specific consultants, PMCs and main contractors for the completed-project set before drawing repeat-award or network conclusions.",
-      "Validate named buyers, delivery teams, residual packages and procurement windows for each priority active signal.",
+      "Validate project-specific consultants, PMCs, main contractors and residual packages for active-scope priority projects before relationship, repeat-award or access conclusions.",
+      "Validate named buyers, delivery teams, procurement windows and live packages for each active-scope signal.",
       "Verify Climatech sector references, accountable staff and professional eligibility.",
       "Select sector-specific specialist and local delivery partners.",
       "Keep announced programme values, capacity measures and sponsor forecasts outside addressable-revenue claims.",
       "Validate fees, liability, payment, staffing and working-capital assumptions against real packages.",
-      "Hold a human multi-sector prioritisation gate before business-plan feasibility."
+      "Hold a human HVAC-aligned multi-sector prioritisation gate before business-plan feasibility."
     ]
   },
   "canonical_registers": {
@@ -98,5 +97,37 @@
     "WAT": "Water, wastewater, desalination and stormwater",
     "PWR": "Power, renewable energy, grid and storage",
     "PML": "Ports, maritime, logistics and cold chain"
+  },
+  "sector_portfolio_policy": {
+    "effective_date": "2026-07-27",
+    "core_active": [
+      "DC",
+      "DCL",
+      "AP",
+      "RLT",
+      "HC",
+      "CMR",
+      "INF",
+      "IND"
+    ],
+    "supporting_conditional": {
+      "sectors": [
+        "PWR"
+      ],
+      "condition": "Only when directly relevant to HVAC, MEP, resilience, central energy or data-centre infrastructure."
+    },
+    "reference_only": {
+      "sectors": [
+        "WAT",
+        "PML"
+      ],
+      "controls": [
+        "Preserve controlled assets and historical rows.",
+        "No research, expansion or refresh.",
+        "Exclude from PF-UAE-MKT-OUT-0001 Issue 0.2 rankings and top-20 list.",
+        "Exclude from opportunity prioritisation, watchlists, recommendations and autonomous-agent research."
+      ]
+    },
+    "cold_chain_rule": "A directly relevant cold-chain HVAC opportunity may be classified under IND or CMR only when explicitly requested; it does not reopen PML research."
   }
 }

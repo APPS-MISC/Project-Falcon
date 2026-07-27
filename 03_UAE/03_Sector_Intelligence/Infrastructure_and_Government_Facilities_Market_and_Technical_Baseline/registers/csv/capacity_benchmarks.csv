@@ -1,5 +1,5 @@
 ﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
-INF-BMK-001,2026-07-24,UAE / stated geography,AED55bn,Abu Dhabi PPP pipeline,24 projects; 2026–27,ADIO / ADPIC,INF-S001,C3,Do not sum unless identical scope,Announced route-to-market
-INF-BMK-002,2026-07-24,UAE / stated geography,AED35bn,Road component,11 developments; >300 km,ADIO / ADPIC,INF-S001,C3,Do not sum unless identical scope,Do not convert to fee pool
-INF-BMK-003,2026-07-24,UAE / stated geography,AED11bn,Water/flood component,5 projects,ADIO / ADPIC,INF-S001,C3,Do not sum unless identical scope,Lifecycle performance relevant
-INF-BMK-004,2026-07-24,UAE / stated geography,AED9bn,Social infrastructure,8 projects,ADIO / ADPIC,INF-S001,C3,Do not sum unless identical scope,"Includes schools, health and sport"
+INF-BMK-001,2026-07-24,UAE / stated geography,AED55bn,Abu Dhabi PPP pipeline,24 projects; 2026–27,ADIO / ADPIC,INF-S002,C3,Do not sum unless identical scope,Announced route-to-market
+INF-BMK-002,2026-07-24,UAE / stated geography,AED35bn,Road component,11 developments; >300 km,ADIO / ADPIC,INF-S002,C3,Do not sum unless identical scope,Do not convert to fee pool
+INF-BMK-003,2026-07-24,UAE / stated geography,AED11bn,Water/flood component,5 projects,ADIO / ADPIC,INF-S002,C3,Do not sum unless identical scope,Lifecycle performance relevant
+INF-BMK-004,2026-07-24,UAE / stated geography,AED9bn,Social infrastructure,8 projects,ADIO / ADPIC,INF-S002,C3,Do not sum unless identical scope,"Includes schools, health and sport"

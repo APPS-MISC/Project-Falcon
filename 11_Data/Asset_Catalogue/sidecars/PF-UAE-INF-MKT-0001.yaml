@@ -5,6 +5,7 @@ title: "UAE Infrastructure and Government Facilities Market and Technical Baseli
 country_scope:
 - UAE
 domain: [MKT, ENG, DAT, COM]
+portfolio_role: core_active
 sector_scope: [INF]
 revision: "Issue 0.1"
 status: stakeholder_review
@@ -28,14 +29,14 @@ file_paths:
   xlsx: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/registers/PF-UAE-INF-MKT-0001_UAE_Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
   csv: 03_UAE/03_Sector_Intelligence/Infrastructure_and_Government_Facilities_Market_and_Technical_Baseline/registers/csv/source_register.csv
 checksums:
-  markdown: 5e039915f11e3984870ef25508eaeb8bb71ec4ff7af61cf2072943262fa1a31a
-  docx: f14740b7f856fab3b7c43c3935aa0cefcb9752bec055917a435a3e2a8b4bfc12
-  pdf: c404590d6706ba9bdf246139ed3c4f8a4732609d182509a57287561b1e085969
-  html: 3299e4b9c18f75ace8aa749b0e8be4a7dc1ac14b86f511aed9d0b23638919b43
-  xlsx: a6abe84af4a92e3474cf41580df29e822b7c25b7da8fe8ee688c6dc15f058b47
+  markdown: 2403fae306787479869d3d330bfdc4a8f457063821943f0937c19fa7c94c36f3
+  docx: 9e3251c17ad7520276b863ebefebf409f3ced54d437dead7bcc95e4e356656a9
+  pdf: 17ded107b29c5e1e32a55fdee4f60460528fd60088a96dd46b85686c352649f1
+  html: 0e8e023703ed7ee7efce16c9597d5cf3a5e1cdec333a8cfb111d3816c97153fe
+  xlsx: 7a54f7694e99021fe5da1b7976c5638fdf3b994e1adcb45d2be361b79032d93a
   csv: 5a0131b776f51f5bf3b0062a1bf90439a8004933bca9e421f3401c6dc052446e
 metadata_validation: Valid
-last_metadata_sync: 2026-07-24
+last_metadata_sync: 2026-07-27
 source_control:
   total_sources: 12
   reused_sources: 10
@@ -45,3 +46,5 @@ control_notes:
   - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
   - Technical, regulatory, procurement and professional requirements require point-of-action verification.
   - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.
+
+  - Row-level lineage corrected and validated on 2026-07-27; Issue 0.1 retained where controlled conclusions did not materially change.

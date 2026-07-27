@@ -1,5 +1,5 @@
 ﻿benchmark_id,as_of,geography,reported_value,measure_label,status_scope,publisher,source_ref,confidence,comparability,control_note
 IND-BMK-001,2026-07-24,UAE / stated geography,AED300bn,Operation 300bn target,Industrial GDP contribution by 2031,UAE Government,IND-S001,C3,Do not sum unless identical scope,Policy target
-IND-BMK-002,2026-07-24,UAE / stated geography,AED200bn,Industrial contribution,Reported 2026,MoIAT,IND-S001,C3,Do not sum unless identical scope,70% above 2021
-IND-BMK-003,2026-07-24,UAE / stated geography,AED262bn,Industrial exports,2025,MoIAT,IND-S001,C3,Do not sum unless identical scope,>25% year-on-year growth
-IND-BMK-004,2026-07-24,UAE / stated geography,>AED473bn,National ICV channelled,Cumulative statement,MoIAT,IND-S001,C3,Do not sum unless identical scope,Not a project pipeline
+IND-BMK-002,2026-07-24,UAE / stated geography,AED200bn,Industrial contribution,Reported 2026,MoIAT,IND-S002,C3,Do not sum unless identical scope,70% above 2021
+IND-BMK-003,2026-07-24,UAE / stated geography,AED262bn,Industrial exports,2025,MoIAT,IND-S002,C3,Do not sum unless identical scope,>25% year-on-year growth
+IND-BMK-004,2026-07-24,UAE / stated geography,>AED473bn,National ICV channelled,Cumulative statement,MoIAT,IND-S002,C3,Do not sum unless identical scope,Not a project pipeline
