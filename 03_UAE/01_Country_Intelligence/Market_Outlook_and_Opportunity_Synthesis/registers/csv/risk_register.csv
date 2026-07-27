@@ -1,0 +1,7 @@
+﻿risk_id,risk,likelihood,impact,rating,control,owner
+OUT-RSK-001,Public project signals are mistaken for accessible consultancy packages.,High,High,Critical,"Hard qualification gates, separate access score and non-authorisation statement.",Market Intelligence Lead
+OUT-RSK-002,Announced programme or contract value is converted to addressable revenue.,Medium,High,High,Published values retained only as scale context; no revenue inference.,Commercial Lead
+OUT-RSK-003,Historical award relationships are extended to new phases or packages.,High,Medium,High,"Contextual EOM relationship assertions with date, project and limitation.",Relationship Intelligence Lead
+OUT-RSK-004,Narrow sector samples create false ranking precision.,Medium,Medium,Medium,"Coverage factor, confidence field and evidence-limited decision lane.",Data / Knowledge Lead
+OUT-RSK-005,Reference-only WAT/PML work re-enters future watchlists through upstream miscoding.,Medium,High,High,Scope-screen register and automated validator.,Programme Control Lead
+OUT-RSK-006,"Climatech capability, eligible staff or partner coverage is assumed.",High,High,Critical,Capability and partner validation before any accountable role or external commitment.,Engineering Capability Lead

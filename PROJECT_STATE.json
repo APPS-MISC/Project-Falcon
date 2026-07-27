@@ -28,16 +28,16 @@
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review of the corrected eight-sector HVAC-aligned UAE baseline, PF-UAE-MKT-CLI-0001 Issue 0.2 and completed/active project registers before PF-UAE-MKT-OUT-0001 Issue 0.2 synthesis",
+    "activity": "Stakeholder review and controlled 90-day validation programme for PF-UAE-MKT-OUT-0001 Issue 0.2 before the accountable human Gate M1 decision",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-CLI-0001",
-      "title": "UAE Client, Developer, Consultant and Opportunity Register Issue 0.2",
+      "asset_id": "PF-UAE-MKT-OUT-0001",
+      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
       "asset_id": "PF-UAE-MKT-OUT-0001",
-      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2",
-      "status": "next"
+      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2 stakeholder review and M1-readiness closure",
+      "status": "stakeholder_review"
     }
   },
   "portfolio_snapshot": {
@@ -53,8 +53,8 @@
       "prepared": 2
     },
     "evidence_sources": 380,
-    "source_relationships": 700,
-    "derived_figures": 74
+    "source_relationships": 770,
+    "derived_figures": 77
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -66,7 +66,7 @@
   },
   "readiness_assessment": {
     "future_agent_can_continue": true,
-    "assessment": "Operational with eight core HVAC-aligned UAE sector baselines, one conditional supporting PWR baseline, two reference-only WAT/PML baselines, completed and active project registers, and PF-UAE-MKT-CLI-0001 Issue 0.2. The evidence supports controlled validation and prioritisation within the active scope, not an investment commitment, qualified bid or turnkey launch.",
+    "assessment": "Operational with eight core HVAC-aligned UAE sector baselines, one conditional supporting PWR baseline, two reference-only WAT/PML baselines, completed and active project registers, PF-UAE-MKT-CLI-0001 Issue 0.2 and PF-UAE-MKT-OUT-0001 Issue 0.2. The synthesis sequences validation across 32 core-active public signals and a controlled top-20 queue; it does not establish a qualified opportunity, investment commitment, bid authority or turnkey launch.",
     "priority_gaps": [
       "Validate project-specific consultants, PMCs, main contractors and residual packages for active-scope priority projects before relationship, repeat-award or access conclusions.",
       "Validate named buyers, delivery teams, procurement windows and live packages for each active-scope signal.",

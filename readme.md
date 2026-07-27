@@ -13,8 +13,8 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled assets | Corrected eight-sector HVAC-aligned baseline and `PF-UAE-MKT-CLI-0001` Issue 0.2; PWR is conditional support and WAT/PML are reference-only |
-| Next controlled activity | `PF-UAE-MKT-OUT-0001` Issue 0.2 active-scope award-network, top-20 project and forward-opportunity synthesis; WAT/PML excluded |
+| Latest controlled asset | `PF-UAE-MKT-OUT-0001` Issue 0.2 active-scope market outlook and opportunity synthesis; PWR is conditional support and WAT/PML are reference-only |
+| Next controlled activity | Stakeholder review and the controlled 90-day buyer, package, relationship, capability and partner validation programme before the accountable human Gate M1 decision |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
 
@@ -26,7 +26,7 @@ Project Falcon is not only a set of market reports. It is an enterprise backbone
 
 `authoritative source -> evidence -> assertion -> knowledge asset -> controlled publication -> decision -> review trigger`
 
-The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The eight core UAE sector baselines add market benchmarks, project-stage signals, technical and regulatory controls, capability, service-package, risk and action records with human-controlled decision gates. PWR is supporting only for direct HVAC/MEP, resilience, central-energy or data-centre relevance; WAT and PML are retained as reference-only controlled history. The completed and active project registers now add a controlled five-year reference set, forward-project signals, disclosed award relationships and explicit project-team evidence gaps.
+The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The eight core UAE sector baselines add market benchmarks, project-stage signals, technical and regulatory controls, capability, service-package, risk and action records with human-controlled decision gates. PWR is supporting only for direct HVAC/MEP, resilience, central-energy or data-centre relevance; WAT and PML are retained as reference-only controlled history. The completed and active project registers add a controlled five-year reference set, forward-project signals, disclosed award relationships and explicit project-team evidence gaps. `PF-UAE-MKT-OUT-0001` Issue 0.2 applies the binding sector screen, separates market priority from access readiness, and sequences 20 validation records without qualifying any opportunity.
 
 ## Repository map
 

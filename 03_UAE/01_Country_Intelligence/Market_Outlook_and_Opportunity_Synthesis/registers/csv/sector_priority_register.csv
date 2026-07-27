@@ -1,0 +1,9 @@
+﻿sector_rank,sector_code,sector,eligible_records,unique_overlap_groups,top20_records,market_attractiveness_index,access_readiness_index,evidence_confidence_index,coverage_factor,adjusted_evidence_strength,sector_sequencing_score,decision_lane,confidence,limitation
+1,DCL,District cooling and central energy,4,4,4,92.5,75.0,100.0,1.00,100.0,89.6,Focus validation,C3,Public-signal portfolio; no qualified opportunities.
+2,HC,Healthcare,4,4,3,87.5,35.0,100.0,1.00,100.0,76.9,Priority validation,C3,Public-signal portfolio; no qualified opportunities.
+3,DC,Data centres and mission-critical facilities,4,4,1,85.0,35.0,100.0,1.00,100.0,75.5,Priority validation,C3,Public-signal portfolio; no qualified opportunities.
+4,IND,Industrial facilities,1,1,1,100.0,60.0,100.0,0.25,25.0,75.0,Evidence-limited validation,C2,Single in-scope record; sector conclusion is provisional.
+5,AP,Airports,2,1,1,90.0,50.0,100.0,0.50,50.0,72.0,Targeted validation,C2,Narrow in-scope sample; validate before sector-level commitment.
+6,CMR,"Commercial, mixed-use and hospitality",12,12,7,72.5,50.0,93.3,1.00,93.3,71.0,Priority validation,C3,Public-signal portfolio; no qualified opportunities.
+7,INF,Infrastructure and government facilities,2,2,1,85.0,50.0,100.0,0.50,50.0,69.2,Targeted validation,C2,Narrow in-scope sample; validate before sector-level commitment.
+8,RLT,Metro and rail,3,3,2,73.3,53.3,100.0,0.75,75.0,68.7,Targeted validation,C2,Narrow in-scope sample; validate before sector-level commitment.

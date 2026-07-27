@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import re
 import subprocess
@@ -23,6 +24,10 @@ SOURCE_MANIFEST = ROOT / "14_Miscellaneous_Data/UAE_Research_References/MASTER_S
 SOURCE_USAGE = ROOT / "14_Miscellaneous_Data/UAE_Research_References/SOURCE_USAGE_MAP.csv"
 FIGURE_INDEX = ROOT / "14_Miscellaneous_Data/UAE_Research_References/DERIVED_FIGURE_INDEX.csv"
 PORTAL = ROOT / "13_Publications/HTML/Project_Falcon_Stakeholder_Portal.html"
+OUTLOOK_BASE = (
+    ROOT / "03_UAE/01_Country_Intelligence/Market_Outlook_and_Opportunity_Synthesis"
+)
+OUTLOOK_REGISTERS = OUTLOOK_BASE / "registers/csv"
 
 ERRORS: list[str] = []
 WARNINGS: list[str] = []
@@ -189,6 +194,36 @@ PUBLICATION_ALIASES = {
     "Non-Authorisation Statement": ["Non-Authorisation Statement", "Non-authorisation"],
 }
 
+OUTLOOK_PUBLICATION_ALIASES = {
+    "Executive Summary": ["Executive Summary"],
+    "Controlled Decision": ["Controlled Decision"],
+    "Scope and Evidence Boundary": [
+        "Scope and Evidence Boundary",
+        "Scope, evidence and data-quality controls",
+    ],
+    "Data Quality and Conflict Resolution": [
+        "Data Quality and Conflict Resolution",
+        "data-quality controls",
+        "Conflict resolution",
+    ],
+    "Transparent Prioritisation Method": ["Transparent Prioritisation Method"],
+    "Core-Sector Validation Priorities": ["Core-Sector Validation Priorities"],
+    "Top-20 Project Validation Queue": ["Top-20 Project Validation Queue"],
+    "Award-Network and Relationship Findings": ["Award-Network and Relationship Findings"],
+    "HVAC/MEP Service Focus and Capability Boundaries": [
+        "HVAC/MEP Service Focus and Capability Boundaries",
+        "HVAC/MEP focus and capability boundaries",
+    ],
+    "Recommended 90-Day Validation Programme": ["Recommended 90-Day Validation Programme"],
+    "Risks, Evidence Gaps and Further Questions": [
+        "Risks, Evidence Gaps and Further Questions",
+        "Risks, gaps and further questions",
+    ],
+    "Controlled Claims": ["Controlled Claims"],
+    "Controlled Source Table": ["Controlled Source Table", "Controlled sources"],
+    "Non-Authorisation Statement": ["Non-Authorisation Statement", "Non-authorisation"],
+}
+
 
 def sidecar_file_path(text: str, key: str) -> str:
     in_paths = False
@@ -322,6 +357,227 @@ def validate_uae_closeout(
     if policy.get("reference_only", {}).get("sectors") != ["WAT", "PML"]:
         fail("PROJECT_STATE must define WAT and PML as reference-only")
 
+
+def validate_market_outlook_issue_0_2(
+    assets: list[dict[str, str]],
+    sources: list[dict[str, str]],
+    usage: list[dict[str, str]],
+    figures: list[dict[str, str]],
+    state: dict,
+) -> None:
+    asset_id = "PF-UAE-MKT-OUT-0001"
+    assets_by_id = {row.get("asset_id", ""): row for row in assets}
+    asset = assets_by_id.get(asset_id)
+    if not asset:
+        fail(f"Missing controlled asset {asset_id}")
+        return
+    if asset.get("revision") != "Issue 0.2":
+        fail(f"{asset_id} manifest revision must be Issue 0.2")
+    if asset.get("status") != "stakeholder_review":
+        fail(f"{asset_id} must remain stakeholder_review until accountable human approval")
+
+    required_manifest_paths = {
+        "markdown_path": ".md",
+        "docx_path": ".docx",
+        "pdf_path": ".pdf",
+        "xlsx_path": ".xlsx",
+        "csv_path": ".csv",
+    }
+    paths: dict[str, Path] = {}
+    for field, suffix in required_manifest_paths.items():
+        value = asset.get(field, "")
+        path = ROOT / value
+        paths[field] = path
+        if not value or path.suffix.lower() != suffix or not path.is_file():
+            fail(f"{asset_id} has invalid or missing {field}: {value!r}")
+        elif "Issue_0.2" not in path.name and field not in {"markdown_path", "csv_path"}:
+            fail(f"{asset_id} {field} does not identify Issue 0.2")
+
+    scope = read_csv(
+        OUTLOOK_REGISTERS / "scope_screen_register.csv",
+        {
+            "active_project_id", "controlled_portfolio_sector", "portfolio_role",
+            "downstream_use", "live_procurement_evidence", "confirmed_relationship",
+            "source_ids", "evidence_as_of",
+        },
+    )
+    unique(scope, "active_project_id", f"{asset_id} scope screen")
+    roles = Counter(row.get("portfolio_role", "") for row in scope)
+    if len(scope) != 42:
+        fail(f"{asset_id} scope screen must contain 42 active inputs; found {len(scope)}")
+    if roles != Counter({"core_active": 32, "reference_only": 9, "supporting_conditional": 1}):
+        fail(f"{asset_id} scope-screen portfolio roles are incorrect: {dict(roles)}")
+    for row in scope:
+        role = row.get("portfolio_role")
+        sector = row.get("controlled_portfolio_sector")
+        use = row.get("downstream_use")
+        if role == "reference_only" and (sector not in {"WAT", "PML"} or use != "Excluded"):
+            fail(f"{asset_id} {row.get('active_project_id')} has invalid reference-only treatment")
+        if role == "supporting_conditional" and (sector != "PWR" or use != "Conditional support"):
+            fail(f"{asset_id} {row.get('active_project_id')} has invalid PWR treatment")
+        if row.get("evidence_as_of") != "2026-07-24":
+            fail(f"{asset_id} {row.get('active_project_id')} has an incorrect evidence cut-off")
+
+    projects = read_csv(
+        OUTLOOK_REGISTERS / "project_priority_register.csv",
+        {
+            "rank", "active_project_id", "sector_code", "current_qualification_status",
+            "live_procurement_evidence", "confirmed_relationship", "overlap_group",
+            "source_refs", "programme_source_ids", "market_priority_score",
+            "access_readiness_score", "portfolio_sequencing_score",
+        },
+    )
+    unique(projects, "active_project_id", f"{asset_id} top-20")
+    ranks: list[int] = []
+    for row in projects:
+        try:
+            ranks.append(int(row.get("rank", "")))
+        except ValueError:
+            fail(f"{asset_id} top-20 has a non-integer rank {row.get('rank')!r}")
+        if row.get("sector_code") not in {"DC", "DCL", "AP", "RLT", "HC", "CMR", "INF", "IND"}:
+            fail(f"{asset_id} top-20 includes out-of-scope sector {row.get('sector_code')!r}")
+        if row.get("current_qualification_status") == "Pursuit candidate":
+            fail(f"{asset_id} top-20 contains unsupported Pursuit candidate")
+        if row.get("live_procurement_evidence") != "No" or row.get("confirmed_relationship") != "No":
+            fail(f"{asset_id} top-20 hard-gate values disagree with controlled inputs")
+        for score in ("market_priority_score", "access_readiness_score", "portfolio_sequencing_score"):
+            if not row.get(score):
+                fail(f"{asset_id} {row.get('active_project_id')} has blank {score}")
+    if len(projects) != 20 or sorted(ranks) != list(range(1, 21)):
+        fail(f"{asset_id} must contain exactly ranks 1-20")
+    overlap_counts = Counter(row["overlap_group"] for row in projects if row.get("overlap_group"))
+    duplicates = sorted(group for group, count in overlap_counts.items() if count > 1)
+    if duplicates:
+        fail(f"{asset_id} top-20 repeats overlap groups: {', '.join(duplicates)}")
+
+    local_sources = read_csv(
+        OUTLOOK_REGISTERS / "source_register.csv",
+        {
+            "local_source_id", "reference_id", "reference_type", "title",
+            "publisher_or_owner", "reference_date", "controlled_use", "review_trigger",
+        },
+    )
+    unique(local_sources, "local_source_id", f"{asset_id} source register")
+    local_ids = {row["local_source_id"] for row in local_sources}
+    master_ids = {row.get("source_id", "") for row in sources}
+    usage_keys = {
+        (row.get("asset_id", ""), row.get("local_source_id", ""), row.get("source_id", ""))
+        for row in usage
+    }
+    programme_rows = [row for row in local_sources if row.get("reference_type") == "programme_source"]
+    if len(programme_rows) != 70:
+        fail(f"{asset_id} must map 70 programme sources; found {len(programme_rows)}")
+    for row in programme_rows:
+        local_id = row["local_source_id"]
+        source_id = row["reference_id"]
+        if source_id not in master_ids:
+            fail(f"{asset_id} {local_id} maps to absent programme source {source_id}")
+        if (asset_id, local_id, source_id) not in usage_keys:
+            fail(f"{asset_id} {local_id} -> {source_id} is absent from the source-usage map")
+    for row in projects:
+        for local_id in split_ids(row.get("source_refs", "")):
+            if local_id not in local_ids:
+                fail(f"{asset_id} {row.get('active_project_id')} references absent local source {local_id}")
+        for source_id in split_ids(row.get("programme_source_ids", "")):
+            if source_id not in master_ids:
+                fail(f"{asset_id} {row.get('active_project_id')} references absent programme source {source_id}")
+
+    claims = read_csv(OUTLOOK_REGISTERS / "claims_register.csv", CLAIM_FIELDS)
+    unique(claims, "claim_id", f"{asset_id} claims")
+    for index, row in enumerate(claims, 2):
+        if row.get("claim_type") not in CLAIM_TYPES:
+            fail(f"{asset_id} claims_register.csv:{index} has invalid claim type")
+        for field in CLAIM_FIELDS:
+            if not row.get(field):
+                fail(f"{asset_id} claims_register.csv:{index} has blank {field}")
+        for local_id in split_ids(row.get("source_refs", "")):
+            if local_id not in local_ids:
+                fail(f"{asset_id} claim {row.get('claim_id')} references absent local source {local_id}")
+
+    award_rows = read_csv(
+        OUTLOOK_REGISTERS / "award_network_register.csv",
+        {
+            "relationship_id", "sector_code", "relationship_type", "source_refs",
+            "programme_source_id", "access_limitation",
+        },
+    )
+    for row in award_rows:
+        if row.get("sector_code") in {"WAT", "PML", "PWR"}:
+            fail(f"{asset_id} award network contains excluded sector {row.get('sector_code')}")
+        if not row.get("source_refs") or not row.get("access_limitation"):
+            fail(f"{asset_id} award relationship {row.get('relationship_id')} lacks evidence control")
+        for local_id in split_ids(row.get("source_refs", "")):
+            if local_id not in local_ids:
+                fail(f"{asset_id} award relationship references absent local source {local_id}")
+        if row.get("programme_source_id") not in master_ids:
+            fail(
+                f"{asset_id} award relationship references absent programme source "
+                f"{row.get('programme_source_id')}"
+            )
+
+    if all(path.is_file() for path in paths.values()):
+        markdown = paths["markdown_path"].read_text(encoding="utf-8-sig")
+        html_text = paths["docx_path"].with_suffix(".html")
+        if not html_text.is_file():
+            html_text = ROOT / (
+                "13_Publications/HTML/"
+                "PF-UAE-MKT-OUT-0001_UAE_Market_Outlook_and_Opportunity_Synthesis_Issue_0.2.html"
+            )
+        html_value = html_text.read_text(encoding="utf-8-sig") if html_text.is_file() else ""
+        try:
+            with zipfile.ZipFile(paths["docx_path"]) as archive:
+                docx_value = archive.read("word/document.xml").decode("utf-8", errors="replace")
+        except (OSError, zipfile.BadZipFile, KeyError) as exc:
+            fail(f"{asset_id} DOCX cannot be inspected: {exc}")
+            docx_value = ""
+        publications = {
+            "Markdown": normalise_publication_text(markdown),
+            "HTML": normalise_publication_text(html_value),
+            "DOCX": normalise_publication_text(docx_value),
+        }
+        for section, aliases in OUTLOOK_PUBLICATION_ALIASES.items():
+            needles = [normalise_publication_text(alias) for alias in aliases]
+            for form, value in publications.items():
+                if not any(needle in value for needle in needles):
+                    fail(f"{asset_id} {form} is missing substantive section {section!r}")
+
+        pdf_bytes = paths["pdf_path"].read_bytes()
+        if not pdf_bytes.startswith(b"%PDF") or len(pdf_bytes) < 100_000:
+            fail(f"{asset_id} PDF is missing or implausibly small")
+        page_count = len(re.findall(rb"/Type\s*/Page\b", pdf_bytes))
+        if page_count < 10:
+            fail(f"{asset_id} PDF page structure is implausible: {page_count} pages")
+        try:
+            with zipfile.ZipFile(paths["xlsx_path"]) as archive:
+                sheets = [
+                    name for name in archive.namelist()
+                    if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", name)
+                ]
+                if len(sheets) != 11:
+                    fail(f"{asset_id} XLSX must contain 11 register sheets; found {len(sheets)}")
+                if any(name.startswith("xl/externalLinks/") for name in archive.namelist()):
+                    fail(f"{asset_id} XLSX contains uncontrolled external links")
+        except (OSError, zipfile.BadZipFile) as exc:
+            fail(f"{asset_id} XLSX cannot be inspected: {exc}")
+
+    figure_rows = [row for row in figures if row.get("asset_id") == asset_id]
+    if len(figure_rows) != 3:
+        fail(f"{asset_id} must have exactly three indexed figures; found {len(figure_rows)}")
+    for row in figure_rows:
+        figure_path = OUTLOOK_BASE / "figures" / row.get("derived_file", "")
+        if not figure_path.is_file():
+            fail(f"{asset_id} indexed figure is missing: {row.get('derived_file')}")
+        elif hashlib.sha256(figure_path.read_bytes()).hexdigest() != row.get("sha256"):
+            fail(f"{asset_id} figure checksum mismatch: {row.get('derived_file')}")
+
+    current = state.get("current_work", {}) if isinstance(state, dict) else {}
+    if current.get("latest_controlled_asset", {}).get("asset_id") != asset_id:
+        fail(f"PROJECT_STATE latest controlled asset must be {asset_id}")
+    portal_text = PORTAL.read_text(encoding="utf-8-sig") if PORTAL.is_file() else ""
+    for needle in (asset_id, "32 core-active", "770", "77", "Validate, do not pursue"):
+        if needle not in portal_text:
+            fail(f"Stakeholder portal is missing Issue 0.2 control text {needle!r}")
+
 def main() -> int:
     validate_case_insensitive_paths()
 
@@ -355,6 +611,7 @@ def main() -> int:
     source_ids = {row["source_id"] for row in sources if row.get("source_id")}
 
     validate_uae_closeout(assets, sources, usage, state)
+    validate_market_outlook_issue_0_2(assets, sources, usage, figures, state)
 
     for row in assets:
         sidecar_value = row.get("sidecar_path", "")
