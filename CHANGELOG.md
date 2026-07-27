@@ -1,5 +1,23 @@
 # Project Falcon Change Log
 
+## 2026-07-27 - UAE Market Outlook and Opportunity Synthesis Issue 0.2
+
+### Added
+
+- Issued `PF-UAE-MKT-OUT-0001` Issue 0.2 for stakeholder review with one canonical HVAC-aligned synthesis, 11 controlled CSV registers, an aligned XLSX register, three derived figures, an evidence pack and Markdown, HTML, DOCX and PDF publications.
+- Added a transparent scope screen and separate market-priority, access-readiness and portfolio-sequencing measures. The controlled top-20 list sequences validation only.
+- Added an active-scope award-network view that preserves project, date, source and limitation context without inferring repeat awards, continuity or Climatech access.
+
+### Binding controls
+
+- Thirty-two core-active project signals remain eligible after excluding six WAT and three PML records; one PWR record is retained as conditional support and is excluded from core rankings.
+- Zero active records have live procurement evidence and zero have a confirmed Climatech relationship. Six obsolete upstream `Pursuit candidate` labels are controlled as `Validate`.
+- Business-plan feasibility, pursuit, bidding, external representation and turnkey delivery remain on HOLD pending the controlled 90-day validation programme and accountable human Gate M1 review.
+
+### Control note
+
+- Issue 0.2 reuses the controlled 2026-07-24 evidence cut-off and introduces no new external research.
+
 ## 2026-07-27 - UAE sector-baseline controlled close-out
 
 ### Corrected

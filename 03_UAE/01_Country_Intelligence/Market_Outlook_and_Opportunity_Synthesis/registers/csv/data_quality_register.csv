@@ -1,0 +1,7 @@
+﻿check_id,check,result,evidence,decision_impact,severity,treatment
+OUT-DQ-001,Active-project identifier uniqueness,Pass,42 rows; 0 duplicate active_project_id values.,Project counts are not inflated by duplicate identifiers.,None,Automated validation retained.
+OUT-DQ-002,Active-to-CLI join coverage,Pass,42 of 42 active rows join to current CLI records.,Current qualification status can control every active row.,None,CLI Issue 0.2 controls qualification.
+OUT-DQ-003,Binding downstream sector scope,Corrected,9 upstream rows recoded for downstream use: 6 WAT and 3 PML.,Reference-only domains no longer influence ranking or recommendations.,High,Exclude via scope-screen register; preserve upstream history unchanged.
+OUT-DQ-004,PWR conditional-support scope,Controlled,1 renewable-energy row retained only as conditional HVAC/controls support.,PWR does not enter core-sector ranking.,Medium,Track separately and require direct HVAC/MEP relevance.
+OUT-DQ-005,Qualification status conflict,Corrected,6 obsolete Pursuit candidate labels overridden by CLI Issue 0.2 status Validate.,No unsupported pursuit recommendation survives.,High,Current CLI status controls; active-register labels remain historical upstream data.
+OUT-DQ-006,Opportunity hard gates,Controlled,0 of 42 active rows have live procurement evidence; 0 of 42 have a confirmed relationship.,"All records remain validation or watch signals, not qualified opportunities.",Critical if ignored,Non-authorisation and hard-gate language applied throughout.

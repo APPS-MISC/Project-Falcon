@@ -23,10 +23,11 @@ Where controlled sources conflict, stop and record the conflict. Do not silently
 - Phase `P1 - Country and Sector Evidence` is active.
 - UAE is the active geography.
 - KSA is deferred until the UAE evidence package completes stakeholder review and Gate M1 readiness checks.
-- The active UAE decision portfolio comprises eight core HVAC-aligned sectors: `DC`, `DCL`, `AP`, `RLT`, `HC`, `CMR`, `INF` and `IND`, supported by `PF-UAE-MKT-CLI-0001` Issue 0.2 and the completed/active project registers.
+- The active UAE decision portfolio comprises eight core HVAC-aligned sectors: `DC`, `DCL`, `AP`, `RLT`, `HC`, `CMR`, `INF` and `IND`, supported by `PF-UAE-MKT-CLI-0001` Issue 0.2, the completed/active project registers and `PF-UAE-MKT-OUT-0001` Issue 0.2.
 - `PWR` is supporting only where directly relevant to HVAC, MEP, resilience, central energy or data-centre infrastructure; it is not a standalone research or ranking scope.
 - `WAT` and `PML` are reference-only: preserve their controlled assets and historical rows, perform no new research or refresh, and exclude them from `PF-UAE-MKT-OUT-0001` Issue 0.2 rankings, the top-20 list, opportunity prioritisation, watchlists, decision recommendations and autonomous-agent research. A directly relevant cold-chain HVAC opportunity may be classified under `IND` or `CMR` only when explicitly requested; it does not reopen `PML` research.
-- The next controlled asset is `PF-UAE-MKT-OUT-0001` Issue 0.2, covering active-scope rankings, five-year award-network analysis and forward opportunity validation; no opportunity, bid or investment decision is authorised by this sequence.
+- `PF-UAE-MKT-OUT-0001` Issue 0.2 is the current multi-sector decision asset under stakeholder review. Its top-20 queue and award-network view sequence validation only; no opportunity, outreach, bid, investment, business-plan feasibility or turnkey decision is authorised.
+- The next controlled activity is the 90-day buyer, package, procurement, relationship, capability and partner validation programme followed by an accountable human Gate M1 review. Do not invent a new Gate M1 asset identity before it is registered through MDR.
 - Work on one controlled asset at a time unless the programme owner explicitly approves parallel delivery.
 - Controlled sector codes are distinct: `DC` means data centres and mission-critical facilities; `DCL` means district cooling and central energy. Never use standalone `DC` for district cooling.
 - When electrical notation is required, qualify `GWdc` as photovoltaic direct-current nameplate capacity and do not confuse it with the `DC` sector code.
