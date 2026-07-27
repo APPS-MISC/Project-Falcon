@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+PML-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,"Confirm Phase 2, Nimex and EGA delivery-team and package status.",Ports Sector Lead,Priority award map,Evidence gate,Not started
+PML-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,"Canonicalise port authorities, concessionaires, JVs, contractors and tenants.",Client Development Lead,Organisation and project-role graph,Evidence gate,Not started
+PML-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,"Audit marine, refrigeration, fire, controls, environmental and ORAT credentials.",Engineering Lead,Capability evidence matrix,Evidence gate,Not started
+PML-ACT-004,0–30 days,2026-07-27,2026-10-24,P1,"Complete AD Ports, DP World and Fujairah supplier-route gap checks.",Commercial Lead,Access plan,Evidence gate,Not started
+PML-ACT-005,30–60 days,2026-07-27,2026-10-24,P2,"Decompose Fujairah, Saqr 2.0 and inland-logistics projects into packages.",Sector Intelligence Lead,Package and timing register,Evidence gate,Not started
+PML-ACT-006,60–90 days,2026-07-27,2026-10-24,P2,Qualify at least two consultancy or downstream packages and hold a pursuit gate.,Programme Director,Go / hold / redirect decision,Evidence gate,Not started

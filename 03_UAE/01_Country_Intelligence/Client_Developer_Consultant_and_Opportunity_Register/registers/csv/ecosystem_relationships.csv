@@ -10,19 +10,40 @@ REL-008,ORG-UAE-029,awarded main contract,ORG-UAE-070,Palm Jebel Ali Fronds E-F,
 REL-009,ORG-UAE-029,awarded main contract,ORG-UAE-072,Dubai Islands Bay Villas,PFSRC-UAE-000136
 REL-010,ORG-UAE-029,awarded infrastructure contract,ORG-UAE-075,Dubai Islands Island B,PFSRC-UAE-000101
 REL-011,ORG-UAE-026,awarded main contract,ORG-UAE-066,"Maysan, Reem Island",PFSRC-UAE-000143
-REL-012,ORG-UAE-027,development / operating partnership,The Walt Disney Company,"Disney Theme Park Resort, Yas Island",PFSRC-UAE-000146
-REL-013,ORG-UAE-039,technology partnership,Toshiba ESS,Heavy-ion therapy facility,PFSRC-UAE-000161
+REL-012,ORG-UAE-027,development / operating partnership,ORG-UAE-139,"Disney Theme Park Resort, Yas Island",PFSRC-UAE-000146
+REL-013,ORG-UAE-039,technology partnership,ORG-UAE-140,Heavy-ion therapy facility,PFSRC-UAE-000161
 REL-014,ORG-UAE-037,group operating relationship,ORG-UAE-038,SEHA within PureHealth ecosystem,PFSRC-UAE-000163
-REL-015,ORG-UAE-037,central procurement / logistics,Rafed,PureHealth healthcare ecosystem,PFSRC-UAE-000163
+REL-015,ORG-UAE-037,central procurement / logistics,ORG-UAE-141,PureHealth healthcare ecosystem,PFSRC-UAE-000163
 REL-016,ORG-UAE-004,digital subsidiary relationship,ORG-UAE-021,Moro Hub / Digital DEWA,PFSRC-UAE-000160
-REL-017,ORG-UAE-022,hyperscale tenant partnership,Microsoft,AED2bn data-centre programme,PFSRC-UAE-000159
-REL-018,ORG-UAE-020,AI infrastructure collaboration,NVIDIA,AI-factory programme,PFSRC-UAE-000158
+REL-017,ORG-UAE-022,hyperscale tenant partnership,ORG-UAE-142,AED2bn data-centre programme,PFSRC-UAE-000159
+REL-018,ORG-UAE-020,AI infrastructure collaboration,ORG-UAE-143,AI-factory programme,PFSRC-UAE-000158
 REL-019,ORG-UAE-001,Musataha / development agreement,ORG-UAE-020,Mafraq advanced data centre,PFSRC-UAE-000096
 REL-020,ORG-UAE-018,district-cooling concession / JV interface,ORG-UAE-028,Palm Jebel Ali district cooling,PFSRC-UAE-000100
 REL-021,ORG-UAE-018,technology framework,ORG-UAE-076,Optimisation and technology framework,PFSRC-UAE-000191
-REL-022,ORG-UAE-009,terminal development agreement,Nimex Terminals,Khalifa Port LNG/LPG hubs,PFSRC-UAE-000097
-REL-023,ORG-UAE-009,terminal expansion agreement,CMA CGM / CMA Terminals,Khalifa Port expansion,PFSRC-UAE-000098
+REL-022,ORG-UAE-009,terminal development agreement,ORG-UAE-122,Khalifa Port LNG/LPG hubs,PFSRC-UAE-000097
+REL-023,ORG-UAE-009,terminal expansion agreement,ORG-UAE-144,Khalifa Port expansion,PFSRC-UAE-000098
 REL-024,ORG-UAE-009,infrastructure development relationship,ORG-UAE-013,Khalifa Port infrastructure,PFSRC-UAE-000168
-REL-025,ORG-UAE-003,awarded design-build contract,MAPA / LIMAK / CRRC consortium,Dubai Metro Blue Line,PFSRC-UAE-000031
-REL-026,ORG-UAE-019,plant/network developer,Business Bay project team,Fifth district-cooling plant,PFSRC-UAE-000103
-REL-027,ORG-UAE-019,design appointment,Dubai Science Park project team,District-cooling plant,PFSRC-UAE-000104
+REL-025,ORG-UAE-003,awarded design-build contract,ORG-UAE-145,Dubai Metro Blue Line,PFSRC-UAE-000031
+REL-026,ORG-UAE-019,plant/network developer,ORG-UAE-146,Fifth district-cooling plant,PFSRC-UAE-000103
+REL-027,ORG-UAE-019,design appointment,ORG-UAE-147,District-cooling plant,PFSRC-UAE-000104
+REL-028,ORG-UAE-004,Awarded / commissioning,ORG-UAE-082,Hassyan Phase 1 IWP — Hassyan EPC,PFSRC-UAE-000094
+REL-029,ORG-UAE-081,Completed,ORG-UAE-083,Taweelah RO IWP — Taweelah EPC,PFSRC-UAE-000324
+REL-030,ORG-UAE-085,Completed,ORG-UAE-075,Mirfa 2 RO — Mirfa 2 EPC,PFSRC-UAE-000325
+REL-031,ORG-UAE-085,Completed,ORG-UAE-095,Mirfa 2 RO — Mirfa 2 pump supply,PFSRC-UAE-000338
+REL-032,ORG-UAE-087,Awarded May 2026,ORG-UAE-088,Fujairah I IWP — Fujairah I EPC,PFSRC-UAE-000328
+REL-033,ORG-UAE-002,Confirmed; allocation incomplete,ORG-UAE-067,Tasreef unified stormwater programme — Tasreef Phase 2 contractor relationship,PFSRC-UAE-000088
+REL-034,ORG-UAE-002,Confirmed,ORG-UAE-051,Dubai Strategic Sewerage Tunnels — DSST adviser / PMC,PFSRC-UAE-000331
+REL-035,ORG-UAE-138,Preferred / Letter of Award,ORG-UAE-103,Abu Dhabi RTC solar and BESS — RTC EPC package,PFSRC-UAE-000344
+REL-036,ORG-UAE-138,Preferred / Letter of Award,ORG-UAE-104,Abu Dhabi RTC solar and BESS — RTC EPC package,PFSRC-UAE-000344
+REL-037,ORG-UAE-138,Preferred supplier,ORG-UAE-111,Abu Dhabi RTC solar and BESS — RTC BESS supply,PFSRC-UAE-000344
+REL-038,ORG-UAE-138,Confirmed,ORG-UAE-105,Khazna Solar PV — Khazna EPC,PFSRC-UAE-000347
+REL-039,ORG-UAE-138,Confirmed,ORG-UAE-110,Khazna Solar PV — Khazna module supply,PFSRC-UAE-000347
+REL-040,ORG-UAE-015,Executed contract,ORG-UAE-106,Taweelah C IPP — Taweelah C EPC,PFSRC-UAE-000352
+REL-041,ORG-UAE-015,Confirmed,ORG-UAE-107,Taweelah C IPP — Taweelah C gas turbines,PFSRC-UAE-000351
+REL-042,ORG-UAE-004,Appointed,ORG-UAE-113,MBR Solar Park Phase 7 — Phase 7 transaction / tender advice,PFSRC-UAE-000356
+REL-043,ORG-UAE-004,Awarded,ORG-UAE-115,Hatta pumped-storage hydro — Hatta EPC consortium,PFSRC-UAE-000359
+REL-044,ORG-UAE-004,Appointed,ORG-UAE-098,Hatta pumped-storage hydro — Hatta consultant,PFSRC-UAE-000359
+REL-045,ORG-UAE-118,Agreement in principle,ORG-UAE-011,Al Rugaylat container and multipurpose terminal — Proposed 50-year terminal concession,PFSRC-UAE-000363
+REL-046,ORG-UAE-119,Confirmed limited service,ORG-UAE-128,Saqr Port 2.0 Phase 1 — Saqr 2.0 geotechnical survey,PFSRC-UAE-000367
+REL-047,ORG-UAE-009,Historical Phase 1,ORG-UAE-125,CMA Terminals Khalifa Port Phase 2 — Original CMA terminal marine works,PFSRC-UAE-000377
+REL-048,ORG-UAE-009,Historical Phase 1,ORG-UAE-126,CMA Terminals Khalifa Port Phase 2 — Original CMA terminal topside works,PFSRC-UAE-000378

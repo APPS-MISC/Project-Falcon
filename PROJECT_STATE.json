@@ -23,38 +23,38 @@
       {
         "geography": "KSA",
         "status": "deferred",
-        "reason": "Deferred until the UAE data-centre validation sprint and Gate M1 readiness checks are complete."
+        "reason": "Deferred until the UAE completed and active project registers, PF-UAE-MKT-OUT-0001 Issue 0.2 and Gate M1 readiness checks are complete."
       }
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review and 90-day validation planning across eight controlled UAE sector baselines before multi-sector prioritisation and business-plan pre-feasibility",
+    "activity": "Stakeholder review and role-gap validation across eleven UAE sector baselines, PF-UAE-MKT-CLI-0001 Issue 0.2 and the completed/active project registers before PF-UAE-MKT-OUT-0001 Issue 0.2 synthesis",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-DCL/AP/RLT/HC/CMR/INF/IND-MKT-0001",
-      "title": "Seven additional UAE sector market and technical baselines",
+      "asset_id": "PF-UAE-MKT-CLI-0001",
+      "title": "UAE Client, Developer, Consultant and Opportunity Register Issue 0.2",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
-      "asset_id": "",
-      "title": "UAE Multi-Sector Opportunity Prioritisation and Business-Plan Pre-Feasibility",
+      "asset_id": "PF-UAE-MKT-OUT-0001",
+      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2",
       "status": "next"
     }
   },
   "portfolio_snapshot": {
-    "controlled_assets": 27,
+    "controlled_assets": 32,
     "asset_status": {
       "approved": 6,
       "published": 2,
-      "stakeholder_review": 19
+      "stakeholder_review": 24
     },
     "metadata_status": {
-      "valid": 18,
+      "valid": 23,
       "sidecar_prepared": 7,
       "prepared": 2
     },
-    "evidence_sources": 301,
-    "source_relationships": 457,
-    "derived_figures": 70
+    "evidence_sources": 380,
+    "source_relationships": 700,
+    "derived_figures": 74
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -66,9 +66,11 @@
   },
   "readiness_assessment": {
     "future_agent_can_continue": true,
-    "assessment": "Operational with eight controlled UAE sector baselines. The new assets support structured 90-day validation and comparative prioritisation, not an investment commitment, bid or turnkey launch.",
+    "assessment": "Operational with eleven controlled UAE sector baselines, completed and active project registers, and PF-UAE-MKT-CLI-0001 Issue 0.2. The evidence supports project-role validation, award-network analysis and comparative prioritisation, not an investment commitment, qualified bid or turnkey launch.",
     "priority_gaps": [
-      "Validate named buyers, delivery teams, residual packages and procurement windows for each priority sector.",
+      "Complete current consultant, PMC, EPC, OEM and residual-package attribution for priority WAT, PWR and PML projects before relationship or access claims.",
+      "Validate project-specific consultants, PMCs and main contractors for the completed-project set before drawing repeat-award or network conclusions.",
+      "Validate named buyers, delivery teams, residual packages and procurement windows for each priority active signal.",
       "Verify Climatech sector references, accountable staff and professional eligibility.",
       "Select sector-specific specialist and local delivery partners.",
       "Keep announced programme values, capacity measures and sponsor forecasts outside addressable-revenue claims.",
@@ -92,6 +94,9 @@
     "HC": "Healthcare",
     "CMR": "Commercial, mixed-use and hospitality",
     "INF": "Infrastructure and government facilities",
-    "IND": "Industrial facilities"
+    "IND": "Industrial facilities",
+    "WAT": "Water, wastewater, desalination and stormwater",
+    "PWR": "Power, renewable energy, grid and storage",
+    "PML": "Ports, maritime, logistics and cold chain"
   }
 }

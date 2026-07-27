@@ -13,8 +13,8 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled assets | Eight UAE sector market and technical baselines: DC, DCL, AP, RLT, HC, CMR, INF and IND |
-| Next controlled activity | UAE Multi-Sector Opportunity Prioritisation and Business-Plan Pre-Feasibility (no new controlled asset ID assigned) |
+| Latest controlled assets | `PF-UAE-MKT-CLI-0001` Issue 0.2 and three new WAT/PWR/PML baselines, supported by the completed/active project registers and eleven UAE sector baselines |
+| Next controlled activity | `PF-UAE-MKT-OUT-0001` Issue 0.2 five-year award-network, top-20 project and forward-opportunity synthesis |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
 
@@ -26,7 +26,7 @@ Project Falcon is not only a set of market reports. It is an enterprise backbone
 
 `authoritative source -> evidence -> assertion -> knowledge asset -> controlled publication -> decision -> review trigger`
 
-The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The eight UAE sector baselines add market benchmarks, project-stage signals, technical and regulatory controls, capability, service-package, risk and action records with human-controlled decision gates.
+The programme combines governance, ontology, knowledge architecture, structured data, programme control, country intelligence, sector intelligence, commercial analysis and responsible AI use. The repository is designed so future people and agents can continue the work without relying on private chat history. The eleven UAE sector baselines add market benchmarks, project-stage signals, technical and regulatory controls, capability, service-package, risk and action records with human-controlled decision gates. The completed and active project registers now add a controlled five-year reference set, forward-project signals, disclosed award relationships and explicit project-team evidence gaps.
 
 ## Repository map
 
@@ -61,6 +61,9 @@ The programme combines governance, ontology, knowledge architecture, structured 
 - `CMR` - commercial, mixed-use and hospitality.
 - `INF` - infrastructure and government facilities.
 - `IND` - industrial facilities.
+- `WAT` - water, wastewater, desalination and stormwater.
+- `PWR` - power, renewable energy, grid and storage.
+- `PML` - ports, maritime, logistics and cold chain.
 - `GWdc` - photovoltaic direct-current nameplate capacity; never a sector code.
 
 ## Starting or updating a controlled deliverable

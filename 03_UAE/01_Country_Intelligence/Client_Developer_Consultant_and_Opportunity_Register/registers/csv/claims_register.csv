@@ -9,3 +9,6 @@ CLM-CLI-007,"Corporate backlogs and announced capital values indicate workload, 
 CLM-CLI-008,"The launch entity should remain consultancy-led until classification, insurance, bonding, staffing and opportunity evidence support broader delivery exposure.",PFSRC-UAE-000111|PFSRC-UAE-000114|PFSRC-UAE-000116,High,Operating model
 CLM-CLI-009,"Affiliate and individual credentials can be used only with correct attribution, permission and tender acceptance.",PFSRC-UAE-000152|PFSRC-UAE-000154,Medium-high,Credential control
 CLM-CLI-010,"A private relationship annex is a future controlled revision, not part of the public-source Issue 0.1 baseline.",PFSRC-UAE-000066,High,Information governance
+CLM-CLI-011,"Issue 0.2 uses project-centred canonical role edges to distinguish clients, developers, consultants, contractors, OEMs and unknown roles.",PFSRC-UAE-000093|PFSRC-UAE-000245|PFSRC-UAE-000098,High,Relationship model
+CLM-CLI-012,"Public evidence identifies current consultants less consistently than owners, developers, EPCs and OEMs.",PFSRC-UAE-000328|PFSRC-UAE-000347|PFSRC-UAE-000363,High,Evidence-gap control
+CLM-CLI-013,Historical awards are not evidence of current-phase appointments.,PFSRC-UAE-000377|PFSRC-UAE-000378|PFSRC-UAE-000379,High,Phase-boundary control

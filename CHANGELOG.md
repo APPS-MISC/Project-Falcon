@@ -1,5 +1,45 @@
 # Project Falcon Change Log
 
+## 2026-07-24 - Three additional UAE sectors and relationship register Issue 0.2
+
+### Added
+
+- Separate Issue 0.1 WAT, PWR and PML market and technical baselines, each with controlled Markdown, 13 CSV registers, a 13-sheet XLSX register, one derived figure and DOCX/PDF/HTML publications.
+- 60 new official link-and-metadata sources using the collision-free `PFSRC-UAE-000321` to `PFSRC-UAE-000380` allocation.
+- Structured project, project-role, award-package, relationship-quality and relationship-action registers for cross-sector intelligence.
+
+### Updated
+
+- `PF-UAE-MKT-CLI-0001` to Issue 0.2 with 147 canonical organisations, 42 detailed WAT/PWR/PML projects, 95 project-role edges and 26 named award/package records.
+- Asset catalogue, source manifest, usage map, figure index, vocabularies, programme state, roadmap, Agent-01 controls, repository guidance and stakeholder portal.
+
+### Control note
+
+- Public evidence does not establish private access, a current appointment, prequalification, residual package availability or a qualified opportunity.
+- Current consultant/PMC/EPC/OEM gaps remain explicit validation actions before multi-sector prioritisation or business-plan feasibility.
+
+## 2026-07-24 - UAE completed and active project registers
+
+### Added
+
+- `PF-UAE-DAT-CMP-0001` Issue 0.1 with 23 completed-project references, 20 local sources, 27 verified role events and explicit project-team coverage gaps.
+- `PF-UAE-DAT-PRJ-0001` Issue 0.1 with 42 active public signals, 27 award/ecosystem relationships, 41 referenced organisations and 70 reused controlled sources.
+- Formula-driven, visually verified XLSX workbooks; CSV extracts; source Markdown; evidence indexes; YAML sidecars; metadata-validation records and data-quality registers.
+- 19 new official or operator source records and 90 source-to-asset relationships.
+
+### Updated
+
+- Asset catalogue, master source manifest, source-usage map, programme state, roadmap, repository guidance and stakeholder portal.
+- The next controlled asset is `PF-UAE-MKT-OUT-0001` Issue 0.2 for the top-20 project ranking, five-year award-network analysis and forward opportunity watchlist.
+
+### Control note
+
+- The completed-project set is a purposive cross-sector reference baseline, not a complete census.
+- Both Issue 0.1 register populations were frozen before the later CLI Issue 0.2 and WAT/PWR/PML expansion; those newer controlled assets are mandatory companion inputs to the downstream synthesis.
+- Consultant, PMC and contractor roles are not inferred where official completion sources do not disclose them.
+- All 42 active records remain public signals; none has both live procurement evidence and a confirmed Climatech relationship, and none is qualified.
+- Announced capital values are not accessible scope, fees or revenue. Human approval remains mandatory for outreach, qualification, teaming and bid/no-bid decisions.
+
 ## 2026-07-24 - Seven additional controlled UAE sector baselines
 
 ### Added

@@ -1,0 +1,6 @@
+﻿claim_id,claim,claim_type,source_refs,confidence,limitation
+WAT-CLM-001,The UAE is not a single water procurement market.,Sourced fact / controlled synthesis,WAT-S006|WAT-S020|WAT-S021,C3,Entity- and project-company rules remain separately controlling.
+WAT-CLM-002,Several time-sensitive DEWA water tenders were publicly listed at the evidence cut-off.,Sourced fact / controlled synthesis,WAT-S011,C3,Dynamic status requires same-day revalidation before action.
+WAT-CLM-003,The national water strategy targets 95% treated-water reuse.,Sourced fact / controlled synthesis,WAT-S009,C3,Target is not evidence of current national performance.
+WAT-CLM-004,Tasreef is a major engineered stormwater programme with Phase 2 awards.,Sourced fact / controlled synthesis,WAT-S001|WAT-S002,C3,Award allocations and residual packages remain incomplete.
+WAT-CLM-005,"Major IWP announcements disclose owner, developer and EPC relationships more consistently than consultants and subcontractors.",Sourced fact / controlled synthesis,WAT-S005|WAT-S016|WAT-S013|WAT-S014,C3,"Absence from a public source means unknown, not no appointment."

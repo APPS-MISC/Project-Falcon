@@ -1,0 +1,4 @@
+﻿assumption_id,category,assumption,basis,sensitivity,validation
+WAT-ASM-001,Opportunity,Named projects do not imply open or accessible packages.,Control assumption,High,Owner and procurement confirmation
+WAT-ASM-002,Market sizing,Published programme values are not addressable engineering revenue.,Control assumption,High,Package-level commercial evidence
+WAT-ASM-003,Capability,Required credentials can be evidenced or partnered.,Planning assumption,High,Credential and partner audit

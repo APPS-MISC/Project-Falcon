@@ -1,0 +1,7 @@
+﻿action_id,period,start_date,due_date,priority,action,owner,output,decision_gate,status
+PWR-ACT-001,0–15 days,2026-07-27,2026-10-24,P1,"Confirm Phase 7, Wahat, RTC and Taweelah C procurement and package status.",Power Sector Lead,Project-status register,Evidence gate,Not started
+PWR-ACT-002,0–20 days,2026-07-27,2026-10-24,P1,"Canonicalise project companies, developers, EPCs, OEMs and adviser legal names.",Client Development Lead,Relationship graph,Evidence gate,Not started
+PWR-ACT-003,0–30 days,2026-07-27,2026-10-24,P1,"Audit grid-study, BESS, owner-engineer and commissioning credentials.",Engineering Lead,Credential and tool matrix,Evidence gate,Not started
+PWR-ACT-004,0–30 days,2026-07-27,2026-10-24,P1,Identify local/enrolled electrical and distributed-solar partners.,Commercial Lead,Partner shortlist,Evidence gate,Not started
+PWR-ACT-005,30–60 days,2026-07-27,2026-10-24,P2,"Obtain bidder, lender, EPC and OEM access routes for two priority projects.",Client Development Lead,Access plan,Evidence gate,Not started
+PWR-ACT-006,60–90 days,2026-07-27,2026-10-24,P2,Qualify at least two advisory or downstream packages and hold a pursuit gate.,Programme Director,Go / hold / redirect decision,Evidence gate,Not started

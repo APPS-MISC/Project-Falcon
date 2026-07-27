@@ -1,0 +1,48 @@
+schema_version: PF-META-1.0
+asset_id: PF-UAE-PWR-MKT-0001
+asset_class: sector_intelligence_report
+title: "UAE Power, Renewable Energy, Grid and Storage Market and Technical Baseline"
+country_scope:
+- UAE
+domain: [MKT, ENG, DAT, COM]
+sector_scope: [PWR]
+revision: "Issue 0.1"
+status: stakeholder_review
+classification: internal_strategic
+owner_role: "Sector Intelligence / Power Systems and Energy Lead"
+custodian_role: "Enterprise Knowledge Lead"
+work_package_id: WP-P1-WS05-012
+issue_date: 2026-07-24
+effective_date: null
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-24
+language: en-AU
+confidence: C3
+parent_assets: [PF-GLB-EA-PWBS-0001, PF-GLB-PLN-MOB-0001, PF-UAE-MKT-OUT-0001, PF-UAE-MKT-ENT-0001, PF-UAE-MKT-CLI-0001, PF-UAE-REG-AUT-0001]
+downstream_assets: [Gate-M1, PF-UAE-MKT-OUT-0001 Issue 0.2, Business-plan-pre-feasibility]
+source_register: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/registers/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+file_paths:
+  markdown: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/source/PF-UAE-PWR-MKT-0001.md
+  docx: 13_Publications/DOCX/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Issue_0.1.docx
+  pdf: 13_Publications/PDF/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Issue_0.1.pdf
+  html: 13_Publications/HTML/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Issue_0.1.html
+  xlsx: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/registers/PF-UAE-PWR-MKT-0001_UAE_Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline_Register_Issue_0.1.xlsx
+  csv: 03_UAE/03_Sector_Intelligence/Power_Renewable_Energy_Grid_and_Storage_Market_and_Technical_Baseline/registers/csv/source_register.csv
+checksums:
+  markdown: dd90240bb3dc5bd59744d0028cc2591b2a87b0db1ac2edb75cefb23ab538d4dd
+  docx: 6eaaebb44b5d2488197e46e047c99cddfbbeefacbb852ce9aa680862b6d7f377
+  pdf: 25217f208ecd8280b2e96cffef7a7190d522bd65357c28b21b691c383175c341
+  html: 39b4cf1445bb99776eae23f30bdc3ab0312470305fa0700194c98853f69bba20
+  xlsx: 4dc4a1377f659521295eb57233633ccb1418ada7a0ded699deae1365b9125022
+  csv: d11bc991c36b7998ddb47f37e7388ceecf34c169ff304a44b5977a06afc944fa
+metadata_validation: Valid
+last_metadata_sync: 2026-07-24
+source_control:
+  total_sources: 29
+  reused_sources: 7
+  new_sources: 22
+control_notes:
+  - Named projects and disclosed roles are market signals, not qualified opportunities.
+  - Announced investment, programme, capacity and contract values are not addressable engineering revenue.
+  - Technical, regulatory, procurement and professional requirements require point-of-action verification.
+  - Accountable specialist roles remain on HOLD until competence, partners, access, liability and commercial terms are evidenced.

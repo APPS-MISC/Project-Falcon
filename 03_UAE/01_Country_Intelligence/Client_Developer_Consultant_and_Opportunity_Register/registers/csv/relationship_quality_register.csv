@@ -1,0 +1,43 @@
+﻿project_id,project,sector,owner_client,developer_spv,consultant_adviser,contractor_epc,oem_supplier,known_roles,required_follow_up,quality_status
+WAT-PRJ-001,DEWA water-treatment consultancy tender 2132600055,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-002,K Station RO feasibility tender 2122600076,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-003,Project 3 GRE water-transmission pipelines,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-004,Hassyan Phase 1 IWP,WAT,Known,Known,Unknown,Known,Unknown,3,consultant / adviser; oem / supplier,Usable relationship baseline
+WAT-PRJ-005,Taweelah RO IWP,WAT,Known,Known,Unknown,Known,Unknown,3,consultant / adviser; oem / supplier,Usable relationship baseline
+WAT-PRJ-006,Mirfa 2 RO,WAT,Known,Known,Unknown,Known,Known,4,consultant / adviser,Usable relationship baseline
+WAT-PRJ-007,Shuweihat 4 RO,WAT,Known,Known,Unknown,Known,Unknown,3,consultant / adviser; oem / supplier,Usable relationship baseline
+WAT-PRJ-008,EWEC future RO capacity,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-009,Fujairah I IWP,WAT,Known,Known,Unknown,Known,Unknown,3,consultant / adviser; oem / supplier,Usable relationship baseline
+WAT-PRJ-010,Hamriyah IWP,WAT,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-011,BEEAH–EtihadWE wastewater JDA,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-012,RAK wastewater treatment PPP,WAT,Known,Unknown,Unknown,Unknown,Unknown,1,developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-013,Tasreef unified stormwater programme,WAT,Known,Unknown,Unknown,Known,Unknown,2,developer / spv; consultant / adviser; oem / supplier,Material role gaps
+WAT-PRJ-014,Dubai Strategic Sewerage Tunnels,WAT,Known,Unknown,Known,Unknown,Unknown,2,developer / spv; contractor / epc; oem / supplier,Material role gaps
+WAT-PRJ-015,DEWA smart water-network optimisation,WAT,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-001,Al Rugaylat container and multipurpose terminal,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-002,Dibba General Cargo terminal,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-003,Khalifa Port Nimex LNG terminal,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-004,Khalifa Port Nimex LPG terminal,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-005,CMA Terminals Khalifa Port Phase 2,PML,Unknown,Known,Unknown,Unknown,Unknown,1,owner / client; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-006,EGA dedicated berth enhancement,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-007,Saqr Port 2.0 Phase 1,PML,Known,Known,Known,Unknown,Unknown,3,contractor / epc; oem / supplier,Usable relationship baseline
+PML-PRJ-008,AD Ports consolidated inland logistics network,PML,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-009,Lintara / DP World JAFZA logistics centre,PML,Unknown,Known,Unknown,Unknown,Unknown,1,owner / client; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-010,APT Global RAK Maritime City facility,PML,Unknown,Known,Unknown,Unknown,Unknown,1,owner / client; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PML-PRJ-011,RSA Cold Chain JAFZA facility,PML,Unknown,Known,Unknown,Unknown,Unknown,1,owner / client; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-001,Abu Dhabi RTC solar and BESS,PWR,Known,Known,Unknown,Known,Known,4,consultant / adviser,Usable relationship baseline
+PWR-PRJ-002,Al Ajban Solar PV,PWR,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-003,Khazna Solar PV,PWR,Known,Known,Unknown,Known,Known,4,consultant / adviser,Usable relationship baseline
+PWR-PRJ-004,Al Dhafra Solar PV,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-005,Noor Abu Dhabi,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-006,UAE Wind Programme,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-007,Wahat Al Zaweya BESS,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-008,Zarraf Solar PV,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-009,Taweelah C IPP,PWR,Known,Known,Unknown,Known,Known,4,consultant / adviser,Usable relationship baseline
+PWR-PRJ-010,Al Nouf 1 IPP,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-011,Abu Dhabi waste-to-energy IPP,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-012,Barakah Nuclear Energy Plant,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-013,MBR Solar Park Phase 6,PWR,Known,Known,Unknown,Unknown,Unknown,2,consultant / adviser; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-014,MBR Solar Park Phase 7,PWR,Known,Unknown,Known,Unknown,Unknown,2,developer / spv; contractor / epc; oem / supplier,Material role gaps
+PWR-PRJ-015,Hatta pumped-storage hydro,PWR,Known,Unknown,Known,Known,Known,4,developer / spv,Usable relationship baseline
+PWR-PRJ-016,Distributed solar and microgrid programme,PWR,Unknown,Unknown,Unknown,Unknown,Unknown,0,owner / client; developer / spv; consultant / adviser; contractor / epc; oem / supplier,Material role gaps

@@ -1,0 +1,71 @@
+asset_id: PF-UAE-DAT-CMP-0001
+asset_class: controlled_register
+title: UAE Completed Project Register
+country_scope:
+- UAE
+domain:
+- DAT
+- MKT
+- COM
+sector_scope:
+- GENERAL
+- DC
+- DCL
+- AP
+- RLT
+- HC
+- CMR
+- INF
+- IND
+revision: Issue 0.1
+status: stakeholder_review
+classification: internal_strategic
+owner_role: Market Intelligence / Data Lead
+custodian_role: Enterprise Knowledge Lead
+work_package_id: WP-P1-WS03-003
+issue_date: '2026-07-24'
+effective_date: null
+evidence_cutoff: '2026-07-24'
+review_due: '2026-10-24'
+language: en-AU
+source_register: 03_UAE/01_Country_Intelligence/UAE_Completed_Project_Register/registers/csv/source_register.csv
+parent_assets:
+- PF-UAE-MKT-CLI-0001
+- PF-UAE-MKT-INV-0001
+- PF-UAE-DC-MKT-0001
+- PF-UAE-DCL-MKT-0001
+- PF-UAE-AP-MKT-0001
+- PF-UAE-RLT-MKT-0001
+- PF-UAE-HC-MKT-0001
+- PF-UAE-CMR-MKT-0001
+- PF-UAE-INF-MKT-0001
+- PF-UAE-IND-MKT-0001
+downstream_assets:
+- PF-UAE-DAT-PRJ-0001
+- PF-UAE-MKT-OUT-0001 Issue 0.2
+supersedes: []
+keywords:
+- UAE completed projects
+- five-year project history
+- project teams
+- owner and operator relationships
+- award evidence
+- delivery benchmarks
+schema_version: PF-META-1.0
+approval_reference: null
+confidence: C3
+file_paths:
+  markdown: 03_UAE/01_Country_Intelligence/UAE_Completed_Project_Register/source/PF-UAE-DAT-CMP-0001.md
+  docx: null
+  pdf: null
+  xlsx: 03_UAE/01_Country_Intelligence/UAE_Completed_Project_Register/registers/PF-UAE-DAT-CMP-0001_UAE_Completed_Project_Register_Issue_0.1.xlsx
+  csv: 03_UAE/01_Country_Intelligence/UAE_Completed_Project_Register/registers/csv/completed_projects.csv
+  figures: null
+  evidence: 03_UAE/01_Country_Intelligence/UAE_Completed_Project_Register/evidence
+  sidecar: 11_Data/Asset_Catalogue/sidecars/PF-UAE-DAT-CMP-0001.yaml
+control_notes:
+- Issue 0.1 is a purposive cross-sector reference set, not a complete census.
+- The frozen Issue 0.1 population covers the eight earlier sector codes; WAT, PWR and PML must enter through their controlled baselines, PF-UAE-MKT-CLI-0001 Issue 0.2 or a future register revision.
+- Project-specific values are retained only when disclosed; portfolio totals are not allocated.
+- Completion, commissioning and operational opening remain distinct milestones.
+- Undisclosed consultant and contractor roles are not inferred.

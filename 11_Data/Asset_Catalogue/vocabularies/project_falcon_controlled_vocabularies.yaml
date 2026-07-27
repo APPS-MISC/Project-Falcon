@@ -59,6 +59,9 @@ sector_scope:
   CMR: Commercial, mixed-use and retail.
   INF: Infrastructure and government.
   IND: Industrial and logistics.
+  WAT: Water, wastewater, desalination and stormwater.
+  PWR: Power, renewable energy, grid and storage.
+  PML: Ports, maritime, logistics and cold chain.
   HSP: Hospitality.
 confidence:
   C0: Unknown - no defensible confidence.

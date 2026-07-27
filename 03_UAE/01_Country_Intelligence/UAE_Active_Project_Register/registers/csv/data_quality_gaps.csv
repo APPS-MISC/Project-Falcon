@@ -1,0 +1,6 @@
+﻿gap_id,dimension,completeness,impact,finding,treatment,owner,due_date
+PRJ-GAP-001,Source traceability,1,Low,All 42 records have at least one registered source.,Maintain source review triggers and refresh volatile signals.,Data Custodian,2026-10-24
+PRJ-GAP-002,Live procurement evidence,0,Critical,No record has live procurement evidence at Issue 0.1.,"Do not classify as qualified; obtain tender, EOI, prequalification or buyer confirmation.",Market Intelligence Lead,2026-10-24
+PRJ-GAP-003,Confirmed relationship,0,Critical,No opportunity record has a confirmed Climatech relationship.,Maintain public-source relationship events separately; human owner validates actual access.,Client Development Lead,2026-10-24
+PRJ-GAP-004,Disclosed project-specific value,0.5238095238095238,Medium,22 of 42 records carry a disclosed value.,Keep blanks; never translate programme value to accessible fees.,Data Custodian,2026-10-24
+PRJ-GAP-005,Package visibility score 4–5,0.11904761904761904,High,5 of 42 records score 4–5 for package visibility.,Validate package ownership and residual scope before pursuit.,Market Intelligence Lead,2026-10-24

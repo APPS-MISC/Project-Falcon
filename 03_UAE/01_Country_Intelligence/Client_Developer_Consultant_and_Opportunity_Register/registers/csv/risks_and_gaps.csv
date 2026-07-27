@@ -13,3 +13,6 @@ R-CLI-11,Priority scores create false precision,Medium,Medium,Medium,Use scores 
 R-CLI-12,Project status becomes stale,High,High,Severe,"Refresh P1 monthly, P2 quarterly and before external reliance."
 R-CLI-13,Consultancy-led entity drifts into unapproved turnkey exposure,Medium,High,High,Maintain turnkey HOLD and bid/no-bid authority gate.
 R-CLI-14,"Agent autonomously contacts, bids or changes qualification status",Medium,High,High,"Limit agents to research, draft, monitor and flag; require human approval."
+R-CLI-15,Free-text relationship endpoints fragment the graph.,High,High,Severe,Require canonical organisation IDs on every graph edge.
+R-CLI-16,Historical contractor relationship assigned to later project phase.,High,High,Severe,"Retain project, phase, date and source on each appointment."
+R-CLI-17,Unknown consultant or package role inferred from adjacent evidence.,High,High,Severe,Use Unknown / verification required until a source identifies the role.

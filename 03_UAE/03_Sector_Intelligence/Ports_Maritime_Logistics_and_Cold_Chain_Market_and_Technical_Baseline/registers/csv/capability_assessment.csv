@@ -1,0 +1,10 @@
+﻿capability_id,capability,adjacent_strength,sector_evidence,partner_dependency,readiness_score,position,gap,action
+PML-CAPAB-001,Port and terminal masterplanning,4,2,3,4.0,Lead with marine partner,"Marine, navigation and terminal-simulation credentials","Validate references, partners and accountability"
+PML-CAPAB-002,Concession and transaction technical advisory,4,2,3,3.9,Partner-led,Port transaction and bankability evidence,"Validate references, partners and accountability"
+PML-CAPAB-003,Owner’s engineering and design assurance,4,2,3,4.5,Priority lead / partner,Marine and terminal specialist coverage,"Validate references, partners and accountability"
+PML-CAPAB-004,"Utilities, shore power and reefer engineering",4,2,3,4.6,Priority lead,Port power and operations references,"Validate references, partners and accountability"
+PML-CAPAB-005,Cold-chain MEP and refrigeration assurance,4,2,3,4.5,Lead with specialist,Industrial refrigeration and product validation,"Validate references, partners and accountability"
+PML-CAPAB-006,Fire and dangerous-goods integration,4,2,3,4.1,Specialist-led,Certified hazardous and fire expertise,"Validate references, partners and accountability"
+PML-CAPAB-007,Terminal systems and OT integration,4,2,3,4.4,Lead / partner,TOS/OCR/PCS and OT specialist,"Validate references, partners and accountability"
+PML-CAPAB-008,"PMO, package and interface management",4,2,3,4.6,Priority lead,Major-project governance references,"Validate references, partners and accountability"
+PML-CAPAB-009,"Commissioning, ORAT and asset readiness",4,2,3,4.7,Priority lead,Operator acceptance and integrated-test evidence,"Validate references, partners and accountability"

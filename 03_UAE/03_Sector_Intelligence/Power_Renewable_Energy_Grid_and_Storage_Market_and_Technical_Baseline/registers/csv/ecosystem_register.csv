@@ -1,0 +1,13 @@
+﻿organisation,role,priority,engagement,service_relevance,source_refs
+EWEC,"Procurer, offtaker and system planner",A1,Project calendar and adviser-route validation,"IPP, grid and planning",PWR-S008|PWR-S009
+DEWA,"Utility, procurer and developer shareholder",A1,IPP and supplier-route validation,"Phase 7, Phase 6, Hatta and distributed solar",PWR-S025|PWR-S003
+TAQA Transmission / Distribution,Network owners and operators,A1,Connection and grid-interface mapping,Network studies and energisation,PWR-S005|PWR-S011
+Masdar,Developer and investor,A1,Priority developer account,"RTC, Khazna, Al Ajban, wind and Phase 6",PWR-S006|PWR-S015|PWR-S022
+ENGIE,Developer and operator,A1,Developer and downstream access,Khazna,PWR-S015
+PowerChina group,EPC,A1,Legal-entity and package mapping,"RTC, Khazna and wind",PWR-S012|PWR-S015|PWR-S017
+Larsen & Toubro,Preferred EPC,A1,Downstream package validation,RTC,PWR-S012
+CATL,BESS supplier/integrator,A1,Integrator and warranty interface,RTC,PWR-S012
+JinkoSolar / JA Solar / LONGi,PV module suppliers,A1,Supplier QA and performance interfaces,RTC and Khazna,PWR-S012|PWR-S015
+China Energy Engineering consortium,CCGT EPC consortium,A1,Delivery-team mapping,Taweelah C,PWR-S020
+Siemens Energy,Gas-turbine OEM,A1,OEM and commissioning interface,Taweelah C,PWR-S019
+Deloitte,Transaction/tender adviser,A1,Adviser ecosystem benchmark,DEWA Phase 7,PWR-S024
