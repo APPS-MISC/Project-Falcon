@@ -1,5 +1,23 @@
 # Project Falcon Change Log
 
+## 2026-08-02 - Phase 1 UAE 90-day validation programme Issue 0.2
+
+### Added
+
+- Issued `PF-GLB-PLN-MOB-0001` Issue 0.2 for stakeholder review as the controlled UAE 90-day buyer, package, procurement, relationship, capability, partner and Gate M1 assurance programme.
+- Added a top-20 validation-action register, seven governed workstreams, evidence requirements, weekly cadence, decision checkpoints, risks and Gate M1 readiness criteria in aligned CSV, XLSX, Markdown, HTML, DOCX and PDF forms.
+- Added one controlled 90-day sequence figure and an evidence pack using 39 inherited programme sources.
+
+### Binding controls
+
+- Programme T0, external outreach, qualification changes, credential use, partner commitments and Gate M1 remain accountable human decisions.
+- Business-plan feasibility and turnkey delivery remain on HOLD.
+- The package retains the 2026-07-24 evidence cut-off and introduces no new external research.
+
+### Control note
+
+- Issue 0.2 supersedes Issue 0.1 for operational mobilisation control; Issue 0.1 remains retained as controlled history.
+
 ## 2026-07-27 - UAE Market Outlook and Opportunity Synthesis Issue 0.2
 
 ### Added

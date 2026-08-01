@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "as_of_date": "2026-07-27",
+  "as_of_date": "2026-08-02",
   "classification": "Internal Strategic",
   "programme": {
     "name": "Project Falcon",
@@ -28,15 +28,15 @@
     ]
   },
   "current_work": {
-    "activity": "Stakeholder review and controlled 90-day validation programme for PF-UAE-MKT-OUT-0001 Issue 0.2 before the accountable human Gate M1 decision",
+    "activity": "Stakeholder review and controlled activation of PF-GLB-PLN-MOB-0001 Issue 0.2, the UAE 90-day buyer, package, procurement, relationship, capability and partner validation programme before Gate M1",
     "latest_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-OUT-0001",
-      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2",
+      "asset_id": "PF-GLB-PLN-MOB-0001",
+      "title": "Phase 1 Mobilisation and Intelligence Register Package Issue 0.2 - UAE 90-Day HVAC/MEP Market Validation Programme",
       "status": "stakeholder_review"
     },
     "next_controlled_asset": {
-      "asset_id": "PF-UAE-MKT-OUT-0001",
-      "title": "UAE Market Outlook and Opportunity Synthesis Issue 0.2 stakeholder review and M1-readiness closure",
+      "asset_id": "PF-GLB-PLN-MOB-0001",
+      "title": "Issue 0.2 activation, evidence closure and M1-readiness recommendation",
       "status": "stakeholder_review"
     }
   },
@@ -44,17 +44,17 @@
     "controlled_assets": 32,
     "asset_status": {
       "approved": 6,
-      "published": 2,
-      "stakeholder_review": 24
+      "stakeholder_review": 25,
+      "published": 1
     },
     "metadata_status": {
-      "valid": 23,
-      "sidecar_prepared": 7,
+      "sidecar_prepared": 6,
+      "valid": 24,
       "prepared": 2
     },
     "evidence_sources": 380,
-    "source_relationships": 770,
-    "derived_figures": 77
+    "source_relationships": 809,
+    "derived_figures": 78
   },
   "repository_controls": {
     "integration_branch": "main",
@@ -68,13 +68,12 @@
     "future_agent_can_continue": true,
     "assessment": "Operational with eight core HVAC-aligned UAE sector baselines, one conditional supporting PWR baseline, two reference-only WAT/PML baselines, completed and active project registers, PF-UAE-MKT-CLI-0001 Issue 0.2 and PF-UAE-MKT-OUT-0001 Issue 0.2. The synthesis sequences validation across 32 core-active public signals and a controlled top-20 queue; it does not establish a qualified opportunity, investment commitment, bid authority or turnkey launch.",
     "priority_gaps": [
-      "Validate project-specific consultants, PMCs, main contractors and residual packages for active-scope priority projects before relationship, repeat-award or access conclusions.",
-      "Validate named buyers, delivery teams, procurement windows and live packages for each active-scope signal.",
-      "Verify Climatech sector references, accountable staff and professional eligibility.",
-      "Select sector-specific specialist and local delivery partners.",
-      "Keep announced programme values, capacity measures and sponsor forecasts outside addressable-revenue claims.",
-      "Validate fees, liability, payment, staffing and working-capital assumptions against real packages.",
-      "Hold a human HVAC-aligned multi-sector prioritisation gate before business-plan feasibility."
+      "Obtain accountable human approval for programme T0 and nominate all workstream owners.",
+      "Validate named buyers, packages, procurement windows, project teams and Climatech relationships across the top-20 queue.",
+      "Verify Climatech sector references, accountable staff, professional eligibility, insurance and liability boundaries.",
+      "Select sector-specific specialist and local partner options using controlled diligence and conflict checks.",
+      "Validate fees, payment, staffing and working-capital assumptions against real packages.",
+      "Close or explicitly retain all mandatory Gate M1 evidence gaps before the accountable human decision."
     ]
   },
   "canonical_registers": {

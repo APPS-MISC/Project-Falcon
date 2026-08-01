@@ -13,10 +13,12 @@ Project Falcon is a governed programme for evaluating, establishing and scaling 
 | Active phase | **P1 - Country and Sector Evidence** |
 | Active geography | **UAE** |
 | KSA | Deferred until UAE stakeholder review and Gate M1 readiness |
-| Latest controlled asset | `PF-UAE-MKT-OUT-0001` Issue 0.2 active-scope market outlook and opportunity synthesis; PWR is conditional support and WAT/PML are reference-only |
-| Next controlled activity | Stakeholder review and the controlled 90-day buyer, package, relationship, capability and partner validation programme before the accountable human Gate M1 decision |
+| Latest controlled asset | `PF-GLB-PLN-MOB-0001` Issue 0.2 UAE 90-day HVAC/MEP market validation programme; `PF-UAE-MKT-OUT-0001` Issue 0.2 remains the governing market-decision input |
+| Next controlled activity | Review and approve programme T0 and owners, then execute buyer, package, procurement, relationship, capability and partner evidence closure under `PF-GLB-PLN-MOB-0001` Issue 0.2 before Gate M1 |
 | Integration branch | `main` |
 | Required release path | Focused branch -> validation -> pull request -> review -> merge |
+
+`PF-GLB-PLN-MOB-0001` Issue 0.2 converts the existing UAE top-20 validation queue into a controlled relative 90-day execution plan. It introduces no new external research and does not activate outreach, qualification, bidding, business-plan feasibility or turnkey delivery.
 
 The machine-readable programme position is maintained in [`PROJECT_STATE.json`](PROJECT_STATE.json). The controlled delivery sequence is maintained in [`00_Programme_Management/Programme_Control/ROADMAP.csv`](00_Programme_Management/Programme_Control/ROADMAP.csv).
 
