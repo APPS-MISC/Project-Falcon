@@ -1,0 +1,11 @@
+﻿risk_id,risk,inherent_rating,control,accountable_owner,residual_status,review_trigger
+MOB-RSK-001,Public signal mistaken for accessible opportunity,High,Keep qualification at Validate/Watch until hard gates are evidenced.,Market Intelligence Lead,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-002,Outreach occurs without approval,High,Use explicit human approval checkpoint before any external contact.,Programme Director,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-003,Buyer or package role inferred,High,Require project-specific source or dated accountable confirmation.,Client Development Lead,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-004,Historical award treated as current relationship,High,"Retain project, role, date and source qualifiers; prohibit continuity inference.",Relationship Intelligence Lead,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-005,Capability claim exceeds evidence,High,"Name accountable people, eligibility, references and liability boundary.",Engineering Capability Lead,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-006,Partner commitment precedes diligence,High,"No exclusivity or representation before legal, capability and conflict review.",Programme Director,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-007,WAT/PML re-enter active scope,Medium,Apply the binding scope filter at each weekly review.,Programme Governance,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-008,Turnkey scope reactivated by implication,High,Keep consultancy-led model active and turnkey on HOLD.,Programme Sponsor,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-009,Stale evidence drives M1,High,Revalidate time-sensitive procurement and relationship evidence at point of action.,Document Control,Open,Weekly review; immediate on contradiction or proposed external action.
+MOB-RSK-010,Schedule completion mistaken for evidence readiness,High,"M1 is evidence-gated, not time-gated; unresolved mandatory criteria remain HOLD.",Programme Governance,Open,Weekly review; immediate on contradiction or proposed external action.

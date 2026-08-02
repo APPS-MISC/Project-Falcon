@@ -1,0 +1,9 @@
+﻿decision_id,decision,decision_authority,required_timing,current_status,minimum_basis
+MOB-DEC-001,Activate programme T0 and confirm owners,Programme Sponsor / Programme Director,Before Day 0,Pending,No execution baseline without approval.
+MOB-DEC-002,Approve any external outreach,Programme Director,Before each outreach,Pending,No agent or analyst may contact external parties autonomously.
+MOB-DEC-003,Accept any Climatech relationship as confirmed,Client Development Lead,Before status change,Pending,Named internal owner and dated evidence required.
+MOB-DEC-004,Accept any record as Pursuit candidate,Programme Director,Before qualification change,Pending,Live procurement or confirmed relationship required; other gates still apply.
+MOB-DEC-005,Approve use of credentials or specialist role,Engineering Capability Lead,Before representation,Pending,"Evidence, consent, eligibility and liability boundary required."
+MOB-DEC-006,Approve partner engagement or exclusivity,Programme Sponsor / Programme Director,Before commitment,Pending,"Diligence, conflict and commercial boundaries required."
+MOB-DEC-007,Accept Gate M1 readiness recommendation,Programme Sponsor,Day 90 or later,Pending,Mandatory criteria and residual risk must be explicit.
+MOB-DEC-008,Release business-plan feasibility,Programme Sponsor,Only after M1,HOLD,Requires signed Gate M1 decision; turnkey remains separately controlled.

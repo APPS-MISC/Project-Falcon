@@ -1,46 +1,49 @@
+schema_version: PF-META-1.0
 asset_id: PF-GLB-PLN-MOB-0001
 asset_class: implementation_pack
-title: Phase 1 Mobilisation and Intelligence Register Package
+title: "Phase 1 Mobilisation and Intelligence Register Package"
 country_scope:
-- BOTH
-domain:
-- PLN
-- MKT
-- DAT
-sector_scope:
-- GENERAL
-revision: Issue 0.1
-status: published
+- UAE
+domain: [PLN, MKT, DAT, COM, ENG]
+sector_scope: [GENERAL, DC, DCL, AP, RLT, HC, CMR, INF, IND]
+revision: "Issue 0.2"
+status: stakeholder_review
 classification: internal_strategic
-owner_role: Project Falcon Programme Director
-custodian_role: Programme Management / Document Control
+owner_role: "Project Falcon Programme Director"
+custodian_role: "Programme Management / Document Control"
 work_package_id: null
-issue_date: '2026-07-17'
-effective_date: '2026-07-17'
-evidence_cutoff: null
-review_due: '2027-07-17'
+issue_date: 2026-08-02
+effective_date: null
+evidence_cutoff: 2026-07-24
+review_due: 2026-10-31
 language: en-AU
-source_register: null
-parent_assets:
-- PF-GLB-GOV-MDR-0001
-- PF-GLB-EA-PWBS-0001
-- PF-GLB-GOV-MDR-0002
-downstream_assets:
-- PF-UAE-MKT-OVR-0001
-supersedes: []
-keywords:
-- Phase 1
-- mobilisation
-- M1
-- registers
-schema_version: PF-META-1.0
-approval_reference: F0 authorised Phase 1
-confidence: null
+confidence: C3
+parent_assets: [PF-GLB-GOV-MDR-0001, PF-GLB-EA-EOM-0001, PF-GLB-EA-EKAM-0001, PF-GLB-EA-EDSM-0001, PF-GLB-EA-PWBS-0001, PF-GLB-GOV-MDR-0002, PF-UAE-MKT-OUT-0001]
+downstream_assets: [Gate-M1, Business-plan-pre-feasibility]
+supersedes: [PF-GLB-PLN-MOB-0001 Issue 0.1]
+source_register: 00_Programme_Management/Phase_1_Mobilisation/registers/csv/source_register.csv
+keywords: [Phase 1, UAE, 90-day validation, HVAC, MEP, Gate M1]
+approval_reference: "F0 authorised Phase 1; Issue 0.2 activation pending accountable human approval"
 file_paths:
-  markdown: 00_Programme_Management/Phase_1_Mobilisation/source/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.1.md
-  docx: 13_Publications/DOCX/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.1.docx
-  pdf: 13_Publications/PDF/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.1.pdf
-  xlsx: 00_Programme_Management/Phase_1_Mobilisation/registers/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_Intelligence_Registers_Issue_0.1.xlsx
-  csv: null
-  figures: null
+  markdown: 00_Programme_Management/Phase_1_Mobilisation/source/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.2.md
+  docx: 13_Publications/DOCX/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.2.docx
+  pdf: 13_Publications/PDF/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.2.pdf
+  html: 13_Publications/HTML/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_and_Intelligence_Register_Package_Issue_0.2.html
+  xlsx: 00_Programme_Management/Phase_1_Mobilisation/registers/PF-GLB-PLN-MOB-0001_Phase_1_Mobilisation_Intelligence_Registers_Issue_0.2.xlsx
+  csv: 00_Programme_Management/Phase_1_Mobilisation/registers/csv/validation_action_register.csv
+  figures: 00_Programme_Management/Phase_1_Mobilisation/figures
   sidecar: 11_Data/Asset_Catalogue/sidecars/PF-GLB-PLN-MOB-0001.yaml
+checksums:
+  markdown: 552eef6cfc06bf6657b6cd7c98fc29f90a0c0c7beb7b717eb0de98603b2f42a6
+  docx: a206aea9c312628900d0fba30f39a43606fc42de83d79b907e283b29041ea3b6
+  pdf: 0be5068d2504b1a7843234f482378e8c2ced3cb2eaaae821f3cb2046157d7145
+  html: dac8a162f710db64ac07d20c0e59eb5a018f2a95561f355eb427bc5a4fa77f0f
+  xlsx: a3c453727d0e9c80d1c97c25d2e8fa0d33b5a8a3dadef083b48bbe609cac3422
+  csv: 47e03047063c50c913f38e754336998fd21ebb073f53880e1d3d3d02a5b67977
+metadata_validation: Valid
+last_metadata_sync: 2026-08-02
+control_notes:
+  - Issue 0.2 supersedes Issue 0.1 for operational mobilisation control; Issue 0.1 publications remain retained.
+  - The programme reuses the 2026-07-24 evidence cut-off and introduces no new external research.
+  - T0, outreach, qualification, credentials, partner commitments, Gate M1 and Phase 2 release remain accountable human decisions.
+  - Business-plan feasibility and turnkey delivery remain on HOLD.
