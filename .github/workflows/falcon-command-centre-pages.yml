@@ -31,6 +31,9 @@ jobs:
       - name: Build original Command Centre
         working-directory: website
         run: npm run build
+      - name: Retrieve actual PDF publications from Git LFS
+        run: |
+          git lfs pull --include="13_Publications/PDF/**" --exclude=""
       - name: Include controlled public publications
         run: |
           mkdir -p website/out/13_Publications
@@ -39,6 +42,24 @@ jobs:
               cp -a "13_Publications/$dir" website/out/13_Publications/
             fi
           done
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          pdf_dir = Path("website/out/13_Publications/PDF")
+          files = sorted(pdf_dir.glob("*.pdf"))
+          if not files:
+              raise SystemExit("No PDF publications found")
+          invalid = []
+          for file in files:
+              with file.open("rb") as stream:
+                  if not stream.read(5) == b"%PDF-":
+                      invalid.append(file.name)
+          references = re.findall(r'file:\s*"([^"]+\.pdf)"', Path("website/app/page.tsx").read_text())
+          missing = [name for name in references if not (pdf_dir / name).is_file()]
+          if invalid or missing:
+              raise SystemExit(f"Invalid PDF files: {invalid}; missing viewer documents: {missing}")
+          print(f"Verified {len(files)} PDF publications and {len(references)} viewer references.")
+          PY
           touch website/out/.nojekyll
           test -s website/out/index.html
           grep -q 'Programme Command Centre' website/out/index.html
