@@ -1,0 +1,276 @@
+{
+  "snapshot": {
+    "label": "Full programme folder-tree baseline",
+    "date": "19 July 2026",
+    "commit": "32ad614538a6008d9f2a6a2a4b3620d7b5bf846d",
+    "sourceUrl": "https://github.com/APPS-MISC/Project-Falcon/commit/32ad614538a6008d9f2a6a2a4b3620d7b5bf846d"
+  },
+  "nodes": [
+    {
+      "id": "00",
+      "label": "00 Programme Management",
+      "path": "00_Programme_Management",
+      "status": "Populated",
+      "phase": "All phases",
+      "workstream": "WS-01 Governance",
+      "description": "Programme direction, gates, plans, controls and the evidence used to confirm phase readiness.",
+      "children": [
+        {
+          "id": "00-gates",
+          "label": "Gates",
+          "path": "00_Programme_Management/Gates",
+          "status": "Populated",
+          "phase": "P0–P5",
+          "workstream": "WS-01 Governance",
+          "description": "Decision-gate evidence and closure records for the six-phase programme.",
+          "children": [
+            {
+              "id": "00-f0-evidence",
+              "label": "F0 Foundation Ready / Evidence",
+              "path": "00_Programme_Management/Gates/F0_Foundation_Ready/Evidence",
+              "status": "Populated",
+              "phase": "P0 / F0",
+              "workstream": "WS-01 Governance",
+              "description": "Controlled evidence supporting closure of the Foundation Ready gate."
+            },
+            {
+              "id": "00-f0-archive",
+              "label": "F0 Foundation Ready / Archive",
+              "path": "00_Programme_Management/Gates/F0_Foundation_Ready/Archive",
+              "status": "Planned",
+              "phase": "P0 / F0",
+              "workstream": "WS-01 Governance",
+              "description": "Superseded and historical gate records retained for auditability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "label": "01 Governance",
+      "path": "01_Governance",
+      "status": "Populated",
+      "phase": "All phases",
+      "workstream": "WS-01 Governance",
+      "description": "Document control, decision rights, approvals, assurance and the programme's master document register.",
+      "children": [
+        {
+          "id": "01-mdr",
+          "label": "Master Document Register",
+          "path": "01_Governance/MDR",
+          "status": "Populated",
+          "phase": "All phases",
+          "workstream": "WS-01 Governance",
+          "description": "The control centre for registered deliverables, references, tables, revisions and release status.",
+          "children": [
+            {
+              "id": "01-mdr-ref",
+              "label": "References",
+              "path": "01_Governance/MDR/references",
+              "status": "Active build",
+              "phase": "All phases",
+              "workstream": "WS-01 Governance",
+              "description": "Supporting reference material used by the governance and register system."
+            },
+            {
+              "id": "01-mdr-tab",
+              "label": "Tables",
+              "path": "01_Governance/MDR/tables",
+              "status": "Active build",
+              "phase": "All phases",
+              "workstream": "WS-01 Governance",
+              "description": "Controlled MDR tables and register extracts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "label": "02 Enterprise Architecture",
+      "path": "02_Enterprise_Architecture",
+      "status": "Populated",
+      "phase": "P0 Foundation",
+      "workstream": "WS-02 Enterprise knowledge",
+      "description": "The ontology, knowledge architecture, data schema and programme architecture that give the future enterprise a shared operating language."
+    },
+    {
+      "id": "03",
+      "label": "03 UAE",
+      "path": "03_UAE",
+      "status": "Active build",
+      "phase": "P1 / M1",
+      "workstream": "WS-03 Market intelligence",
+      "description": "The first controlled country implementation pattern, combining market evidence with the future operating and commercial structure.",
+      "children": [
+        {
+          "id": "03-ci",
+          "label": "Country Intelligence",
+          "path": "03_UAE/01_Country_Intelligence",
+          "status": "Active build",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 Market intelligence",
+          "description": "Country, economy, construction, workforce, institutional and investment-pipeline evidence."
+        },
+        {
+          "id": "03-be",
+          "label": "Business Environment",
+          "path": "03_UAE/Business_Environment",
+          "status": "Planned",
+          "phase": "P1–P2",
+          "workstream": "WS-03 / WS-04",
+          "description": "Evidence on establishment conditions, market access and operating constraints."
+        },
+        {
+          "id": "03-bp",
+          "label": "Business Plan",
+          "path": "03_UAE/Business_Plan",
+          "status": "Planned",
+          "phase": "P2 / B1",
+          "workstream": "WS-04 / WS-06",
+          "description": "The country business case, service model, financial logic and implementation assumptions."
+        },
+        {
+          "id": "03-clients",
+          "label": "Clients & Developers",
+          "path": "03_UAE/Clients_Developers",
+          "status": "Planned",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 Market intelligence",
+          "description": "Priority client, developer and demand-side intelligence."
+        },
+        {
+          "id": "03-commercial",
+          "label": "Commercial",
+          "path": "03_UAE/Commercial",
+          "status": "Planned",
+          "phase": "P2 / B1",
+          "workstream": "WS-06 Commercial & financial",
+          "description": "Commercial models, pricing evidence, risk positions and market-specific controls."
+        },
+        {
+          "id": "03-consultants",
+          "label": "Consultants",
+          "path": "03_UAE/Consultants",
+          "status": "Planned",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 Market intelligence",
+          "description": "Consultant landscape, potential collaborators, competitors and delivery interfaces."
+        },
+        {
+          "id": "03-contractors",
+          "label": "Contractors",
+          "path": "03_UAE/Contractors",
+          "status": "Planned",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 Market intelligence",
+          "description": "Contractor ecosystem, delivery partners, competitors and route-to-market evidence."
+        },
+        {
+          "id": "03-market",
+          "label": "Market Intelligence",
+          "path": "03_UAE/Market_Intelligence",
+          "status": "Active build",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 Market intelligence",
+          "description": "Synthesis products that convert country evidence into market and opportunity decisions."
+        },
+        {
+          "id": "03-proc",
+          "label": "Procurement",
+          "path": "03_UAE/Procurement",
+          "status": "Planned",
+          "phase": "P1–P2",
+          "workstream": "WS-03 / WS-07",
+          "description": "Procurement models, qualification pathways, tender practices and buyer controls."
+        },
+        {
+          "id": "03-reg",
+          "label": "Regulatory",
+          "path": "03_UAE/Regulatory",
+          "status": "Planned",
+          "phase": "P1–P4",
+          "workstream": "WS-04 Business establishment",
+          "description": "Legal, licensing, professional, labour and operational regulatory requirements."
+        },
+        {
+          "id": "03-sectors",
+          "label": "Priority Sectors",
+          "path": "03_UAE/Sectors",
+          "status": "Planned",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 / WS-05",
+          "description": "Controlled sector evidence for the programme's priority engineering markets.",
+          "children": [
+            { "id": "03-sec-air", "label": "Airports", "path": "03_UAE/Sectors/Airports", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Airport and aviation engineering market intelligence." },
+            { "id": "03-sec-com", "label": "Commercial", "path": "03_UAE/Sectors/Commercial", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Commercial, mixed-use and hospitality market intelligence." },
+            { "id": "03-sec-dc", "label": "Data Centres", "path": "03_UAE/Sectors/Data_Centres", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Mission-critical and data-centre market intelligence." },
+            { "id": "03-sec-district", "label": "District Cooling", "path": "03_UAE/Sectors/District_Cooling", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "District cooling and central energy market intelligence." },
+            { "id": "03-sec-health", "label": "Healthcare", "path": "03_UAE/Sectors/Healthcare", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Healthcare engineering market intelligence." },
+            { "id": "03-sec-infra", "label": "Infrastructure", "path": "03_UAE/Sectors/Infrastructure", "status": "Active build", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Infrastructure and government investment intelligence." }
+          ]
+        },
+        {
+          "id": "03-suppliers",
+          "label": "Suppliers",
+          "path": "03_UAE/Suppliers",
+          "status": "Planned",
+          "phase": "P1–P4",
+          "workstream": "WS-03 / WS-07",
+          "description": "Supply-chain landscape, strategic vendors and delivery dependencies."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "label": "04 KSA",
+      "path": "04_KSA",
+      "status": "Planned",
+      "phase": "P1 / M1",
+      "workstream": "WS-03 Market intelligence",
+      "description": "The second country workspace, activated after validation of the UAE implementation pattern.",
+      "children": [
+        { "id": "04-be", "label": "Business Environment", "path": "04_KSA/Business_Environment", "status": "Planned", "phase": "P1–P2", "workstream": "WS-03 / WS-04", "description": "KSA establishment conditions and operating context." },
+        { "id": "04-bp", "label": "Business Plan", "path": "04_KSA/Business_Plan", "status": "Planned", "phase": "P2 / B1", "workstream": "WS-04 / WS-06", "description": "KSA business case and operating model evidence." },
+        { "id": "04-clients", "label": "Clients & Developers", "path": "04_KSA/Clients_Developers", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 Market intelligence", "description": "Priority client and developer intelligence." },
+        { "id": "04-commercial", "label": "Commercial", "path": "04_KSA/Commercial", "status": "Planned", "phase": "P2 / B1", "workstream": "WS-06 Commercial & financial", "description": "Commercial models, pricing and country risk controls." },
+        { "id": "04-consultants", "label": "Consultants", "path": "04_KSA/Consultants", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 Market intelligence", "description": "Consultant landscape and market relationships." },
+        { "id": "04-contractors", "label": "Contractors", "path": "04_KSA/Contractors", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 Market intelligence", "description": "Contractor ecosystem and route-to-market evidence." },
+        { "id": "04-giga", "label": "Giga Projects", "path": "04_KSA/Giga_Projects", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 Market intelligence", "description": "Controlled intelligence on KSA giga-project programmes and addressable opportunity." },
+        { "id": "04-market", "label": "Market Intelligence", "path": "04_KSA/Market_Intelligence", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 Market intelligence", "description": "KSA country and market synthesis products." },
+        { "id": "04-proc", "label": "Procurement", "path": "04_KSA/Procurement", "status": "Planned", "phase": "P1–P2", "workstream": "WS-03 / WS-07", "description": "Procurement, qualification and tender pathways." },
+        { "id": "04-reg", "label": "Regulatory", "path": "04_KSA/Regulatory", "status": "Planned", "phase": "P1–P4", "workstream": "WS-04 Business establishment", "description": "Legal, licensing and professional regulatory requirements." },
+        {
+          "id": "04-sectors",
+          "label": "Priority Sectors",
+          "path": "04_KSA/Sectors",
+          "status": "Planned",
+          "phase": "P1 / M1",
+          "workstream": "WS-03 / WS-05",
+          "description": "Priority engineering-market workspaces for KSA.",
+          "children": [
+            { "id": "04-sec-air", "label": "Airports", "path": "04_KSA/Sectors/Airports", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Airport and aviation market intelligence." },
+            { "id": "04-sec-com", "label": "Commercial", "path": "04_KSA/Sectors/Commercial", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Commercial and mixed-use market intelligence." },
+            { "id": "04-sec-dc", "label": "Data Centres", "path": "04_KSA/Sectors/Data_Centres", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Mission-critical and data-centre market intelligence." },
+            { "id": "04-sec-district", "label": "District Cooling", "path": "04_KSA/Sectors/District_Cooling", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "District cooling and central energy market intelligence." },
+            { "id": "04-sec-health", "label": "Healthcare", "path": "04_KSA/Sectors/Healthcare", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Healthcare engineering market intelligence." },
+            { "id": "04-sec-infra", "label": "Infrastructure", "path": "04_KSA/Sectors/Infrastructure", "status": "Planned", "phase": "P1 / M1", "workstream": "WS-03 / WS-05", "description": "Infrastructure and government market intelligence." }
+          ]
+        },
+        { "id": "04-suppliers", "label": "Suppliers", "path": "04_KSA/Suppliers", "status": "Planned", "phase": "P1–P4", "workstream": "WS-03 / WS-07", "description": "Supply-chain landscape and strategic vendors." }
+      ]
+    },
+    { "id": "05", "label": "05 Comparative Studies", "path": "05_Comparative_Studies", "status": "Planned", "phase": "P3 / F1", "workstream": "Cross-programme", "description": "Controlled comparisons of country, establishment, business-model and strategic options." },
+    { "id": "06", "label": "06 Engineering", "path": "06_Engineering", "status": "Planned", "phase": "P2–P5", "workstream": "WS-05 Technical excellence", "description": "Engineering disciplines, technical standards, design assurance and capability development." },
+    { "id": "07", "label": "07 Business Operations", "path": "07_Business_Operations", "status": "Planned", "phase": "P2–P5", "workstream": "WS-04 / WS-07", "description": "The future enterprise operating model, organisation, systems and delivery operations." },
+    { "id": "08", "label": "08 SOPs", "path": "08_SOPs", "status": "Planned", "phase": "P4–P5", "workstream": "WS-07 Operations & delivery", "description": "Controlled standard operating procedures for repeatable enterprise delivery." },
+    { "id": "09", "label": "09 Templates", "path": "09_Templates", "status": "Planned", "phase": "All phases", "workstream": "WS-09 Reusable assets", "description": "Reusable templates, checklists and controlled delivery tools." },
+    { "id": "10", "label": "10 Knowledge", "path": "10_Knowledge", "status": "Planned", "phase": "All phases", "workstream": "WS-02 Enterprise knowledge", "description": "Reusable institutional knowledge, lessons learned and approved guidance." },
+    { "id": "11", "label": "11 Data", "path": "11_Data", "status": "Active build", "phase": "All phases", "workstream": "WS-02 / WS-08", "description": "The asset catalogue, canonical data, metadata, sidecars, validation logs and machine-readable enterprise records." },
+    { "id": "12", "label": "12 References", "path": "12_References", "status": "Planned", "phase": "All phases", "workstream": "WS-02 Enterprise knowledge", "description": "Controlled general reference material supporting enterprise decisions and deliverables." },
+    { "id": "13", "label": "13 Publications", "path": "13_Publications", "status": "Populated", "phase": "All phases", "workstream": "WS-09 Reusable assets", "description": "Approved stakeholder-facing DOCX, PDF and digital publications." },
+    { "id": "14", "label": "14 Miscellaneous Data", "path": "14_Miscellaneous_Data", "status": "Active build", "phase": "All phases", "workstream": "WS-02 / WS-03", "description": "Controlled source libraries, research references, derived figures and supporting evidence assets." },
+    { "id": "98", "label": "98 Working", "path": "98_Working", "status": "Internal", "phase": "All phases", "workstream": "All workstreams", "description": "A protected working area for drafts and temporary production material before controlled review and release." }
+  ]
+}
