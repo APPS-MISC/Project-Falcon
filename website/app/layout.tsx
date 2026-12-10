@@ -29,6 +29,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "(function () {\n  var url = new URL(window.location.href);\n  var changed = false;\n  Array.from(url.searchParams.keys()).forEach(function (key) {\n    if (/^utm_/i.test(key)) {\n      url.searchParams.delete(key);\n      changed = true;\n    }\n  });\n  if (changed) {\n    window.history.replaceState(window.history.state, \"\", url.pathname + url.search + url.hash);\n  }\n})();" }} />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
